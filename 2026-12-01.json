@@ -1,0 +1,216 @@
+{
+ "date_long": "Tuesday, December 1, 2026",
+ "date_slug": "dec1-2026",
+ "volume": "Vol. I — No. 124",
+ "dateline": "Harare, Zimbabwe",
+ "sources": "CNBC, AP / U.S. News, Euronews (IEA), Fortune, EIA, Reuters via BOE Report, Business Recorder, TradingView",
+ "ticker": [
+  "BRENT CRUDE (FEB '27) $91.93/bbl ▲ +1.65% (+$1.49)",
+  "LOW SULPHUR GASOIL (ULS1!) $1,120.25/mt ▼ −1.15% (−$13.00)",
+  "NATURAL GAS (HENRY HUB): NO VERIFIED NOV 30–DEC 1 SETTLE RETRIEVED",
+  "BRENT, WTI BOTH POST MONTHLY LOSSES IN NOVEMBER — HORMUZ SHIPPING ATTACKS LIMIT DOWNSIDE",
+  "OPEC+ DEFERS 2027 OUTPUT TARGETS; CURRENT POLICY UNCHANGED",
+  "IEA: SUPPLY EXCEEDS DEMAND FOR FIRST TIME SINCE WAR; EUROPEAN DIESEL STILL 77% ABOVE PRE-WAR",
+  "EIA (WEEK TO NOV 13): CRUDE +3.4M BBL TO 417.8M; DISTILLATES +1.6M TO 104.9M"
+ ],
+ "prices": [
+  {
+   "label": "Brent Crude (Feb '27)",
+   "value": "$91.93/bbl",
+   "change": "▲ +1.65% (+$1.49)",
+   "direction": "up"
+  },
+  {
+   "label": "Low Sulphur Gasoil (ULS1!)",
+   "value": "$1,120.25/mt",
+   "change": "▼ −1.15% (−$13.00)",
+   "direction": "down"
+  },
+  {
+   "label": "WTI Crude (Dec 1, 0100 GMT)",
+   "value": "$82.52",
+   "change": "▲ +0.15% (+$0.12), Business Recorder",
+   "direction": "up"
+  },
+  {
+   "label": "Brent Jan '27 (Friday Settle)",
+   "value": "$95.44",
+   "change": "▼ −1.2% Friday (FXEmpire)",
+   "direction": "down"
+  },
+  {
+   "label": "Natural Gas",
+   "value": "n/a",
+   "change": "No verified Henry Hub settle retrieved today",
+   "direction": ""
+  }
+ ],
+ "lead": {
+  "eyebrow": "⚡ Hormuz Attacks Put a Floor Under Crude — Brent Rebounds as November Ends With a ~20% Monthly Loss",
+  "headline": "Brent Bounces to $91.93 as Renewed Hormuz Shipping Attacks Offset Surplus Fears — Gasoil Slips 1.15% to $1,120.25 a Tonne",
+  "paragraphs": [
+   "Crude opens December on a firmer footing after its worst month of the year. The Brent Feb '27 contract is quoted at <strong>$91.93/bbl, ▲ +1.65% (+$1.49)</strong>, while Low Sulphur Gasoil (ULS1!) is at <strong>$1,120.25/mt, ▼ −1.15% (−$13.00)</strong>. Reuters-sourced reports carried by Business Recorder put Brent at $90.66 and WTI at $82.52 at 0100 GMT, both a touch higher, with <strong>both benchmarks still ending November lower</strong>. Friday's front-month January Brent settled at $95.44, so the gap to the Feb '27 quote reflects the contract roll rather than a collapse; the daily percentage moves are the cleaner read. Gasoil's decline cuts against the crude bounce and hints that the diesel premium is being worked off.",
+   "The proximate driver of the bounce is renewed attacks on shipping in the Strait of Hormuz, which analysts say pushed a modest risk premium back into the tape. Ritterbusch & Associates noted that the premium had been fading before the attacks resumed. Business Recorder's report also cites a Trump statement that Iran has launched more drones and missiles over the past week than in any comparable recent period, although the excerpt retrieved was truncated and I cannot verify the full quote. On the supply side, OPEC+ ended its Sunday meeting without disclosing 2027 targets, per AP, leaving current policy unchanged and the next decision pushed out, so no new barrels are promised.",
+   "Against that, the surplus narrative is intact. CNBC reports Brent fell about 20% from its late-October $118 high as Gulf exports recovered, with Kpler putting Middle East crude exports at 12.8 million barrels a day, roughly 24% below the pre-war 17 million. The IEA, in its November report, said supply exceeded demand for the first time since the war began and expects that to persist in Q4, but flagged attacks on shipping as the main risk. Fortune's tracker had Brent at $94.75 on Monday morning, about 18% below a month earlier. The tension between a loosening balance and a still-fragile Hormuz sets the range for the week."
+  ],
+  "link_url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+  "link_text": "Read CNBC",
+  "stats": [
+   {
+    "num": "$91.93/bbl",
+    "desc": "Brent (Feb '27), ▲ +1.65% (+$1.49)"
+   },
+   {
+    "num": "$1,120.25/mt",
+    "desc": "Low Sulphur Gasoil (ULS1!), ▼ −1.15% (−$13.00)"
+   },
+   {
+    "num": "~20%",
+    "desc": "Brent's Fall From the Late-October $118 High (CNBC)"
+   },
+   {
+    "num": "+77%",
+    "desc": "European Diesel vs. Pre-War Levels (IEA, Nov 13)"
+   }
+  ]
+ },
+ "news": [
+  {
+   "tag": "Market Report",
+   "headline": "Oil Edges Higher as Hormuz Attacks Counter Supply-Glut Concern; Both Benchmarks Lose for November",
+   "body": "Brent futures rose 22 cents, or 0.24%, to $90.66 a barrel at 0100 GMT on Tuesday, while US WTI gained 12 cents to $82.52, according to Reuters-sourced reporting carried by Business Recorder. Both contracts posted monthly losses in November. Analysts attributed the small gain to attacks on shipping in the Strait of Hormuz, which pushed some risk premium back into prices after it had faded, a point made by Ritterbusch & Associates. Concerns about expanding global supply continue to limit any sustained recovery. For crude, the setup is a market stuck between a loosening balance and a geopolitical tail that can reprice in a single session. For diesel, shipping attacks matter more than for crude because Middle East product exports are still running at roughly half of pre-war levels, which keeps gasoil cracks supported even as outright prices fall.",
+   "link_url": "https://newsagentdata.com/news/a/1218688527-opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity",
+   "link_text": "Read Business Recorder via NewsAgent"
+  },
+  {
+   "tag": "OPEC+",
+   "headline": "Major OPEC+ Members End Meeting Without Disclosing 2027 Production Targets",
+   "body": "The seven-country OPEC+ subgroup met on Sunday and ended without disclosing any 2027 production targets, according to an AP report published by U.S. News. Members voiced concern about attacks on energy infrastructure and shipping disruption but announced no change to output. They last agreed to expand production in August and have held targets unchanged since September. Other reports say the decision was deferred, with one pointing to a delay until June, but these details are not confirmed by OPEC itself and should be treated cautiously. Iraq has reportedly pressed for more production leeway, which is the fault line behind the delay. For crude the message is a decision to wait: no new barrels, but no 2027 framework either, leaving the market to price surplus forecasts on its own. The effect on diesel is limited near term, since the binding constraint is refinery and export capacity rather than crude quotas.",
+   "link_url": "https://www.usnews.com/news/business/articles/2026-11-29/major-opec-members-end-meeting-without-disclosing-2027-production-targets",
+   "link_text": "Read AP / U.S. News"
+  },
+  {
+   "tag": "IEA / Diesel",
+   "headline": "IEA: Global Supply Overtakes Demand for the First Time Since the War — but Diesel Shortages Remain the \"Overriding Concern\"",
+   "body": "The IEA's November Oil Market Report, covered by Euronews on November 13, said global supply rose 3 million barrels a day in September and a further 2.3 million in October to 105.4 million, with supply exceeding demand for the first time since the Iran war began. Gulf crude exports excluding Oman reached 18.4 million barrels a day in October, still 26% below pre-war, while Gulf refined product and LPG exports remained near half of pre-war levels. European diesel prices are 77% above pre-war levels, though down 11% from early October to nearly $180 a barrel, and North Sea Dated has fallen 32% from a $136 peak to about $93. The agency calls diesel shortages the market's overriding concern, notes continued attacks on Russian energy infrastructure, and urges faster release of emergency diesel stocks. Global demand is forecast to fall 2.7 million barrels a day in 2026 to 102.3 million. This is the key reason gasoil stays firmer than crude.",
+   "link_url": "https://www.euronews.com/2026/11/13/european-diesel-prices-stay-high-as-global-oil-supply-overtakes-demand-iea-says",
+   "link_text": "Read Euronews"
+  },
+  {
+   "tag": "Market Outlook",
+   "headline": "CNBC: Iran War Could Shatter Rising Expectations of a 2027 Oil Surplus",
+   "body": "CNBC's Spencer Kimball reports crude fell sharply in November as Middle East exports recovered, with Brent down about 20% from the $118 late-October high to Friday's $95.44 close, and WTI down about 21% from a peak above $104 to $83.08. The IEA forecasts a surplus beginning in Q4 2026, while Goldman Sachs sees 2 million barrels a day in 2027 and Kpler 3 million. Rapidan Energy's Bob McNally argues surpluses \"won't materialize next year\" because of further disruptions. Kpler cautions that the surplus could flip to a deficit if Iran or its Houthi allies hit the UAE's Fujairah terminal or Saudi facilities such as Ras Tanura, Yanbu or the East-West pipeline. For crude, the forecast gap between a 2 million barrel surplus and a disruption-driven deficit explains why $88–$96 has become the working range; for diesel, any hit to refining or export terminals would hit product flows hardest.",
+   "link_url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+   "link_text": "Read CNBC"
+  },
+  {
+   "tag": "Analyst View",
+   "headline": "UBS's Staunovo: Selloff \"Likely Has Gone Too Far\" as the Physical Market Tightens",
+   "body": "UBS analyst Giovanni Staunovo told CNBC the November selloff has likely gone too far and that the market is \"too comfortable with the supply outlook,\" warning that the Gulf export rebound \"should not be mistaken for a normalization\" of oil markets. He pointed to China, which is increasing crude imports after sharply cutting them earlier in the year, reducing oil on water and tightening the physical market. Global inventory buffers are at historic lows, leaving little room to restock if supply is disrupted again. The view stands against Goldman's 2 million barrel surplus call, and it matters for traders because low buffers amplify any shock in either direction. For crude it argues the dip toward $88–$90 is a support zone; for diesel it reinforces the premium, since distillate stocks are thinner than crude stocks.",
+   "link_url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+   "link_text": "Read CNBC"
+  },
+  {
+   "tag": "EIA Inventories",
+   "headline": "EIA: US Commercial Crude Stocks Rose 3.4M Barrels to 417.8M in Week to Nov 13; Distillates Up 1.6M",
+   "body": "The latest EIA weekly report I could verify, for the week ended November 13 and released November 18, showed commercial crude stocks excluding the SPR rising 3.4 million barrels to 417.8 million, about 3% below the five-year average. Analysts polled by Reuters had expected a rise of only about 58,000 barrels. Gasoline stocks rose 5.2 million barrels to 215.9 million versus a 1.6 million build expected, and distillate stocks rose 1.6 million barrels to 104.9 million versus 1.3 million expected. Refinery utilisation rose 0.5 points to 95.7%, Cushing stocks fell 1.2 million barrels, and crude exports jumped 1.03 million barrels a day to 4.49 million. The builds support the surplus narrative, but still-below-average crude stocks and high runs show US product supply is comfortable relative to Europe. The next report is due Wednesday, December 2; I could not retrieve the week-to-November 20 figures.",
+   "link_url": "https://boereport.com/2026/11/18/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says/amp/",
+   "link_text": "Read Reuters via BOE Report"
+  }
+ ],
+ "events": [
+  {
+   "date": "Dec 1 — Today",
+   "name": "First Session of December After a ~20% Monthly Drop",
+   "impact": "With the January Brent contract now rolled out of the front, the Feb '27 quote near $92 is the reference. A hold above $90 after the Hormuz-driven bounce would suggest sellers are exhausted; failure there would reopen the road to the high $80s. Gasoil's 1.15% decline against rising crude is worth watching for a narrowing diesel crack.",
+   "market_impact": "Headline-driven; ±$2–4/bbl.",
+   "risk": "High"
+  },
+  {
+   "date": "Dec 2",
+   "name": "EIA Weekly Petroleum Status Report",
+   "impact": "The prior verified report showed a 3.4 million barrel crude build and 1.6 million barrel distillate build. Another build would reinforce the surplus narrative that has driven Brent lower, while a distillate draw would support UBS's argument that the market is too complacent and could lift gasoil. Refinery runs and exports after Thanksgiving will also be watched.",
+   "market_impact": "±$1.5–2.5/bbl; tests the surplus view.",
+   "risk": "Medium"
+  },
+  {
+   "date": "Dec — Ongoing",
+   "name": "Hormuz Shipping Attacks and Gulf Export Recovery",
+   "impact": "Attacks on ships eased to at least 20 in November from 35 in October, per CNBC, but renewed incidents are back in the headlines. Kpler counts Middle East crude exports at 12.8 million barrels a day, 24% below pre-war. Continued recovery validates the surplus calls; a strike on Fujairah, Ras Tanura or Yanbu would flip the balance toward $100.",
+   "market_impact": "Structural — governs delivered supply.",
+   "risk": "Very High"
+  },
+  {
+   "date": "Dec 8",
+   "name": "EIA Short-Term Energy Outlook",
+   "impact": "The STEO next arrives December 8, per FXEmpire, and will update the agency's Brent and inventory forecasts after November's slide. A forecast that confirms a 2027 surplus would add to bearish positioning; a cut to supply growth would back the disruption case. It also frames diesel price expectations for the northern-hemisphere winter.",
+   "market_impact": "Forecast-driven; sets the narrative.",
+   "risk": "Medium"
+  },
+  {
+   "date": "Jan 2027",
+   "name": "Possible US Strikes on Iran",
+   "impact": "CNBC reports Trump held off on renewed strikes after the midterms and told Fox News he might act after the new year. That gives the market a window of relative calm through December, but also a potential January catalyst. Retaliation against ports or refineries would hit product exports hardest, which is why diesel carries more risk than crude.",
+   "market_impact": "Tail risk; upside skew for gasoil.",
+   "risk": "High"
+  }
+ ],
+ "verdict": {
+  "paragraphs": [
+   "Yesterday's call was a flat-to-firm bias capped by surplus expectations, and the tape has delivered that. The Brent Feb '27 contract is quoted at <strong>$91.93/bbl, ▲ +1.65% (+$1.49)</strong> and Low Sulphur Gasoil at <strong>$1,120.25/mt, ▼ −1.15% (−$13.00)</strong>. A bounce on renewed Hormuz attacks after a ~20% monthly fall tells me the geopolitical floor is still working, even if conviction is thin.",
+   "<strong>My read on today:</strong> The crude bounce and the gasoil dip are pulling in opposite directions, which is unusual. It may simply be roll and month-end noise, but I read it as the diesel premium bleeding out as the IEA's Q4 surplus becomes visible, while crude finds buyers on security headlines. I would not extrapolate one session of divergence.",
+   "<strong>The bigger picture:</strong> The forecasting community is split. Goldman sees a 2 million barrel-a-day surplus in 2027 and Kpler 3 million; Rapidan's McNally and UBS's Staunovo argue the surplus is overstated and the selloff has gone too far. With inventory buffers at historic lows, any shock is amplified, and the IEA itself calls diesel shortages the overriding concern. OPEC+ deferring 2027 targets leaves the market without an anchor.",
+   "My call: <strong>Brent trades $88–$95 today</strong>, firm but capped by surplus expectations and contract-roll noise. <strong>A verified strike on Gulf export infrastructure is the path to $100; sustained export recovery and benign EIA data are the path below $88.</strong> Diesel remains structurally tighter than crude, though today's slide shows the premium is not immune to the surplus story."
+  ],
+  "disclaimer": "Disclaimer: This represents independent market opinion and does not constitute investment advice. Oil markets carry substantial risk. Always consult a qualified financial advisor before trading.",
+  "meters": [
+   {
+    "name": "Supply Tightness",
+    "label": "Easing",
+    "tone": "neutral",
+    "pct": 50
+   },
+   {
+    "name": "Geopolitical Risk",
+    "label": "Elevated",
+    "tone": "bearish",
+    "pct": 74
+   },
+   {
+    "name": "Demand Response",
+    "label": "Soft",
+    "tone": "bullish",
+    "pct": 40
+   },
+   {
+    "name": "Inventory Trend",
+    "label": "Building",
+    "tone": "bullish",
+    "pct": 58
+   },
+   {
+    "name": "Diesel Crack Strength",
+    "label": "Firm",
+    "tone": "bearish",
+    "pct": 64
+   },
+   {
+    "name": "Spare-Capacity Buffer",
+    "label": "Thin",
+    "tone": "bearish",
+    "pct": 30
+   }
+  ],
+  "call": {
+   "label": "Today's Price Call — Brent Crude",
+   "value": "$88 – $95",
+   "bias": "Bias: Flat to Firm — Capped by 2027 Surplus ▲"
+  },
+  "watch_levels": {
+   "resistance": "$95–$96",
+   "support": "$88–$90",
+   "breakout": ">$100 (Gulf infrastructure strike)",
+   "breakdown": "<$88 (export recovery / surplus confirmed)"
+  }
+ }
+}
