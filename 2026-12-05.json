@@ -1,0 +1,223 @@
+{
+ "date_long": "Saturday, December 5, 2026",
+ "date_slug": "dec5-2026",
+ "volume": "Vol. I — No. 128",
+ "dateline": "Harare, Zimbabwe",
+ "sources": "Trading Economics, The Rio Times (EIA), CNBC Africa, OPEC, TradingView",
+ "ticker": [
+  "BRENT CRUDE (FEB '27) $91.63/bbl ▼ −1.41% (−$1.31)",
+  "LOW SULPHUR GASOIL (ULS1!) $1,049.75/mt ▼ −4.76% (−$52.50)",
+  "NATURAL GAS (US) ~$3.58 ▼ −2.05% — STORAGE 2.6% ABOVE 5-YR AVERAGE (TRADING ECONOMICS)",
+  "EIA WEEK TO NOV 27: US CRUDE +3.3M BBL TO 422.2M; GASOLINE +1.1M",
+  "IRGC SAYS TANKERS STRUCK MINES IN HORMUZ — RISK SLOWS BUT DOES NOT REVERSE THE DECLINE",
+  "GULF LOADINGS ABOVE 80% OF PRE-WAR LEVELS IN NOVEMBER; BRENT STILL ~3% HIGHER ON THE WEEK",
+  "OPEC+ DEFERS 2027 BASELINE DECISION TO JUNE 6; CONSULTATIONS TO MARCH"
+ ],
+ "prices": [
+  {
+   "label": "Brent Crude (Feb '27)",
+   "value": "$91.63/bbl",
+   "change": "▼ −1.41% (−$1.31)",
+   "direction": "down"
+  },
+  {
+   "label": "Low Sulphur Gasoil (ULS1!)",
+   "value": "$1,049.75/mt",
+   "change": "▼ −4.76% (−$52.50)",
+   "direction": "down"
+  },
+  {
+   "label": "WTI Crude",
+   "value": "$83.07/bbl",
+   "change": "▼ −1.53% (Rio Times ticker)",
+   "direction": "down"
+  },
+  {
+   "label": "US Commercial Crude Stocks",
+   "value": "422.2M bbl",
+   "change": "▲ +3.3M bbl, week to Nov 27 (EIA, via Rio Times)",
+   "direction": "up"
+  },
+  {
+   "label": "Natural Gas (US)",
+   "value": "$3.58",
+   "change": "▼ −2.05% (−$0.08) (Trading Economics)",
+   "direction": "down"
+  }
+ ],
+ "lead": {
+  "eyebrow": "⚡ Distillates Crack — Gasoil Plunges 4.76% as Brent Falls to $91.63 Despite Hormuz Mine Reports",
+  "headline": "Gasoil Sheds $52.50 to $1,049.75 a Tonne and Brent Slips 1.41% to $91.63 as Inventory Builds and Weak Jobs Data Outweigh Hormuz Risk",
+  "paragraphs": [
+   "Crude closed out the week on the back foot, and the heaviest damage was in distillates. Brent Feb '27 is quoted at <strong>$91.63/bbl, ▼ −1.41% (−$1.31)</strong>, while Low Sulphur Gasoil (ULS1!) tumbled <strong>$52.50, or 4.76%, to $1,049.75/mt</strong>. That is more than double the percentage loss of crude and the latest in a run of sessions in which gasoil has fallen faster than Brent, and about $29 a tonne below the $1,079.00 quoted in yesterday's issue. The Rio Times ticker shows WTI at $83.07, down 1.53%. Trading Economics notes Brent is still up roughly 3% on the week, which would end a five-week losing streak, but the daily direction is unmistakably lower into the weekend.",
+   "The Rio Times attributes the slide to <strong>rising US crude and fuel inventories</strong>: EIA data show commercial crude stocks up 3.3 million barrels to 422.2 million in the week to November 27, with gasoline up 1.1 million barrels. A weak US jobs report added a demand worry, raising the prospect of slower fuel consumption, and equities sold off, with the S&P 500 down 1.47% and the VIX up 17%. Notably, the dollar eased and Treasury yields fell, which would ordinarily support oil; the fact that crude still declined shows how dominant the supply and demand narrative has become. Trading Economics adds that Gulf crude, condensate and product loadings recovered to over 80% of pre-war levels in November.",
+   "Geopolitics is the brake, not the engine. The Rio Times reports Iran's Revolutionary Guards said tankers struck mines in the Strait of Hormuz, and Trading Economics says Iran has stepped up tanker attacks while Houthi strikes on Saudi energy infrastructure continue. The Rio Times judges that this risk slowed the decline without reversing it. For diesel, the message is that the distillate premium built during the autumn is being unwound quickly, and a weekend headline from the Gulf is now the main reason not to be aggressively short."
+  ],
+  "link_url": "https://www.riotimesonline.com/oil-markets-latam-friday-december-4-2026/",
+  "link_text": "Read The Rio Times",
+  "stats": [
+   {
+    "num": "$91.63",
+    "desc": "Brent Feb '27, ▼ −1.41% (−$1.31) (TradingView)"
+   },
+   {
+    "num": "$1,049.75/mt",
+    "desc": "Low Sulphur Gasoil (ULS1!), ▼ −4.76% (−$52.50)"
+   },
+   {
+    "num": "+3.3M bbl",
+    "desc": "US Commercial Crude Build to 422.2M, Week to Nov 27 (EIA, via Rio Times)"
+   },
+   {
+    "num": ">80%",
+    "desc": "Gulf Crude, Condensate and Product Loadings vs. Pre-War, November (Trading Economics)"
+   }
+  ]
+ },
+ "news": [
+  {
+   "tag": "Inventories",
+   "headline": "EIA: US Crude Stocks Rise 3.3M Barrels to 422.2M, Gasoline Up 1.1M — Builds Outweigh Geopolitics",
+   "body": "The Rio Times, citing the Energy Information Administration, reports that US commercial crude inventories excluding the strategic reserve rose 3.3 million barrels to 422.2 million in the week to November 27, while gasoline stocks rose 1.1 million barrels. The outlet says rising crude and fuel inventories outweighed geopolitical risk in Friday's decline, and Trading Economics adds that the same report showed stronger refinery activity, meaning product stocks are also building. Brent fell 1.41% to $91.63 and gasoil fell 4.76% to $1,049.75 a tonne. The implication for diesel is that product supply is catching up with demand just as refiners run hard, which compresses cracks. The next EIA report, covering the week to December 4, is due Wednesday, December 9, and will show whether the build streak extends to a fifth week.",
+   "link_url": "https://www.riotimesonline.com/oil-markets-latam-friday-december-4-2026/",
+   "link_text": "Read The Rio Times"
+  },
+  {
+   "tag": "Geopolitics",
+   "headline": "Iran's Revolutionary Guards Say Tankers Struck Mines in Hormuz — Risk Slows the Slide but Does Not Reverse It",
+   "body": "The Rio Times reports that Iran's Revolutionary Guards said tankers struck mines in the Strait of Hormuz, a development that slowed Friday's decline in crude without reversing it. Trading Economics separately says Iran has stepped up attacks on tankers in the strait, while Houthi strikes on Saudi energy infrastructure continue to raise concern about Gulf export security. Crucially, the same Trading Economics report says Gulf loadings of crude, condensate and refined products recovered to more than 80% of pre-war levels in November, which is why the market is treating each incident as a risk rather than a supply loss. We could not independently verify the Revolutionary Guards' claim from the sources retrieved. For crude and diesel, a confirmed hit to a loaded tanker is the single fastest route to a $5 rally, while quiet transits keep the surplus narrative in charge.",
+   "link_url": "https://www.riotimesonline.com/oil-markets-latam-friday-december-4-2026/",
+   "link_text": "Read The Rio Times"
+  },
+  {
+   "tag": "Prices / Weekly",
+   "headline": "Brent Falls More Than 1% Toward $91 but Is Still Up About 3% on the Week",
+   "body": "Trading Economics reports Brent dropped on Friday, extending the previous session's losses, with its page showing a price near $91.4–91.6 and a daily decline of about 1.4–1.6%; the TradingView quote we use is $91.63, down 1.41%. The benchmark remains up roughly 3% on the week, which would snap a five-week losing run, but is down about 6.8% over the past month and up about 43.7% year over year. The site notes traders are weighing the rising supply threat from Iran's tanker attacks against recovering Gulf loadings, higher US inventories and a possible supply surplus. Trading Economics' Q4 forecast is $95.58 and its 12-month estimate is $112.40, well above spot, though such models lag the tape. The takeaway is that a weekly gain masks a deteriorating daily trend, which matters for how the weekend headlines are priced.",
+   "link_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "link_text": "Read Trading Economics"
+  },
+  {
+   "tag": "OPEC+",
+   "headline": "OPEC+ Has Deferred 2027 Baseline Decisions Until June 6 — Consultations Run to March",
+   "body": "CNBC Africa reported after the November 29 ministerial that OPEC+ reached no agreement on key issues after Iraq challenged a production capacity assessment meant to guide 2027 targets, saying it would continue consultations and assess market developments, with a decision on baselines set for June 6 or earlier if conditions permit. Earlier, on November 1, the seven-country subgroup of Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman kept December production levels unchanged and paused increases, according to the OPEC statement and wire coverage, with most members already producing below targets because of Gulf disruption. We found no new OPEC+ announcement today. For crude, the lack of a framework leaves a potential 2027 surplus unmanaged, and any signal of an Iraqi exit or a Saudi market-share push would weigh on the back of the curve.",
+   "link_url": "https://www.cnbcafrica.com/2026/oil-prices-set-for-first-monthly-decline-since-june-as-rifts-emerge-at-opec-meeting",
+   "link_text": "Read CNBC Africa"
+  },
+  {
+   "tag": "Natural Gas",
+   "headline": "US Natural Gas Slips 2.05% to $3.58 as Warm Weather Limits Heating Demand; Storage 2.6% Above Average",
+   "body": "Trading Economics shows US natural gas at $3.584/MMBtu on Friday, down $0.08 or 2.05%, though it is still up 21.62% over the past month and down 32.24% from a year ago. Stockpiles fell by 24 Bcf in the week ended November 27, roughly in line with expectations, leaving inventories 2.6% above the five-year seasonal average. Warmer-than-normal weather through December 18 is limiting near-term heating demand, even as feedgas to US LNG plants remains strong and preliminary LSEG data showed a record 12.06 million metric tons of US LNG exports in November. Lower 48 output reached 115.73 Bcf/d in early December, on track for a monthly record. The gas price had approached a more than nine-month high near $3.75 earlier in the week. For oil, softer gas reduces the fuel-switching support that helped keep distillates elevated this autumn.",
+   "link_url": "https://tradingeconomics.com/commodity/natural-gas",
+   "link_text": "Read Trading Economics"
+  },
+  {
+   "tag": "Macro / Demand",
+   "headline": "Weak US Jobs Report and Equity Sell-Off Add Demand Worries — S&P 500 Down 1.47%, VIX Up 17%",
+   "body": "The Rio Times says a weak US jobs report raised concerns about slower fuel consumption on Friday, and the S&P 500 closed at 7,297, down 1.47%, while the VIX rose 17.39% to 21.67. The dollar index eased 0.09% to 104.94 and the US 10-year yield fell 7 basis points to 5.02%, moves that would normally support oil, yet crude still fell, which the outlet cites as evidence of how strongly supply and demand factors dominated. The US Oil Fund proxy dropped 1.14% and is 18.3% below its October 23 high. The article notes lower prices hurt state producers such as Ecopetrol and Petrobras, whose shares are down 17.63% and 12.29% over 20 sessions. For crude and diesel, a softer US labour market threatens trucking and industrial diesel demand, which has been the key support for distillates against rising stocks.",
+   "link_url": "https://www.riotimesonline.com/oil-markets-latam-friday-december-4-2026/",
+   "link_text": "Read The Rio Times"
+  },
+  {
+   "tag": "Supply Recovery",
+   "headline": "Gulf Loadings Back Above 80% of Pre-War Levels in November, Weighing on Prices",
+   "body": "Trading Economics reports that crude, condensate and refined product loadings from the Gulf recovered to more than 80% of pre-war levels in November, a key factor behind crude's recent weakness despite continuing attacks. The same report points to higher US crude inventories and stronger refinery activity after the Wednesday EIA data, and notes analysts had flagged a possible supply surplus as early as this quarter. Our retrieved sources conflict on how complete the recovery is, since Iran's tanker attacks and the Hormuz mine reports suggest transits remain risky, so we treat the figure as indicative rather than final. For crude, each additional percentage point of recovered loadings erodes the case for a persistent war premium. For diesel, restored Gulf product exports bear directly on gasoil, which helps explain why the contract fell 4.76% today, more than three times as much as Brent.",
+   "link_url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "link_text": "Read Trading Economics"
+  }
+ ],
+ "events": [
+  {
+   "date": "Dec 5–6 — Weekend",
+   "name": "Hormuz Weekend Headline Risk",
+   "impact": "With Iran's Revolutionary Guards claiming tankers struck mines and Trading Economics reporting stepped-up tanker attacks, the weekend is a gap-risk window. A confirmed strike on a loaded tanker or Gulf facility could open Monday several dollars higher, while a quiet weekend would extend the surplus-led drift.",
+   "market_impact": "Main upside gap risk: +$3–6/bbl on a confirmed hit.",
+   "risk": "Very High"
+  },
+  {
+   "date": "Dec 7",
+   "name": "Monday Open: Does Gasoil Stabilize After a 4.76% Drop?",
+   "impact": "Gasoil at $1,049.75/mt has dropped about $52.50 in a session. Monday shows whether buyers step in at the lower level or whether the distillate premium continues to deflate. A further slide would pressure diesel cracks, while a bounce would suggest the move was overextended into the weekend.",
+   "market_impact": "±$20–40/mt on the open.",
+   "risk": "High"
+  },
+  {
+   "date": "Dec 9",
+   "name": "EIA Weekly Petroleum Status Report (Week to Dec 4)",
+   "impact": "The next print tests whether the 3.3 million-barrel crude build and stronger refinery activity continue. A fifth consecutive crude build would deepen the oversupply narrative and pressure gasoil, while a distillate draw would support diesel cracks.",
+   "market_impact": "±$1–3/bbl; sets demand narrative.",
+   "risk": "High"
+  },
+  {
+   "date": "Through Dec 18",
+   "name": "US Weather and Natural Gas Storage",
+   "impact": "Warmer-than-normal weather through December 18 limits heating demand while storage sits 2.6% above average. Softer gas reduces fuel-switching support for distillates, so a sustained mild spell is mildly bearish for gasoil, whereas a cold shift would lift gas and diesel together.",
+   "market_impact": "Secondary: gas ±5% on forecast shifts.",
+   "risk": "Low"
+  },
+  {
+   "date": "Dec–Mar",
+   "name": "OPEC+ Capacity-Assessment Consultations",
+   "impact": "With consultations running to March and the baseline decision slated for June 6, the group has no formal tool to respond to a 2027 surplus. Any Iraqi exit signal or Saudi market-share move would be sharply bearish for the back of the curve.",
+   "market_impact": "Forward-looking; anchors the 2027 floor.",
+   "risk": "Medium"
+  }
+ ],
+ "verdict": {
+  "paragraphs": [
+   "Yesterday's column said supply data lead and headlines follow, and advised leaning against rallies. Today confirmed it, with a vengeance in diesel: Brent is at <strong>$91.63/bbl</strong> (▼ −1.41% (−$1.31)) and gasoil at <strong>$1,049.75/mt</strong> (▼ −4.76% (−$52.50)). A drop of nearly five percent in the product benchmark on a Friday is a positioning event as much as a fundamental one, and I would not extrapolate it linearly.",
+   "<strong>My read on today:</strong> The drivers were stacked bearish. Crude and gasoline builds from the EIA, stronger refinery runs, a weak US jobs report, a risk-off equity tape and Gulf loadings back above 80% of pre-war levels all pointed the same way. The Hormuz mine claim from Iran's Revolutionary Guards slowed the move, but it was unverified in the sources I retrieved, and the market treated it as a risk rather than a supply loss.",
+   "<strong>The bigger picture:</strong> OPEC+ has pushed its hardest decisions to the first half of 2027, so there is no policy backstop for a surplus. Natural gas, still up over 20% on the month but slipping as warm weather limits demand, no longer gives distillates much fuel-switching support. Brent remains up roughly 3% on the week, which tells us the floor is being tested but not broken.",
+   "My call: <strong>Brent trades $88–$94 on Monday</strong>, with a downward bias unless the weekend brings a confirmed tanker or infrastructure strike. <strong>Gasoil is oversold in the short run but the trend is down; respect the weekend gap risk from Hormuz.</strong>"
+  ],
+  "disclaimer": "Disclaimer: This represents independent market opinion and does not constitute investment advice. Oil markets carry substantial risk. Always consult a qualified financial advisor before trading.",
+  "meters": [
+   {
+    "name": "Supply Tightness",
+    "label": "Easing",
+    "tone": "bullish",
+    "pct": 42
+   },
+   {
+    "name": "Geopolitical Risk",
+    "label": "Elevated",
+    "tone": "bearish",
+    "pct": 72
+   },
+   {
+    "name": "Demand Response",
+    "label": "Softening",
+    "tone": "bullish",
+    "pct": 45
+   },
+   {
+    "name": "Surplus Narrative",
+    "label": "Bearish (Price)",
+    "tone": "bullish",
+    "pct": 70
+   },
+   {
+    "name": "Shipping Disruption",
+    "label": "Price-Supportive",
+    "tone": "bearish",
+    "pct": 66
+   },
+   {
+    "name": "Spare-Capacity Buffer",
+    "label": "Thin",
+    "tone": "bearish",
+    "pct": 38
+   }
+  ],
+  "call": {
+   "label": "Today's Price Call — Brent Crude",
+   "value": "$88 – $94",
+   "bias": "Bias: Lower — Weekend Hormuz Gap Risk Up ▼"
+  },
+  "watch_levels": {
+   "resistance": "$94–$95",
+   "support": "$88–$89",
+   "breakout": ">$95 (confirmed tanker or Gulf infrastructure hit)",
+   "breakdown": "<$87 (fifth EIA build / OPEC+ rift widens)"
+  }
+ }
+}
