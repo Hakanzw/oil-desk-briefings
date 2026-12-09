@@ -1,0 +1,217 @@
+{
+  "date_long": "Wednesday, December 9, 2026",
+  "date_slug": "dec9-2026",
+  "volume": "Vol. I — No. 132",
+  "dateline": "Harare, Zimbabwe",
+  "sources": "Reuters (via PrimeXBT/Investing.com), The National, Trading Economics, EIA, DOE, TradingView",
+  "ticker": [
+    "BRENT CRUDE (Feb '27) $90.90/bbl ▲ +0.17% (+$0.15)",
+    "LOW SULPHUR GASOIL (ULS1!) $1,050.00/mt ▲ +0.48% (+$5.00)",
+    "NATURAL GAS (US) ~$3.59 ▼ −0.47% — RECORD OUTPUT, MILD WEATHER, STORAGE 4.5% ABOVE NORMAL (TRADING ECONOMICS)",
+    "BRENT REBOUNDS FROM TWO-WEEK LOW AS HORMUZ TANKER FIRES OFFSET SURPLUS FEARS",
+    "IRGC: FOUR TANKERS HIT MINES; UKMTO: LNG CARRIER STRUCK NE OF KHASAB",
+    "PVM: BRENT RANGE-BOUND $88–$98 — NO NEAR-TERM DE-ESCALATION",
+    "CHINA NOVEMBER CRUDE IMPORTS 12.24M BPD — HIGHEST SINCE FEBRUARY",
+    "EIA CRUDE STOCKS 422.2M BBL (+3.3M) LAST PRINT; API SHOWED +2.231M BBL BUILD; SPR 267.1M, LOWEST SINCE 1982"
+  ],
+  "prices": [
+    {
+      "label": "Brent Crude (Feb '27)",
+      "value": "$90.90/bbl",
+      "change": "▲ +0.17% (+$0.15)",
+      "direction": "up"
+    },
+    {
+      "label": "Low Sulphur Gasoil (ULS1!)",
+      "value": "$1,050.00/mt",
+      "change": "▲ +0.48% (+$5.00)",
+      "direction": "up"
+    },
+    {
+      "label": "WTI Crude (Tue, Reuters)",
+      "value": "$82.45/bbl",
+      "change": "▲ +1.05% (Tue 1125 GMT)",
+      "direction": "up"
+    },
+    {
+      "label": "US Strategic Petroleum Reserve (DOE)",
+      "value": "267.1M bbl",
+      "change": "▼ −3.4M bbl, lowest since 1982",
+      "direction": "down"
+    },
+    {
+      "label": "Natural Gas (US)",
+      "value": "$3.59",
+      "change": "▼ −0.47% (Trading Economics)",
+      "direction": "down"
+    }
+  ],
+  "lead": {
+    "eyebrow": "⚡ Wednesday Open — Brent Steadies at $90.90/bbl, Gasoil $1,050.00/mt as Hormuz Fires Meet a Loosening Balance",
+    "headline": "Brent Edges Up +0.17% to $90.90/bbl and Gasoil Gains +0.48% to $1,050.00/mt as Tanker Fires in Hormuz Offset Surplus Signals — PVM Sees $88–$98 Range",
+    "paragraphs": [
+      "Crude steadied on Wednesday after four sessions of losses. Brent (Feb '27) is quoted at <strong>$90.90/bbl, ▲ +0.17% (+$0.15)</strong>, while Low Sulphur Gasoil (ULS1!) is at <strong>$1,050.00/mt, ▲ +0.48% (+$5.00)</strong>. The bounce follows Tuesday's session, in which, per Reuters, both benchmarks touched two-week lows before recovering; by 1125 GMT Brent was up 0.85% at $90.65 and WTI up 1.05% at $82.45. The pattern is telling: dips toward $89 are being bought on Gulf shipping risk, while rallies above $91 meet resistance from a market increasingly convinced that 2027 will be well supplied. Gasoil's larger percentage move continues to make distillate the most sensitive leg of the complex, and the day's EIA inventory report is the next scheduled test.",
+      "The Strait of Hormuz remains the swing factor. Iran's Revolutionary Guards navy said Monday that <strong>four oil tankers caught fire after hitting naval mines</strong>, according to Iranian state media as relayed by Reuters, while UKMTO reported an LNG tanker struck by an unknown projectile northeast of Khasab, Oman. ANZ noted that Iran has so far focused on tankers using the Oman lane, and warned the risk to flows would be <em>\"much higher\"</em> if attacks reached vessels near Fujairah, where ship-to-ship crude transfers are a key route for regional producers. Kpler estimates Hormuz clearances excluding Iranian-origin cargoes at about 9 million bpd, roughly 53% of the pre-war 17.1 million bpd — a recovery that remains partial and exposed to every new incident.",
+      "Against that, the supply signals lean bearish. PVM Oil Associates' Tamas Varga attributed the recent decline to rising global distillate stocks and Middle East crude supply, and sees Brent in a <strong>\"range-bound market of $88–$98\"</strong> with no near-term hope of de-escalation in Ukraine or the Persian Gulf. Russia's Alexander Novak said OPEC+ will keep current quotas into 2027, Saudi Aramco has cut January Asian prices to their lowest in decades, and China's November crude imports hit 12.24 million bpd, the highest since February. For diesel, the question is whether strong Chinese buying and a thin SPR can hold distillate cracks even as crude stocks build."
+    ],
+    "link_url": "https://primexbt.com/news/oil-rises-as-hormuz-tanker-fires-outweigh-signs-of-improving-supply/",
+    "link_text": "Read Reuters (via PrimeXBT)",
+    "stats": [
+      {
+        "num": "$90.90",
+        "desc": "Brent Crude (Feb '27), ▲ +0.17% (+$0.15) (TradingView)"
+      },
+      {
+        "num": "$1,050.00/mt",
+        "desc": "Low Sulphur Gasoil (ULS1!), ▲ +0.48% (+$5.00)"
+      },
+      {
+        "num": "~53%",
+        "desc": "Hormuz Clearances vs. Pre-War 17.1M bpd Level (Kpler)"
+      },
+      {
+        "num": "$88–$98",
+        "desc": "Brent Range Seen by PVM Oil Associates"
+      }
+    ]
+  },
+  "news": [
+    {
+      "tag": "Hormuz / Shipping",
+      "headline": "IRGC Says Four Tankers Hit Mines; UKMTO Reports LNG Carrier Struck Near Khasab",
+      "body": "Iran's Revolutionary Guards navy said on Monday that four oil tankers caught fire after colliding with naval mines, according to state media cited by Reuters; the figure was three in some earlier accounts. Separately, UKMTO said an LNG tanker was struck by an unknown projectile and caught fire northeast of Khasab, Oman. None of the Iranian claims has been independently verified. ANZ analysts observed that Iran has so far concentrated on vessels using the Oman lane, and cautioned that attacks extending to the Fujairah area, where ship-to-ship crude transfers are an important route for regional producers, would raise the risk to flows far more sharply. For crude and diesel the near-term effect is higher insurance, rerouting and freight costs rather than a verified physical loss of supply, which explains the muted price response.",
+      "link_url": "https://primexbt.com/news/oil-rises-as-hormuz-tanker-fires-outweigh-signs-of-improving-supply/",
+      "link_text": "Read Reuters (via PrimeXBT)"
+    },
+    {
+      "tag": "Market View",
+      "headline": "PVM: Brent Range-Bound at $88–$98 With No Near-Term Hope of De-Escalation",
+      "body": "PVM Oil Associates' Tamas Varga told Reuters that rising global distillate stocks and Middle East crude supply drove the recent decline, and that he sees a <em>\"range-bound market of $88–$98\"</em> given no near-term prospect of de-escalation in Ukraine or the Persian Gulf. Brent touched two-week lows on Tuesday before recovering to about $90.65 by mid-session, and has now settled into the lower half of that band. The framing matters for traders: the downside is cushioned by persistent Gulf risk, while the upside is capped by evidence of surplus. For diesel, rising distillate stocks globally are the more important signal, because they argue against a sustained spike in gasoil even if crude rallies on a headline.",
+      "link_url": "https://primexbt.com/news/oil-rises-as-hormuz-tanker-fires-outweigh-signs-of-improving-supply/",
+      "link_text": "Read Reuters (via PrimeXBT)"
+    },
+    {
+      "tag": "OPEC+ / Saudi Pricing",
+      "headline": "Novak: OPEC+ Keeps Quotas Into 2027 While Aramco Cuts Asian Prices to Decades-Low Levels",
+      "body": "Russian Deputy Prime Minister Alexander Novak said over the weekend that OPEC+ will keep current crude output quotas into 2027, leaving the dispute over the capacity review that will set future baselines unresolved. In parallel, Saudi Aramco cut its January crude prices for Asian customers to their lowest in decades, according to Reuters. Together the signals say producers are prioritising volume and market share over price defence at a time when the IEA says global supply has outpaced demand for the first time since the war began. For crude, flat quotas plus discounting weigh on Dubai-linked benchmarks and, with a lag, on Brent. For diesel, cheaper Asian crude supports refinery runs and distillate output, a mild bearish factor for gasoil cracks.",
+      "link_url": "https://primexbt.com/news/oil-rises-as-hormuz-tanker-fires-outweigh-signs-of-improving-supply/",
+      "link_text": "Read Reuters (via PrimeXBT)"
+    },
+    {
+      "tag": "China Demand",
+      "headline": "China's November Crude Imports Jump to 12.24M bpd, Highest Since February",
+      "body": "Official Chinese customs data cited by Reuters showed the country imported 50.31 million metric tons of crude in November, equal to about 12.24 million barrels per day and the highest daily rate since February. The figure is a counterweight to the glut narrative: cheap Middle East barrels, including Saudi cargoes offered at decades-low Asian premiums, are being absorbed by the world's largest importer, whether into refinery runs or strategic and commercial storage. For crude, strong Chinese buying provides a floor under the Dubai and Brent complex near $88. For diesel, higher Chinese runs can eventually add to product exports, so gasoil traders will watch export quotas and refinery margins for signs that the import strength turns into additional distillate supply.",
+      "link_url": "https://primexbt.com/news/oil-rises-as-hormuz-tanker-fires-outweigh-signs-of-improving-supply/",
+      "link_text": "Read Reuters (via PrimeXBT)"
+    },
+    {
+      "tag": "Inventories",
+      "headline": "EIA: Crude Stocks Up 3.3M Bbl to 422.2M in Last Print; SPR at 267.1M, Lowest Since 1982",
+      "body": "The latest EIA weekly figures available show US commercial crude inventories rose 3.3 million barrels to 422.2 million in the week ended November 27, with gasoline up 1.1 million barrels, as reported by The National. Department of Energy data cited by Reuters show the Strategic Petroleum Reserve fell about 3.4 million barrels to 267.1 million, the lowest since records began in 1982. A related Reuters headline also noted an API-reported crude build of 2.231 million barrels versus a forecast 1.5 million. Today's EIA report is the next test: a further build would reinforce the glut thesis for crude, while a distillate draw would support gasoil. The thin SPR also leaves the US with less emergency cushion against a Gulf shock.",
+      "link_url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+      "link_text": "Read The National"
+    },
+    {
+      "tag": "Natural Gas",
+      "headline": "US Natural Gas Slips to About $3.59 as Record Output and Mild Weather Offset Record LNG Feedgas",
+      "body": "US natural gas traded near $3.59 per MMBtu on December 9, down about 0.47%, according to Trading Economics. Lower 48 output has averaged roughly 115.46 bcfd in December so far, a monthly record, while storage was estimated 4.5% above normal for the week ended December 4 and forecasts call for mostly mild weather through December 19. Supporting prices, LNG feedgas deliveries have averaged about 19.8 bcfd, also a record. The prices cited are CFD-based rather than official settlements. For oil, the read-through is that abundant, cheap US gas limits fuel switching toward distillate in power and industry, while record LNG exports tie gas markets to the same Gulf chokepoint risks that move crude.",
+      "link_url": "https://tradingeconomics.com/commodity/natural-gas",
+      "link_text": "Read Trading Economics"
+    }
+  ],
+  "events": [
+    {
+      "date": "Dec 9 — Today",
+      "name": "EIA Weekly Petroleum Status Report",
+      "impact": "The first hard US inventory print since the 3.3 million barrel crude build to 422.2 million. With the API reporting a 2.231 million barrel build versus a 1.5 million forecast, the bar for a bearish surprise is set. Distillate stocks matter most for ULS1!, and the SPR, at its lowest since 1982, will be watched for continued draws. A larger build would extend the surplus narrative and pressure Brent toward $88.",
+      "market_impact": "±$1–2/bbl; distillates key for gasoil.",
+      "risk": "Medium"
+    },
+    {
+      "date": "Dec 9–15",
+      "name": "Hormuz Mine and Tanker Incident Verification",
+      "impact": "Verification of the IRGC claim that four tankers hit mines, and of the UKMTO report on the LNG carrier, will determine whether this is a pattern. Insurers and charterers react to confirmed incidents, raising war-risk premia and freight even if flows barely change. An attack extending toward Fujairah, flagged by ANZ as the key escalation, would hit ship-to-ship crude transfers and could add several dollars quickly.",
+      "market_impact": "Upside tail risk; headline-driven, ±$2–4/bbl.",
+      "risk": "Very High"
+    },
+    {
+      "date": "Dec 9–31",
+      "name": "OPEC+ Capacity Review and Saudi Market-Share Push",
+      "impact": "With quotas held into 2027 and the capacity dispute unresolved, markets watch whether Iraq, Russia or others match Aramco's decades-low Asian prices. Follow-through would signal the start of a share battle, pressuring the Brent-Dubai spread and the lower end of PVM's $88–$98 range, with a retest of November lows possible if the EIA and IEA data stay bearish.",
+      "market_impact": "Structural bearish pressure into Q1 2027.",
+      "risk": "Medium"
+    },
+    {
+      "date": "Dec 9–31",
+      "name": "Hormuz Flow Recovery (Kpler Clearances)",
+      "impact": "Kpler puts clearances at about 9 million bpd, roughly 53% of the pre-war 17.1 million bpd. Each step up in transits adds to the 2027 surplus the IEA and Rystad flag, while stalls keep a risk premium in prices. Weekly clearance data are a leading indicator for both Brent and Asian-bound diesel cargoes, especially as Chinese imports are running at 12.24 million bpd.",
+      "market_impact": "Governs pace of supply return; ±$2–3/bbl.",
+      "risk": "High"
+    },
+    {
+      "date": "Dec 9–31",
+      "name": "US–Iran Diplomatic Standoff and Thin Year-End Liquidity",
+      "impact": "PVM sees no near-term hope of de-escalation in the Persian Gulf. A new escalation would revive the war premium quickly, while a surprise diplomatic opening would accelerate Hormuz normalization and add to the surplus. Thin liquidity into the holidays can exaggerate moves in either direction, and gasoil's higher volatility makes it the first place any shock will show.",
+      "market_impact": "Binary tail risk either side of $88–$98 range.",
+      "risk": "High"
+    }
+  ],
+  "verdict": {
+    "paragraphs": [
+      "Yesterday's issue called for Brent at $86–$92 with a bias to the lower half. The tape delivered a two-week low early in Tuesday's session, then recovered, and Brent now sits at $90.90/bbl, ▲ +0.17% (+$0.15), comfortably inside that range. The lesson is that the selloff has found buyers near $89 where Gulf shipping risk is real: four tankers reportedly hit mines and an LNG carrier was struck near Khasab. But the bounce is modest, and the market is not paying up for headlines the way it did earlier in the year.",
+      "<strong>My read on today:</strong> The balance is mildly bearish but the tape is stabilising. OPEC+ holding quotas into 2027, Aramco's decades-low Asian prices and rising global distillate stocks all point to surplus, yet China's 12.24 million bpd November imports show demand soaking up cheap barrels. Gasoil at $1,050.00/mt, ▲ +0.48% (+$5.00), is outperforming crude on the day, which is the first sign diesel may be finding a floor after last week's slide. The EIA report is the swing catalyst.",
+      "<strong>The bigger picture:</strong> PVM's $88–$98 range is a fair description of a market caught between two stories. Hormuz clearances at roughly 53% of pre-war levels mean supply is still impaired, and the SPR at its lowest since 1982 leaves little cushion. But the IEA's finding that supply has outpaced demand, and the prospect of a large 2027 surplus, cap rallies. A move toward Fujairah by attackers would be the escalation that breaks the range upward; a clean EIA build and a Saudi share war would break it downward.",
+      "My call: <strong>Brent trades $88–$93 today</strong>, with a slight upward bias while Gulf headlines remain active but with limited conviction ahead of the EIA print. A hold above $89 keeps the range intact; a close below $88 would open the mid-$80s. <strong>The market is trading the glut, but the Gulf keeps a floor under it.</strong> Watch gasoil versus Brent: continued ULS1! strength would confirm a diesel-led stabilisation."
+    ],
+    "disclaimer": "Disclaimer: This represents independent market opinion and does not constitute investment advice. Oil markets carry substantial risk. Always consult a qualified financial advisor before trading.",
+    "meters": [
+      {
+        "name": "Supply Tightness",
+        "label": "Easing",
+        "tone": "bullish",
+        "pct": 38
+      },
+      {
+        "name": "Geopolitical Risk",
+        "label": "Elevated",
+        "tone": "bearish",
+        "pct": 68
+      },
+      {
+        "name": "Demand Response",
+        "label": "Firm (China)",
+        "tone": "bearish",
+        "pct": 55
+      },
+      {
+        "name": "OPEC+ Policy",
+        "label": "Steady — Bearish",
+        "tone": "bullish",
+        "pct": 62
+      },
+      {
+        "name": "Diplomatic Progress",
+        "label": "Stalled",
+        "tone": "bearish",
+        "pct": 25
+      },
+      {
+        "name": "2027 Surplus Pressure",
+        "label": "Bearish (Price)",
+        "tone": "bullish",
+        "pct": 70
+      }
+    ],
+    "call": {
+      "label": "Today's Price Call — Brent Crude",
+      "value": "$88 – $93",
+      "bias": "Bias: Range-Bound, Slight Upside on Gulf Risk ▲"
+    },
+    "watch_levels": {
+      "resistance": "$93–$95",
+      "support": "$88–$89",
+      "breakout": ">$98 (Fujairah attack / verified flow loss)",
+      "breakdown": "<$86 (bearish EIA + Saudi share war)"
+    }
+  }
+}
