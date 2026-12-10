@@ -1,0 +1,217 @@
+{
+  "date_long": "Thursday, December 10, 2026",
+  "date_slug": "dec10-2026",
+  "volume": "Vol. I — No. 133",
+  "dateline": "Harare, Zimbabwe",
+  "sources": "CNBC, Reuters (via RTÉ), EIA, API, Goldman Sachs, Trading Economics, TradingView",
+  "ticker": [
+    "BRENT CRUDE (Feb '27) $89.94/bbl ▲ +0.27% (+$0.24)",
+    "LOW SULPHUR GASOIL (ULS1!) $1,025.50/mt ▼ −1.35% (−$14.00)",
+    "NATURAL GAS (US) ~$3.68 ▲ +0.83% — RECORD LNG FEED OFFSETS MILD WEATHER (TRADING ECONOMICS)",
+    "EIA: CRUDE +2.4M BBL TO 424.6M; DISTILLATES +5.9M, NEARLY 4M ABOVE FORECAST",
+    "BRENT SETTLED $89.70 WEDNESDAY, LOWEST CLOSE IN OVER TWO WEEKS; WTI $82.01",
+    "HOUTHI DRONES HIT SAUDI GAS FACILITY AND RIYADH'S KINGDOM TOWER",
+    "FED HIKES 25 BPS AND SIGNALS MORE; STRONGER DOLLAR WEIGHS ON CRUDE",
+    "MORGAN STANLEY CUTS Q1 2027 BRENT FORECAST TO $95 FROM $100"
+  ],
+  "prices": [
+    {
+      "label": "Brent Crude (Feb '27)",
+      "value": "$89.94/bbl",
+      "change": "▲ +0.27% (+$0.24)",
+      "direction": "up"
+    },
+    {
+      "label": "Low Sulphur Gasoil (ULS1!)",
+      "value": "$1,025.50/mt",
+      "change": "▼ −1.35% (−$14.00)",
+      "direction": "down"
+    },
+    {
+      "label": "WTI Crude (Wed settle, CNBC)",
+      "value": "$82.01/bbl",
+      "change": "▼ −0.34% (−$0.28)",
+      "direction": "down"
+    },
+    {
+      "label": "US Crude Stocks (EIA, wk to Dec 4)",
+      "value": "424.6M bbl",
+      "change": "▲ +2.4M bbl vs +1.3M expected",
+      "direction": "up"
+    },
+    {
+      "label": "Natural Gas (US)",
+      "value": "$3.68",
+      "change": "▲ +0.83% (Trading Economics)",
+      "direction": "up"
+    }
+  ],
+  "lead": {
+    "eyebrow": "⚡ Thursday Open — Brent $89.94/bbl, Gasoil $1,025.50/mt as a Distillate Glut Hits Diesel",
+    "headline": "Brent Ticks Up +0.27% to $89.94/bbl but Gasoil Slides −1.35% to $1,025.50/mt After EIA Shows a 5.9M-Barrel Distillate Build",
+    "paragraphs": [
+      "Crude is holding just under $90 while diesel is doing the heavy lifting on the downside. Brent (Feb '27) is quoted at <strong>$89.94/bbl, ▲ +0.27% (+$0.24)</strong>, while Low Sulphur Gasoil (ULS1!) is at <strong>$1,025.50/mt, ▼ −1.35% (−$14.00)</strong>. The divergence follows Wednesday's session, in which, per CNBC, Brent settled down $1.05, or 1.16%, at $89.70, its lowest close in more than two weeks, and WTI slipped 28 cents to $82.01. The overnight bounce in Brent looks like bargain-hunting after that two-week low, whereas gasoil is repricing the single most bearish line in the US inventory report: a distillate build far larger than anyone expected.",
+      "The EIA said commercial crude stocks rose <strong>2.4 million barrels to 424.6 million</strong> in the week ended December 4, against the 1.3 million-barrel gain analysts polled by Reuters expected. Gasoline rose 4.4 million barrels, and <strong>distillates (diesel and heating oil) jumped 5.9 million barrels</strong>, nearly 4 million above forecasts. The API had flagged the direction on Tuesday, with a 2.23 million-barrel crude build and a 5.06 million-barrel distillate build. For a diesel-driven market this is the print that matters: it confirms that product supply is outrunning demand just as mild winter weather limits heating-oil pull, and it explains why ULS1! is giving back more than a full percentage point while crude barely moves.",
+      "Geopolitics keeps a floor under Brent, but the floor is shallow. Houthi drones struck a gas facility in Khamis Mushait, Saudi Arabia, and damaged Riyadh's Kingdom Tower, injuring 13 people, the third strike on a building in the capital's central district in under a week. Washington added sanctions on a network shipping Iranian oil, with Treasury Secretary Scott Bessent saying Iran could no longer export oil. Yet Goldman Sachs says Gulf exports in November held at 88% of 2025's daily average, so shippers have largely adapted. PVM's Tamas Varga argues risk premiums have been <em>\"severely decapitated,\"</em> effectively capping prices, while a Fed rate hike strengthens the dollar and adds a macro headwind."
+    ],
+    "link_url": "https://www.cnbc.com/amp/2026/12/09/oil-wti-brent-prices-hormuz.html",
+    "link_text": "Read CNBC",
+    "stats": [
+      {
+        "num": "$89.94",
+        "desc": "Brent Crude (Feb '27), ▲ +0.27% (+$0.24) (TradingView)"
+      },
+      {
+        "num": "$1,025.50/mt",
+        "desc": "Low Sulphur Gasoil (ULS1!), ▼ −1.35% (−$14.00)"
+      },
+      {
+        "num": "+5.9M bbl",
+        "desc": "EIA Distillate Build, Week to Dec 4 (≈4M above forecast)"
+      },
+      {
+        "num": "88%",
+        "desc": "Gulf Oil Exports in November vs 2025 Daily Average (Goldman Sachs)"
+      }
+    ]
+  },
+  "news": [
+    {
+      "tag": "Inventories",
+      "headline": "EIA: Crude Up 2.4M Bbl to 424.6M, Distillates Surge 5.9M, Gasoline +4.4M",
+      "body": "The Energy Information Administration reported that US commercial crude inventories rose 2.4 million barrels to 424.6 million in the week ended December 4, well above the 1.3 million-barrel increase analysts polled by Reuters had forecast. Gasoline stocks climbed 4.4 million barrels, also above expectations, while distillate stocks (diesel and heating oil) rose 5.9 million barrels, nearly 4 million more than analysts expected. The American Petroleum Institute had signalled the build a day earlier with crude +2.23 million, gasoline +5.15 million and distillates +5.06 million. For crude the report extends a run of builds and reinforces the surplus narrative; for diesel it is the sharper blow, because a build of this size in a week points to weak heating demand and ample refinery output, pressuring ULS1! and refining margins into year-end.",
+      "link_url": "https://www.cnbc.com/amp/2026/12/09/oil-wti-brent-prices-hormuz.html",
+      "link_text": "Read CNBC"
+    },
+    {
+      "tag": "Hormuz / Markets",
+      "headline": "Brent Settles at $89.70, Lowest Close in Over Two Weeks, as Shipping Adapts",
+      "body": "Brent futures settled down $1.05, or 1.16%, at $89.70 a barrel on Wednesday, while WTI finished at $82.01, down 28 cents, according to CNBC. Attacks on commercial shipping in the Strait of Hormuz continue to put a floor under prices, but Goldman Sachs data show Gulf oil exports in November held at 88% of their 2025 average daily level, suggesting shippers have largely adjusted. Phil Flynn of Price Futures Group said oil is lower because it is <em>\"somehow finding a way\"</em>. The message for traders is that the market is no longer paying large premiums for each incident. That limits upside in crude and, with distillate stocks building, leaves diesel more exposed to the downside than the headline Brent move suggests.",
+      "link_url": "https://www.cnbc.com/amp/2026/12/09/oil-wti-brent-prices-hormuz.html",
+      "link_text": "Read CNBC"
+    },
+    {
+      "tag": "Saudi Arabia / Houthis",
+      "headline": "Houthi Drones Hit Saudi Gas Facility and Riyadh's Kingdom Tower",
+      "body": "A Houthi drone struck a gas facility in Khamis Mushait in southern Saudi Arabia on Tuesday, according to the Saudi-led coalition, and a later attack damaged Riyadh's Kingdom Tower early on Wednesday, injuring 13 people, Reuters reported via RTÉ. It was the third strike on a building in Riyadh's central district in less than a week. Phillip Nova's Priyanka Sachdeva said the events highlight <em>\"the fragility of the supply recovery.\"</em> No oil export infrastructure was reported hit, which explains the restrained price reaction, but the escalation raises the tail risk of an attack on Saudi crude or product terminals. A strike on Red Sea or Gulf loading facilities would hit both crude and diesel flows to Europe and Asia.",
+      "link_url": "https://www.rte.ie/news/business/2026/1209/1602245-oil-prices-little-changed-amid-us-crude-stocks-rise/",
+      "link_text": "Read Reuters via RTÉ"
+    },
+    {
+      "tag": "Sanctions / Iran",
+      "headline": "US Sanctions Iranian Oil Shipping Network; Bessent Says Iran Can No Longer Export",
+      "body": "The US Treasury imposed new sanctions on a shipping network accused of carrying Iranian oil, and Treasury Secretary Scott Bessent said US pressure was <em>\"accelerating Iran's economic collapse\"</em> and that Iran could no longer export oil, according to Reuters. The claim is hard to verify and past enforcement drives have often been followed by rerouting through ship-to-ship transfers, so traders are treating it as a modest supply-side supportive headline rather than a game-changer. The measure also underscores that diplomacy remains stalled, consistent with PVM's view of no near-term de-escalation in the Gulf. For crude the sanctions add marginal tightness to sour barrels; for diesel, any loss of Iranian product and condensate would matter mainly for Asian markets.",
+      "link_url": "https://www.rte.ie/news/business/2026/1209/1602245-oil-prices-little-changed-amid-us-crude-stocks-rise/",
+      "link_text": "Read Reuters via RTÉ"
+    },
+    {
+      "tag": "Macro / Forecasts",
+      "headline": "Fed Hikes a Quarter Point and Signals More; Morgan Stanley Trims Brent Forecast to $95",
+      "body": "The US Federal Reserve raised interest rates by a quarter point and signalled further increases next year, strengthening the dollar, which tends to weigh on dollar-priced crude, CNBC reported. Separately Morgan Stanley said <em>\"near-term prices understate the risk to supply from the Middle East,\"</em> while lowering its Q1 2027 Brent average forecast to $95 a barrel from $100. The bank is therefore still well above spot near $90, implying it sees the current discount as unsustainable, but the cut itself reflects a looser balance. Higher rates also raise the cost of carrying inventory and could dampen industrial diesel demand, adding a second-order bearish factor for gasoil on top of the inventory data.",
+      "link_url": "https://www.cnbc.com/amp/2026/12/09/oil-wti-brent-prices-hormuz.html",
+      "link_text": "Read CNBC"
+    },
+    {
+      "tag": "Russia / Ukraine",
+      "headline": "Ukraine Strikes Krasnodar Oil Depots; Russia Mulls Converting Export Facilities to Imports",
+      "body": "Ukraine said it struck two oil depots in Russia's Krasnodar region, causing explosions and a large fire at one site, CNBC reported. Kommersant said Russia is considering converting some fuel export facilities to handle imports because Ukrainian drone strikes on refineries have created product shortages. The development is notable for diesel: Russia is a major exporter of gasoil and a loss of export capacity would normally tighten European supply. However, so far the market has largely looked through the disruption, as global distillate stocks are rising. A sustained shift of Russia from exporter to importer of fuel would be a meaningful upside risk for ULS1! that is not yet reflected in price.",
+      "link_url": "https://www.cnbc.com/amp/2026/12/09/oil-wti-brent-prices-hormuz.html",
+      "link_text": "Read CNBC"
+    }
+  ],
+  "events": [
+    {
+      "date": "Dec 10 — Today",
+      "name": "Post-EIA Distillate Repricing",
+      "impact": "Wednesday's 5.9 million-barrel distillate build, nearly 4 million above forecast, is being digested in gasoil, which is down 1.35% to $1,025.50/mt. Traders will watch whether ULS1! holds the $1,000 handle and how the Brent-gasoil crack evolves. Another bearish data point from Europe's ARA stocks would extend the slide, while any cold snap forecast could quickly reverse it.",
+      "market_impact": "Diesel-led downside risk; ±$10–20/mt.",
+      "risk": "Medium"
+    },
+    {
+      "date": "Dec 10–31",
+      "name": "Houthi Attacks on Saudi Targets",
+      "impact": "Three strikes on buildings in Riyadh's central district in under a week plus the Khamis Mushait gas facility hit show escalating reach. So far oil export infrastructure has been spared, but an attack on Red Sea or Gulf terminals would remove barrels and trigger a sharp risk bid in both crude and diesel, as well as higher insurance and freight costs.",
+      "market_impact": "Upside tail risk of $3–5/bbl on a hit to exports.",
+      "risk": "High"
+    },
+    {
+      "date": "Dec 10–31",
+      "name": "Hormuz Shipping Incidents and Gulf Export Recovery",
+      "impact": "Goldman says Gulf exports held at 88% of 2025's daily average in November, meaning shippers have adapted, yet mine and projectile incidents continue. Each new attack lifts insurance costs; each quiet week adds to the surplus narrative. PVM's $88–$98 range remains the framework, and a Brent close below $89 would test the lower edge.",
+      "market_impact": "Governs the range; ±$2–3/bbl.",
+      "risk": "High"
+    },
+    {
+      "date": "Dec 2026",
+      "name": "Fed Tightening and Dollar Strength",
+      "impact": "The quarter-point Fed hike and signal of more increases next year strengthen the dollar and raise financing costs for inventory holders. Oil tends to weaken when the dollar rises, and higher rates cloud the demand outlook for 2027. Thin holiday liquidity can amplify the response, particularly in gasoil, which is already under pressure from the inventory data.",
+      "market_impact": "Modest bearish macro headwind.",
+      "risk": "Medium"
+    },
+    {
+      "date": "Dec 10–31",
+      "name": "Russian Refinery Strikes and Fuel Export Capacity",
+      "impact": "Ukrainian strikes on Krasnodar depots and Russian refineries have created shortages that Kommersant says may push Moscow to convert export facilities for imports. If sustained, this removes Russian diesel from European and Mediterranean markets, supporting gasoil. The market has so far dismissed it given the US and global distillate builds.",
+      "market_impact": "Latent bullish factor for ULS1!.",
+      "risk": "Low"
+    }
+  ],
+  "verdict": {
+    "paragraphs": [
+      "Yesterday's issue called for Brent at $88–$93 with a slight upward bias on Gulf risk. The tape delivered a modest wobble: Brent settled at $89.70, its lowest close in over two weeks, then bounced to $89.94, ▲ +0.27% (+$0.24), comfortably inside the call. The upward bias did not pay off during the session, because the EIA data arrived bearish and Brent faded rather than rallied. The range itself, however, continues to hold, and dips toward $89 are still finding buyers.",
+      "<strong>My read on today:</strong> The weight of evidence is mildly bearish, led by diesel. Gasoil at $1,025.50/mt, ▼ −1.35% (−$14.00), is reacting to a 5.9 million-barrel distillate build, nearly 4 million above expectations, together with a 4.4 million-barrel gasoline build and a 2.4 million-barrel crude build. That is a clear sign that product supply is outrunning demand into a mild winter. A Fed rate hike and a firmer dollar add to the pressure, so any crude bounce looks vulnerable to selling.",
+      "<strong>The bigger picture:</strong> PVM's range of $88–$98 still frames the market, but the balance of risk is shifting. Goldman's 88% Gulf export recovery suggests shipping has adapted, and Varga's remark that risk premiums have been severely decapitated implies headline shocks now move prices less. Morgan Stanley's cut of its Q1 forecast to $95 still sits above spot, which says the bank sees the Middle East risk as underpriced, but the direction of travel for forecasts is lower. The SPR near multi-decade lows leaves a thin cushion if supply truly breaks.",
+      "My call: <strong>Brent trades $87.50–$92 today</strong>, with a slight downward bias after the inventory data and a firmer dollar. A hold above $89 keeps the range intact, while a close below $88 opens the mid-$80s. Gasoil is the weaker leg and could test $1,000/mt. <strong>The market is trading the glut, but Gulf fires and Houthi drones keep a floor under it.</strong> Watch the gasoil-Brent spread for confirmation of a diesel-led decline."
+    ],
+    "disclaimer": "Disclaimer: This represents independent market opinion and does not constitute investment advice. Oil markets carry substantial risk. Always consult a qualified financial advisor before trading.",
+    "meters": [
+      {
+        "name": "Supply Tightness",
+        "label": "Easing",
+        "tone": "bullish",
+        "pct": 36
+      },
+      {
+        "name": "Geopolitical Risk",
+        "label": "Elevated",
+        "tone": "bearish",
+        "pct": 68
+      },
+      {
+        "name": "Demand Response",
+        "label": "Soft (Distillates)",
+        "tone": "bullish",
+        "pct": 40
+      },
+      {
+        "name": "OPEC+ Policy",
+        "label": "Steady — Bearish",
+        "tone": "bullish",
+        "pct": 62
+      },
+      {
+        "name": "Diplomatic Progress",
+        "label": "Stalled",
+        "tone": "bearish",
+        "pct": 25
+      },
+      {
+        "name": "Macro / Dollar",
+        "label": "Headwind",
+        "tone": "bullish",
+        "pct": 60
+      }
+    ],
+    "call": {
+      "label": "Today's Price Call — Brent Crude",
+      "value": "$87.50 – $92",
+      "bias": "Bias: Range-Bound, Slight Downside on Distillate Glut ▼"
+    },
+    "watch_levels": {
+      "resistance": "$92–$94",
+      "support": "$88–$89",
+      "breakout": ">$98 (hit to Saudi/Gulf export infrastructure)",
+      "breakdown": "<$86 (further stock builds + strong dollar)"
+    }
+  }
+}
