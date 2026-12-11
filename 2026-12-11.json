@@ -1,0 +1,217 @@
+{
+  "date_long": "Friday, December 11, 2026",
+  "date_slug": "dec11-2026",
+  "volume": "Vol. I — No. 134",
+  "dateline": "Harare, Zimbabwe",
+  "sources": "CNBC, Kotak Neo, Oil & Gas Journal, EIA, IEA, Trading Economics, TradingView",
+  "ticker": [
+    "BRENT CRUDE (Feb '27) $88.03/bbl ▼ −2.38% (−$2.15)",
+    "LOW SULPHUR GASOIL (ULS1!) $992.50/mt ▼ −2.26% (−$23.00)",
+    "NATURAL GAS (US) ~$4.03 ▲ +1.48% — RECORD 20.0 BCFD LNG FEED, COLDER FORECASTS (TRADING ECONOMICS)",
+    "US HOUSE PASSES RESOLUTION LIMITING MILITARY ACTION AGAINST IRAN WITHOUT CONGRESS; EISENKOT REPLACES NETANYAHU",
+    "BRENT HEADS FOR NEARLY 3% WEEKLY LOSS; WTI ~$80.73",
+    "EIA: CRUDE +2.4M BBL TO 424.6M; DISTILLATES +5.9M; US GAS STORAGE −23 BCF",
+    "FED HIKES TO 4%–4.25%; DOLLAR INDEX NEAR 21-MONTH HIGH",
+    "OPEC+ DEFERS 2027 QUOTAS AS IRAQ DISPUTES CAPACITY ASSESSMENT"
+  ],
+  "prices": [
+    {
+      "label": "Brent Crude (Feb '27)",
+      "value": "$88.03/bbl",
+      "change": "▼ −2.38% (−$2.15)",
+      "direction": "down"
+    },
+    {
+      "label": "Low Sulphur Gasoil (ULS1!)",
+      "value": "$992.50/mt",
+      "change": "▼ −2.26% (−$23.00)",
+      "direction": "down"
+    },
+    {
+      "label": "WTI Crude (Kotak Neo)",
+      "value": "$80.73/bbl",
+      "change": "▼ −1.44% (−$1.18)",
+      "direction": "down"
+    },
+    {
+      "label": "US Crude Stocks (EIA, wk to Dec 4)",
+      "value": "424.6M bbl",
+      "change": "▲ +2.4M bbl vs +1.3M expected",
+      "direction": "up"
+    },
+    {
+      "label": "Natural Gas (US)",
+      "value": "$4.03",
+      "change": "▲ +1.48% (Trading Economics)",
+      "direction": "up"
+    }
+  ],
+  "lead": {
+    "eyebrow": "⚡ Friday Open — Brent $88.03/bbl, Gasoil $992.50/mt as Supply Glut and a Strong Dollar Break the Range",
+    "headline": "Brent Sinks −2.38% to $88.03/bbl and Gasoil Drops Below $1,000 at $992.50/mt as Surplus Forecasts, a Hawkish Fed and a Congressional Iran Vote Drain the Risk Premium",
+    "paragraphs": [
+      "The range that held crude through most of December gave way on Friday. Brent (Feb '27) is quoted at <strong>$88.03/bbl, ▼ −2.38% (−$2.15)</strong>, while Low Sulphur Gasoil (ULS1!) is at <strong>$992.50/mt, ▼ −2.26% (−$23.00)</strong>, its first print below the psychologically important $1,000/mt handle in this week's coverage. Thursday's settlement had Brent at $90.18, up 48 cents on tanker-attack worries, per CNBC, so the overnight slide erases that gain and more. Kotak Neo reports WTI near $80.73, down 1.44%, leaving both benchmarks on track for a weekly loss of nearly 3%. The move is broad rather than diesel-specific, which suggests macro and supply-outlook factors, not a single headline, are driving the tape. For diesel users and refiners, the practical message is that the crack spread is compressing as product prices fall faster than crude, which is typically a sign that inventories, rather than crude supply, are setting the marginal price.",
+      "Three forces converged. First, the supply outlook: the IEA's November Oil Market Report sees global supply rising 6.6 million bpd to 108.1 million bpd in 2027, mostly from recovering Gulf output, and expects the market to return to surplus in the fourth quarter. Trading house Centalion, JPMorgan and HSBC share that view. Second, the dollar: the Fed raised rates 25 basis points to <strong>4%–4.25%</strong> with projections pointing to possibly two more hikes in 2027, and the dollar index near 105.63 is close to a 21-month high, on track for a seventh straight weekly gain. Third, the EIA data: crude stocks rose 2.4 million barrels to 424.6 million against a 1.3 million forecast, and distillates added 5.9 million barrels. Taken together, the supply-and-demand arithmetic is tilting toward surplus just as the Gulf risk premium thins.",
+      "Geopolitics offers less support than a week ago. The US House passed a resolution restricting military action against Iran unless Congress authorizes it, and Gadi Eisenkot replaced Benjamin Netanyahu as Israeli prime minister, together lowering the perceived odds of escalation. Tanker attacks continue, and BOK Financial's Dennis Kissler noted ships avoiding the UAE's Fujairah port, but he said rising global supplies versus attacks is <em>\"keeping oil prices in a consolidated trading range.\"</em> With Friday's price, that range is under test: a close below $88 would open the mid-$80s, particularly for gasoil, where the $1,000 break is technical as well as fundamental. Traders should also note that holiday-period liquidity is thin, which can amplify moves once technical levels break, so Friday's weekly close carries more weight than usual."
+    ],
+    "link_url": "https://www.cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html",
+    "link_text": "Read CNBC",
+    "stats": [
+      {
+        "num": "$88.03",
+        "desc": "Brent Crude (Feb '27), ▼ −2.38% (−$2.15) (TradingView)"
+      },
+      {
+        "num": "$992.50/mt",
+        "desc": "Low Sulphur Gasoil (ULS1!), ▼ −2.26% (−$23.00)"
+      },
+      {
+        "num": "~3%",
+        "desc": "Brent and WTI Weekly Loss on Track (Kotak Neo)"
+      },
+      {
+        "num": "108.1M bpd",
+        "desc": "IEA 2027 Global Supply Projection, +6.6M bpd on Gulf Recovery"
+      }
+    ]
+  },
+  "news": [
+    {
+      "tag": "Markets",
+      "headline": "Brent Settled $90.18 Thursday as Tanker Attacks Offset Oversupply — Then Slid Overnight",
+      "body": "Brent futures rose 48 cents to settle at $90.18 a barrel on Thursday, while WTI fell 10 cents to $81.91, CNBC reported. Dennis Kissler of BOK Financial said crude was supported by tighter shipping numbers out of the Middle East, with some vessels avoiding the UAE's Fujairah port because of escalating attacks, and that rising global supplies against the latest attacks were keeping prices in a consolidated range. US officials urged shippers and traders to raise traffic through the Strait of Hormuz but offered no extra military support, according to four people familiar with the talks. The Friday slide to $88.03 shows that the shipping-risk bid has not been enough to hold $90, and with diesel falling faster, product markets are leading the move lower.",
+      "link_url": "https://www.cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html",
+      "link_text": "Read CNBC"
+    },
+    {
+      "tag": "Inventories",
+      "headline": "EIA: Crude +2.4M Bbl to 424.6M, Gasoline +4.4M, Distillates +5.9M; US Gas Storage Draws Only 23 Bcf",
+      "body": "The EIA reported that commercial crude inventories rose 2.4 million barrels to 424.6 million in the week ended December 4, above the 1.3 million-barrel build analysts polled by Reuters expected. Gasoline stocks rose 4.4 million barrels, well above forecasts, and distillates climbed 5.9 million barrels. In natural gas, the EIA recorded a 23 bcf storage draw versus 29 bcf expected, a smaller-than-forecast withdrawal. The oil figures confirm that product supply is outrunning demand in a mild early winter, which is why gasoil is now below $1,000/mt and refining margins are under pressure heading into year-end. A further build next week would reinforce the surplus narrative that the IEA and several banks are already forecasting.",
+      "link_url": "https://www.cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html",
+      "link_text": "Read CNBC"
+    },
+    {
+      "tag": "Macro / Dollar",
+      "headline": "Fed Lifts Rates to 4%–4.25%; Dollar Near 21-Month High as US CPI Hits 3.7%",
+      "body": "The Federal Reserve raised rates by 25 basis points to a 4%–4.25% range, and its projections point to possibly two more hikes in 2027, Kotak Neo reported. US consumer prices rose 3.7% year on year in November. The dollar index near 105.63 is close to a 21-month high and heads for a seventh weekly gain, which makes dollar-priced crude more expensive for buyers in other currencies and typically dampens demand. Higher rates also raise the cost of holding physical inventory, discouraging stockbuilding in diesel and heating oil and weighing on industrial activity. For Brent, this is a persistent headwind: each dollar-strength leg has coincided with failed rallies this month, and the macro backdrop is now as important as Gulf headlines.",
+      "link_url": "https://www.kotakneo.com/news/commodities/crude-oil-price-today-brent-falls-to-89-heads-for-nearly-3-percent-weekly-loss-as-supply-outlook-improves/",
+      "link_text": "Read Kotak Neo"
+    },
+    {
+      "tag": "Iran / Politics",
+      "headline": "US House Votes to Limit Military Action Against Iran; Eisenkot Replaces Netanyahu",
+      "body": "The US House passed a resolution limiting military action against Iran unless Congress authorizes it, while Gadi Eisenkot took office as Israeli prime minister in place of Benjamin Netanyahu, Kotak Neo reported. Both developments reduce, at the margin, the probability of a broad escalation involving US and Israeli forces, and traders trimmed the geopolitical premium accordingly, with Brent falling toward $89 in earlier trade before the later slide. The resolution is a political signal, and tanker attacks and the uncertain outlook for Hormuz shipping persist, so the shipping risk has not gone away. For diesel, the main concern remains Gulf product flows; a de-escalation signal removes some of the tail-risk premium that has supported gasoil cracks.",
+      "link_url": "https://www.kotakneo.com/news/commodities/crude-oil-price-today-brent-falls-to-89-heads-for-nearly-3-percent-weekly-loss-as-supply-outlook-improves/",
+      "link_text": "Read Kotak Neo"
+    },
+    {
+      "tag": "OPEC+",
+      "headline": "OPEC+ Defers 2027 Quotas as Iraq Disputes 4.9M Bpd Capacity Estimate",
+      "body": "OPEC+ ministers met online on November 29 and published no 2027 quotas, with existing targets staying in place through the first quarter of 2027, according to Oil & Gas Journal. An independent review put Iraq's sustainable capacity near 4.9 million bpd, which Baghdad rejects as too low; Oil Minister Basim Khudair has argued for 5.2 million bpd and some reports say Iraq now seeks 5.9 million. Iraq later denied it was considering leaving the group, calling its objections technical. A Reuters survey cited by CNBC shows OPEC output dipped in November, still around 90% of its pre-war rate. With the next ministerial decision on baselines not due until June 2027, the group is unlikely to add or cut supply soon, leaving price direction to Gulf recovery and demand.",
+      "link_url": "https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes",
+      "link_text": "Read Oil & Gas Journal"
+    },
+    {
+      "tag": "Natural Gas / US Supply",
+      "headline": "US Natural Gas Climbs to $4.03 on Record 20.0 Bcfd LNG Feedgas; Bakken Output Hit by Well Shut-Ins",
+      "body": "US natural gas traded at about $4.03/MMBtu, up 1.48%, per Trading Economics, supported by record December LNG feedgas deliveries of 20.0 bcfd to the nine major export plants, colder two-week forecasts and production expected to dip to a four-week low of 113.62 bcfd. In oil, North Dakota output fell by 50,000 to 100,000 bpd after producers shut in wells because of high organic chlorides in Bakken crude, per CNBC. Neither is large enough to change the global balance, since the US is still adding supply alongside Canada, Argentina and Guyana, but the gas strength shows energy demand is not uniformly weak, and any cold snap could bring back heating-oil demand and give gasoil a floor.",
+      "link_url": "https://tradingeconomics.com/commodity/natural-gas",
+      "link_text": "Read Trading Economics"
+    }
+  ],
+  "events": [
+    {
+      "date": "Dec 11 — Today",
+      "name": "Break Below $1,000/mt in Gasoil and $88 in Brent",
+      "impact": "ULS1! has slipped to $992.50/mt, down 2.26%, and Brent to $88.03, down 2.38%. Whether both hold these levels into the weekly close will show if the move is a one-day repricing or the start of a downtrend. A weekly loss of nearly 3% is already locked in unless a late rally emerges; thin liquidity into the holiday period can exaggerate moves in either direction. Watch the Brent-gasoil crack for confirmation.",
+      "market_impact": "Technical break; ±$1.50–2.50/bbl, ±$10–25/mt.",
+      "risk": "High"
+    },
+    {
+      "date": "Dec 11–31",
+      "name": "Tanker Attacks and Hormuz / Fujairah Shipping",
+      "impact": "Ships are avoiding Fujairah, and Washington has urged more Hormuz traffic without added military cover. Attacks keep a floor under crude, as seen Thursday when Brent rose 48 cents to $90.18. A strike on a loading terminal or a large tanker would send prices sharply higher and raise insurance and freight costs for crude and diesel alike. Traders will also track war-risk insurance quotes.",
+      "market_impact": "Upside tail risk of $3–5/bbl.",
+      "risk": "High"
+    },
+    {
+      "date": "Dec 2026 – 2027",
+      "name": "Fed Tightening and Dollar Strength",
+      "impact": "The Fed's move to 4%–4.25% and projected hikes next year leave the dollar index near 105.63. A seventh straight weekly dollar gain would extend pressure on dollar-denominated commodities. US CPI at 3.7% argues against a quick policy pivot, so this is likely a structural headwind for crude through the quarter, especially for gasoil. Rate-sensitive refiners may trim stocks into year-end.",
+      "market_impact": "Moderate bearish macro headwind.",
+      "risk": "Medium"
+    },
+    {
+      "date": "Q4 2026 – 2027",
+      "name": "IEA Surplus Forecast and Gulf Supply Recovery",
+      "impact": "The IEA projects supply rising 6.6 million bpd to 108.1 million bpd in 2027 and a Q4 2026 surplus. JPMorgan, HSBC and Centalion agree. If Gulf exports keep recovering toward pre-war levels, with OPEC output already around 90% of that rate, the surplus case strengthens, and Brent faces a gradual downward drift toward the low-to-mid $80s. Watch the monthly IEA and OPEC reports for revisions.",
+      "market_impact": "Structural bearish; governs the medium-term range.",
+      "risk": "Medium"
+    },
+    {
+      "date": "Jun 6, 2027",
+      "name": "OPEC+ Capacity Dispute and Next Ministerial Meeting",
+      "impact": "Iraq's challenge to its 4.9 million bpd capacity estimate, and Kazakhstan's challenge to its own, delayed 2027 quotas. Existing targets run through Q1 2027, and the next ministerial is scheduled for June 6, 2027. Cohesion risk is a medium-term overhang: a quota fight could eventually prompt unrestricted output from members seeking share. Kazakhstan's dispute adds a second fault line.",
+      "market_impact": "Medium-term bearish risk; little near-term price effect.",
+      "risk": "Low"
+    }
+  ],
+  "verdict": {
+    "paragraphs": [
+      "Yesterday's issue called for Brent at $87.50–$92 with a slight downward bias after the distillate build and a firmer dollar. The tape delivered: Brent settled at $90.18 Thursday, then fell to $88.03, ▼ −2.38% (−$2.15), still inside the call but near its lower half. The downward bias paid off, and gasoil, which I flagged as the weaker leg and a test of $1,000/mt, did slightly more than test, falling to $992.50/mt, ▼ −2.26% (−$23.00). The lesson is that distillate weakness, not crude, is setting the tone, and I would not fade it until stocks stop building.",
+      "<strong>My read on today:</strong> The weight of evidence is bearish across crude and diesel. The IEA's surplus view, a 5.9 million-barrel distillate build, a Fed at 4%–4.25% with more hikes pencilled in, and a dollar near a 21-month high all point the same way. The House vote on Iran and Eisenkot's arrival remove a little geopolitical premium. What remains bullish is shipping disruption around Fujairah and Hormuz, which was enough Thursday to lift Brent but not enough to hold the gain. On balance, rallies toward $90 are more likely to attract sellers than buyers in the current setup.",
+      "<strong>The bigger picture:</strong> Brent is on track for a weekly loss of nearly 3%, and a break under the $88–$89 support zone would shift the market from consolidation to a downtrend. The supply picture is loosening: OPEC output sits at about 90% of its pre-war rate, Gulf exports are recovering, and OPEC+ has deferred 2027 quotas, so there is no coordinated cut to defend prices. Counterweights are the Bakken shut-ins, record US LNG feedgas and the risk that one tanker strike reverses sentiment. For now, the burden of proof sits with the bulls, who need a physical disruption rather than rhetoric.",
+      "My call: <strong>Brent trades $85.50–$90 today</strong>, with a downward bias into the weekly close. A hold above $88 would suggest buyers are defending the range; a close below $86 opens the mid-$80s. Gasoil is likely to trade $975–$1,010/mt, with $1,000 now resistance. <strong>The market is trading the glut and the dollar; only a physical hit to Gulf export infrastructure changes that.</strong> Watch the Brent-gasoil spread and Monday's shipping news. Remember that thin year-end liquidity can stretch these ranges."
+    ],
+    "disclaimer": "Disclaimer: This represents independent market opinion and does not constitute investment advice. Oil markets carry substantial risk. Always consult a qualified financial advisor before trading.",
+    "meters": [
+      {
+        "name": "Supply Tightness",
+        "label": "Easing",
+        "tone": "bullish",
+        "pct": 32
+      },
+      {
+        "name": "Geopolitical Risk",
+        "label": "Easing — Still Elevated",
+        "tone": "bearish",
+        "pct": 58
+      },
+      {
+        "name": "Demand Response",
+        "label": "Soft (Distillates)",
+        "tone": "bullish",
+        "pct": 38
+      },
+      {
+        "name": "OPEC+ Policy",
+        "label": "Deferred — Bearish",
+        "tone": "bullish",
+        "pct": 60
+      },
+      {
+        "name": "Diplomatic Progress",
+        "label": "Stalled",
+        "tone": "bearish",
+        "pct": 30
+      },
+      {
+        "name": "Macro / Dollar",
+        "label": "Headwind",
+        "tone": "bullish",
+        "pct": 68
+      }
+    ],
+    "call": {
+      "label": "Today's Price Call — Brent Crude",
+      "value": "$85.50 – $90",
+      "bias": "Bias: Lower — Surplus, Strong Dollar, Gasoil Below $1,000 ▼"
+    },
+    "watch_levels": {
+      "resistance": "$90–$91",
+      "support": "$85–$86",
+      "breakout": ">$93 (strike on Gulf export terminals)",
+      "breakdown": "<$84 (more stock builds + dollar surge)"
+    }
+  }
+}
