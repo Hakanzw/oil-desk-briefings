@@ -1,0 +1,216 @@
+{
+ "date_long": "Tuesday, December 15, 2026",
+ "date_slug": "dec15-2026",
+ "volume": "Vol. I — No. 138",
+ "dateline": "Harare, Zimbabwe",
+ "sources": "TradingView, Bloomberg via Transport Topics, IndexBox, Trading Economics, OilPrice.com, Oil & Gas Journal, EIA, OPEC, IEA",
+ "ticker": [
+  "BRENT CRUDE $85.49/bbl ▲ +0.85% (+$0.72)",
+  "LOW SULPHUR GASOIL (ULS1!) $968.25/mt ▲ +0.21% (+$2.00)",
+  "NATURAL GAS (US) $3.91 ▼ −0.89% — LNG FEEDGAS AT RECORD PACE, MILD WEATHER",
+  "BRENT HIT FOUR-MONTH LOW LAST WEEK AFTER 6% FRIDAY DROP; GLUT FEARS OUTWEIGH HORMUZ",
+  "HOUTHIS CLAIM STRIKES ON JEDDAH PORT AND EAST-WEST PIPELINE PUMPING STATION",
+  "IRGC CLAIMS FIVE TANKERS HIT MINES; CENTCOM CALLS IT FALSE",
+  "SAUDI, ADNOC CUT JANUARY PREMIUMS AS GULF OUTPUT NEARS PRE-WAR LEVELS; EIA REPORT DUE DEC 16"
+ ],
+ "prices": [
+  {
+   "label": "Brent Crude",
+   "value": "$85.49/bbl",
+   "change": "▲ +0.85% (+$0.72)",
+   "direction": "up"
+  },
+  {
+   "label": "Low Sulphur Gasoil (ULS1!)",
+   "value": "$968.25/mt",
+   "change": "▲ +0.21% (+$2.00)",
+   "direction": "up"
+  },
+  {
+   "label": "WTI Crude (Dec 14 intraday, Jan '27)",
+   "value": "$77.80/bbl",
+   "change": "▲ +0.8% (Bloomberg)",
+   "direction": "up"
+  },
+  {
+   "label": "Brent Nov Average (World Bank)",
+   "value": "$95.30/bbl",
+   "change": "▼ −23.8% vs October",
+   "direction": "down"
+  },
+  {
+   "label": "Natural Gas (US)",
+   "value": "$3.91",
+   "change": "▼ −0.89% (−$0.04)",
+   "direction": "down"
+  }
+ ],
+ "lead": {
+  "eyebrow": "⚡ Tuesday — Brent Firms to $85.49/bbl, Gasoil $968.25/mt as Houthi Strikes on Saudi Infrastructure Meet a Glut-Driven Market",
+  "headline": "Brent Edges Up 0.85% to $85.49/bbl and Gasoil Gains 0.21% to $968.25/mt as Houthi Attacks on Saudi Arabia and Tanker Strikes Fight a Supply-Glut Narrative",
+  "paragraphs": [
+   "Crude extends its modest rebound from last week's four-month low. Brent is quoted at <strong>$85.49/bbl, ▲ +0.85% (+$0.72)</strong>, while Low Sulphur Gasoil (ULS1!) stands at <strong>$968.25/mt, ▲ +0.21% (+$2.00)</strong>. The bounce follows Friday's 6% collapse, when Bloomberg said investors fled risk amid doubts about the AI boom and expectations of further Federal Reserve tightening. Monday trading was choppy: Brent was around $85.34 to $85.88 and WTI near $77.80 to $78.01 depending on the hour. Open interest in futures is near its lowest since 2024, Bloomberg noted, which leaves contracts open to sharp swings on thin liquidity and headline shocks in either direction.",
+   "The geopolitical backdrop remains hot. Iran's IRGC Navy said five tankers caught fire after contact with naval mines near Ghanem Island and east of the strait; <strong>US Central Command called the account false</strong>, and the claims could not be independently confirmed. Separately, the Houthis said on Saturday they attacked Jeddah port and a pumping station on Saudi Arabia's East-West oil pipeline, after urging evacuation of towers in Riyadh and Jeddah. President Trump, meeting Saudi Defence Minister Prince Khaled bin Salman, said he was <em>\"not happy about Houthi attacks against Saudi Arabia.\"</em> The East-West line is the kingdom's main bypass around Hormuz, so any lasting damage would matter far more than the headline price reaction suggests.",
+   "Against that, physical supply is healing. Bloomberg reports Persian Gulf output is close to pre-war levels, and Saudi Arabia and ADNOC have both cut January official selling-price premiums, a sign producers are competing for market share. The IEA reiterated its forecast of the second-largest oil surplus on record for 2027. Commonwealth Bank's John Oh expects Brent to rebound to $100–$115 on limited escalation before falling sharply after a deal, while the Energy Aspects view is that recession worries are growing. Gasoil's smaller gain than Brent again hints that diesel cracks are softening at the margin."
+  ],
+  "link_url": "https://www.ttnews.com/articles/oil-prices-4-month-low",
+  "link_text": "Read Bloomberg via Transport Topics",
+  "stats": [
+   {
+    "num": "+0.85%",
+    "desc": "Brent's Gain to $85.49/bbl After Friday's 6% Fall"
+   },
+   {
+    "num": "5 tankers",
+    "desc": "IRGC Claim of Mine Strikes — CENTCOM Calls It False"
+   },
+   {
+    "num": "$100–115",
+    "desc": "CBA's Brent Target if Limited Escalation Occurs"
+   },
+   {
+    "num": "$95.30",
+    "desc": "World Bank November Brent Average, Down 23.8% on October"
+   }
+  ]
+ },
+ "news": [
+  {
+   "tag": "Geopolitics",
+   "headline": "Houthis Claim Strikes on Jeddah Port and East-West Pipeline Pumping Station",
+   "body": "The Houthis said on Saturday they attacked Jeddah port and a pumping station on Saudi Arabia's East-West oil pipeline, a day after urging people to evacuate towers in Riyadh's financial district and Jeddah ahead of planned operations. Saudi Arabia had no immediate comment, and IndexBox noted these targets have been hit several times in recent months. President Trump said he was not happy about the attacks while meeting Saudi Defence Minister Prince Khaled bin Salman ahead of the G20 summit. For crude, the East-West line is Riyadh's key Red Sea export route around Hormuz, so damage would tighten Atlantic Basin barrels. For diesel, Red Sea disruption lengthens product routes to Europe, supporting gasoil cracks.",
+   "link_url": "https://www.indexbox.io/blog/oil-prices-rebound-after-four-month-low-on-iran-and-houthi-supply-threats/",
+   "link_text": "Read IndexBox"
+  },
+  {
+   "tag": "Hormuz",
+   "headline": "IRGC Says Five Tankers Hit Mines; CENTCOM Calls the Claim False",
+   "body": "Iran's IRGC Navy said five oil tankers ignited after contact with naval mines on Sunday, two north of Ghanem Island off Oman's Musandam Peninsula and others east of the strait. US Central Command called the account false, and no independent confirmation has emerged. Bloomberg adds that Iran has extended attacks to waters near the UAE's Fujairah hub and that Kuwait's army said its air defences were engaging hostile drones on Monday, while IRNA said Iran struck a communication centre in Kuwait. The market has repeatedly discounted such claims, but a verified hit near Fujairah, which sits outside the strait, would undermine the bypass routes that cap the Hormuz premium.",
+   "link_url": "https://www.indexbox.io/blog/oil-prices-rebound-after-four-month-low-on-iran-and-houthi-supply-threats/",
+   "link_text": "Read IndexBox"
+  },
+  {
+   "tag": "Markets",
+   "headline": "Brent Rebounds From Four-Month Low as Open Interest Falls to Lowest Since 2024",
+   "body": "Bloomberg reported Brent for February settlement rose 0.7% to $85.34 and WTI 0.8% to $77.80 on Monday after Friday's 6% selloff, which it tied to risk aversion over doubts about the AI boom and expectations of further Fed tightening. Open interest in futures is near its lowest since 2024, leaving contracts vulnerable to outsized moves. ANZ's Brian Martin and Daniel Hynes warned the market remains vulnerable to further declines if momentum and technical trading keep driving algorithmic selling. Energy Aspects' Amrita Sen said inflation fears are easing while recession worries grow. Thin liquidity means both rallies and sell-offs can overshoot, which matters for gasoil hedgers too.",
+   "link_url": "https://www.ttnews.com/articles/oil-prices-4-month-low",
+   "link_text": "Read Bloomberg via Transport Topics"
+  },
+  {
+   "tag": "Supply / Pricing",
+   "headline": "Saudi Arabia and ADNOC Cut January Premiums as Persian Gulf Output Nears Pre-War Levels",
+   "body": "Bloomberg reports Persian Gulf output is close to pre-war levels, and Saudi Arabia cut the premium for its flagship grade about a week before Abu Dhabi National Oil Co. made a similar cut on December 13, both for January supplies. Bloomberg also noted the IEA reiterated its forecast of the second-largest oil surplus on record next year. Lower premiums signal Gulf producers are chasing market share into a soft market. For crude that is bearish for physical differentials; for diesel, cheaper medium sour crude can ease refinery margins in Asia and Europe.",
+   "link_url": "https://www.ttnews.com/articles/oil-prices-4-month-low",
+   "link_text": "Read Bloomberg via Transport Topics"
+  },
+  {
+   "tag": "Iraq / OPEC",
+   "headline": "Iraq Presses OPEC for Higher Quota, Says War Has Cost It $60 Billion",
+   "body": "Iraq is negotiating with OPEC to raise its production and export quotas while reaffirming its membership, Bloomberg reported. Baghdad says the US-Iran war has cost it $60 billion and that oil provides 93% of its revenue. This follows OPEC+'s November 29 decision to defer 2027 quotas to a June 6, 2027 meeting, with Deputy PM Mohsen al-Mandalawi seeking 5.9 million bpd against a preliminary 4.9 million bpd assessment. With no formal 2027 targets, the dispute adds to the risk of members producing above capacity assessments. That is bearish for crude into a record-surplus forecast by the IEA, and leaves OPEC+ with little ability to defend prices this winter.",
+   "link_url": "https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes",
+   "link_text": "Read Oil & Gas Journal"
+  },
+  {
+   "tag": "Natural Gas",
+   "headline": "US Natural Gas Eases to $3.91 as Record Output and Mild Weather Offset LNG Demand",
+   "body": "US natural gas traded near $3.91/MMBtu on Tuesday, down $0.04 or 0.89%, but still up about 25% over the month, Trading Economics reported. Lower 48 output averaged 115.41 bcfd in December, a monthly record, and forecasts show warmer-than-normal weather through December 26, which curbs heating demand. EIA reported a 23 bcf withdrawal for the week ended December 4, below the 29 bcf expected and the 96 bcf five-year average. LNG feedgas averaged 19.9 bcfd, above November's record of 19.6 bcfd. Strong export pull supports gas, while production and weather cap rallies; the cross-fuel link to crude and diesel is modest.",
+   "link_url": "https://tradingeconomics.com/commodity/natural-gas",
+   "link_text": "Read Trading Economics"
+  }
+ ],
+ "events": [
+  {
+   "date": "Dec 15 — Today",
+   "name": "Houthi–Saudi Escalation and Hormuz Mine Claims",
+   "impact": "Traders will watch for Saudi confirmation of damage at Jeddah or the East-West pipeline pumping station, and for any independent evidence of tanker mine strikes. CENTCOM's denial limits the Hormuz premium, but confirmed pipeline damage would take away the bypass route and could lift Brent toward $90. Silence keeps the glut narrative in control.",
+   "market_impact": "Headline-driven; ±$3–5/bbl.",
+   "risk": "Very High"
+  },
+  {
+   "date": "Dec 16",
+   "name": "EIA Weekly Petroleum Status Report",
+   "impact": "The prior report showed a 2.4 million barrel commercial crude build to about 424.6 million barrels with refinery utilisation near 97.7%. Another build would reinforce the surplus view behind the four-month low; a draw would support the rebound. Distillate stocks are the key read for gasoil and diesel cracks.",
+   "market_impact": "±$1.5–3/bbl on surprise.",
+   "risk": "Medium"
+  },
+  {
+   "date": "Dec 15–16",
+   "name": "Fed Policy Signals and Risk Sentiment",
+   "impact": "Friday's 6% fall was tied to AI-boom doubts and expectations of more Fed tightening. A hawkish tone would extend the risk-off tape and dollar strength, pressuring crude, while softer language could aid a relief bounce. With thin open interest, macro moves are amplified in both Brent and gasoil.",
+   "market_impact": "Macro; ±$1–3/bbl.",
+   "risk": "High"
+  },
+  {
+   "date": "Dec 15–31",
+   "name": "Iran Revenue Squeeze and Escalation Risk",
+   "impact": "A US blockade has cut Iran's crude exports to China, per Treasury Secretary Scott Bessent, and CBA's John Oh argues Iran has an incentive to escalate because the stalemate favours Washington. Attacks near Fujairah and on Kuwait show reach is widening. Escalation is the main upside tail for prices.",
+   "market_impact": "Upside tail; +$5–10/bbl on escalation.",
+   "risk": "High"
+  },
+  {
+   "date": "Ongoing",
+   "name": "OPEC+ Quota Gap and Gulf Market-Share Competition",
+   "impact": "With 2027 quotas deferred to June 6 and Iraq seeking a higher quota, OPEC+ has no formal lever this winter. Saudi and ADNOC premium cuts show producers competing for share while the IEA projects the second-largest surplus on record. This keeps a ceiling on rallies unless export infrastructure is damaged.",
+   "market_impact": "Structural; caps rallies.",
+   "risk": "Medium"
+  }
+ ],
+ "verdict": {
+  "paragraphs": [
+   "Brent at <strong>$85.49/bbl</strong> is up <strong>0.85%</strong> and Low Sulphur Gasoil at <strong>$968.25/mt</strong> is up <strong>0.21%</strong>. That is a small bounce after Friday's 6% collapse to a four-month low, and it does not change the trend. The market is trading a glut: Gulf output is near pre-war levels, producers are cutting premiums, and the IEA sees the second-largest surplus on record in 2027.",
+   "<strong>My read on today:</strong> The risk is concentrated in Saudi infrastructure. Houthi claims against Jeddah port and the East-West pipeline pumping station matter more than the disputed Iranian mine claims, because that pipeline is the kingdom's route around Hormuz. Until Riyadh confirms damage, the market will treat the claims as noise. Confirmation would change that quickly, and thin open interest would exaggerate the move.",
+   "<strong>The bigger picture:</strong> Two stories pull against each other. Bears have soft demand, rising Gulf supply, an unresolved OPEC+ quota fight and a risk-off macro tape. Bulls have attacks stretching from Hormuz to Fujairah, Kuwait and the Red Sea, and analysts such as CBA's John Oh who see $100–$115 on limited escalation. Gasoil's smaller gain suggests diesel cracks are easing, though distillate remains the tighter part of the barrel.",
+   "My call: <strong>Brent trades $82–$89 today</strong>, with a flat-to-lower lean unless Saudi damage is confirmed. <strong>Sellers still have the trend, but with thin liquidity and Houthi fire on Saudi infrastructure, they should not get complacent.</strong>"
+  ],
+  "disclaimer": "Disclaimer: This represents independent market opinion and does not constitute investment advice. Oil markets carry substantial risk. Always consult a qualified financial advisor before trading.",
+  "meters": [
+   {
+    "name": "Supply Tightness",
+    "label": "Easing",
+    "tone": "bullish",
+    "pct": 42
+   },
+   {
+    "name": "Geopolitical Risk",
+    "label": "Elevated",
+    "tone": "bearish",
+    "pct": 68
+   },
+   {
+    "name": "Demand Response",
+    "label": "Soft",
+    "tone": "neutral",
+    "pct": 40
+   },
+   {
+    "name": "Inventory Builds",
+    "label": "Bearish (Price)",
+    "tone": "bullish",
+    "pct": 66
+   },
+   {
+    "name": "OPEC+ Policy Clarity",
+    "label": "Unresolved",
+    "tone": "neutral",
+    "pct": 46
+   },
+   {
+    "name": "Product Tightness",
+    "label": "Easing",
+    "tone": "neutral",
+    "pct": 54
+   }
+  ],
+  "call": {
+   "label": "Today's Price Call — Brent Crude",
+   "value": "$82 – $89",
+   "bias": "Bias: Flat-to-Lower, Saudi Infrastructure Tail Risk ▼"
+  },
+  "watch_levels": {
+   "resistance": "$88–$90",
+   "support": "$82–$83",
+   "breakout": ">$90 (confirmed Saudi pipeline damage)",
+   "breakdown": "<$82 (another crude build, risk-off extends)"
+  }
+ }
+}
