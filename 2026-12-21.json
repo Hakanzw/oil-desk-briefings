@@ -1,0 +1,217 @@
+{
+  "date_long": "Monday, December 21, 2026",
+  "date_slug": "dec21-2026",
+  "volume": "Vol. I — No. 144",
+  "dateline": "Harare, Zimbabwe",
+  "sources": "Al Jazeera, Reuters (via BOE Report, Al-Monitor), FXEmpire, OGJ, ITV News, Oilandgas360, Gulf News, Kalshi, EIA, Kpler",
+  "ticker": [
+    "BRENT CRUDE (FEB '27) $90.69/bbl ▲ +0.74% (+$0.67)",
+    "LOW SULPHUR GASOIL (ULS1!) $1,030.25/mt ▲ +0.22% (+$2.25)",
+    "NATURAL GAS (US) ~$3.26 ▼ −13.5% VS DEC 11 — STORAGE 219 BCF ABOVE 5-YR AVERAGE",
+    "IRAN HIT AT LEAST 8 TANKERS IN 24 HOURS LAST THURSDAY — MOST OF THE WAR (REUTERS)",
+    "OPEC+ DEFERS 2027 OUTPUT DECISION TO JUNE 6 AMID CAPACITY DISPUTES; IRAQ CHALLENGES BASELINE",
+    "JPMORGAN: MIDDLE EAST CRUDE EXPORTS AT 110% OF PRE-WAR LEVELS; IRANIAN SEABORNE EXPORTS NEAR ZERO",
+    "EIA: US CRUDE −2.1 MB TO 422.5 MB; REFINERIES AT 96.9% — NEXT REPORT DEC 23",
+    "RUSSIAN REFINING STUCK AT POST-SOVIET LOW — SUPPORTS DIESEL CRACKS"
+  ],
+  "prices": [
+    {
+      "label": "Brent Crude (Feb '27)",
+      "value": "$90.69/bbl",
+      "change": "▲ +0.74% (+$0.67)",
+      "direction": "up"
+    },
+    {
+      "label": "Low Sulphur Gasoil (ULS1!)",
+      "value": "$1,030.25/mt",
+      "change": "▲ +0.22% (+$2.25)",
+      "direction": "up"
+    },
+    {
+      "label": "WTI Crude (Fri settle, Feb)",
+      "value": "$80.69",
+      "change": "▼ −$0.22 (Friday)",
+      "direction": "down"
+    },
+    {
+      "label": "US Commercial Crude Stocks (Dec 11 wk)",
+      "value": "422.5 mb",
+      "change": "▼ −2.1 mb (vs +0.8 mb exp.)",
+      "direction": "down"
+    },
+    {
+      "label": "Natural Gas (US)",
+      "value": "~$3.26",
+      "change": "▼ −13.5% vs Dec 11 (storage draw, mild forecasts)",
+      "direction": "down"
+    }
+  ],
+  "lead": {
+    "eyebrow": "⚡ Week Opens With Brent Near $91 — Record Tanker-Strike Day Still Echoes as Mine Claims Go Unverified",
+    "headline": "Brent Edges Up to $90.69 as Iran's Record Wave of Tanker Attacks Keeps a War Premium Alive — While JPMorgan Says Gulf Exports Are Running Above Pre-War Levels",
+    "paragraphs": [
+      "The week opens with crude carrying a tense, two-sided narrative. The latest quote has Brent at <strong>$90.69/bbl, ▲ +0.74% (+$0.67)</strong>, and Low Sulphur Gasoil (ULS1!) at <strong>$1,030.25/mt, ▲ +0.22% (+$2.25)</strong>. Last Friday's settlements were February Brent at $90.02 and February WTI at $80.69, down 22 cents, according to FXEmpire. Brent has now recovered most of the ground lost since it touched a four-month low near $83 earlier this month, and the market is again testing the $89.58–$91.22 retracement zone that technical analysts watch. The bounce was driven by headlines rather than by a documented loss of barrels, which is why the next few sessions matter for whether $90 holds as support or reverts to resistance.",
+      "The headline driver was Thursday's escalation. Reuters, citing maritime security sources, reported that Iran hit <strong>at least eight oil tankers in a 24-hour period</strong>, six of them carrying crude, the largest single-day wave of attacks on shipping since the war began on February 28. Reuters tied the strikes to the continuing US blockade of Iranian oil, with Tehran targeting vessels moving Gulf-produced crude along the Omani side of the Strait of Hormuz; at least two tankers were also damaged near Fujairah. The IRGC separately claimed two tankers struck naval mines during an offshore crude transfer, a claim CENTCOM has rejected. Brent rose roughly 3% on Wednesday and 4% on Thursday before cooling Friday.",
+      "The counterweight is physical. JPMorgan says Middle East crude exports are running at <strong>110% of pre-war levels</strong> despite hostilities, even as Iranian seaborne exports are effectively zero, and FXEmpire's analyst reads the rebound as largely short-covering with buyers' appetite for higher prices uncertain. OPEC+ added no new supply policy last month, having deferred its 2027 decision to June, while the IEA still projects a 2027 surplus. For diesel the picture differs: insurance, freight and war-risk costs land first on middle-distillate cargoes, and Russian refining remains at a post-Soviet low, so gasoil near $1,030/mt is supported even if crude's flat price stalls. The market is pricing risk, not shortage, and today's tape will show which view wins."
+    ],
+    "link_url": "https://aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+    "link_text": "Read Al Jazeera",
+    "stats": [
+      {
+        "num": "8+",
+        "desc": "Oil Tankers Hit in 24 Hours Last Thursday — Most in a Single Day Since the War Began (Reuters)"
+      },
+      {
+        "num": "110%",
+        "desc": "Middle East Crude Exports vs. Pre-War Levels, per JPMorgan; Iranian Seaborne Exports Near Zero"
+      },
+      {
+        "num": "$90.02",
+        "desc": "Brent (Feb) Friday Settle, +$0.36; WTI Settled at $80.69"
+      },
+      {
+        "num": "Jun 6",
+        "desc": "Next OPEC+ Ministerial Meeting — 2027 Output Decision Deferred"
+      }
+    ]
+  },
+  "news": [
+    {
+      "tag": "Geopolitics",
+      "headline": "Iran Hits at Least Eight Oil Tankers in a Day — Most Since the War Began, Reuters Sources Say",
+      "body": "Maritime security sources told Reuters that Iran struck at least eight oil tankers across the Middle East in 24 hours last Thursday, December 17, the biggest single-day wave of attacks on shipping since the war started on February 28. Six of the eight vessels were carrying crude, and at least two were damaged near Fujairah in the Gulf of Oman. Reuters linked the strikes to the US blockade of Iranian oil, with Tehran targeting tankers that carry Gulf-produced crude through the Omani side of Hormuz. Iran did not respond to requests for comment, and one report said the Houthis may have carried out one attack without claiming it. The significance for markets is insurance: each new hit lifts war-risk premia on every Gulf loading, which raises delivered cost for crude and especially for diesel cargoes, supporting both Brent and gasoil even where physical flows continue.",
+      "link_url": "https://al-monitor.com/originals/2026/12/iran-hits-least-eight-oil-tankers-day-sources-say",
+      "link_text": "Read Al-Monitor / Reuters"
+    },
+    {
+      "tag": "OPEC+",
+      "headline": "OPEC+ Defers 2027 Output Decision to June 6 as Capacity Disputes Stall Talks",
+      "body": "At its November 29 ministerial meeting, OPEC+ failed to agree 2027 production levels and deferred the decision to its 43rd ministerial meeting on June 6, 2027, or earlier if conditions require. Existing targets stay in place. The group endorsed the Maximum Sustainable Production Capacity assessment as a reference for 2027 baselines, but some members, with Iraq reported as the main dissenter over findings that could affect its quota, want further review with independent consultants by the end of March 2027. Seven key members also warned that high shipping and insurance costs are hampering energy supplies. For the market this removes a scheduled supply catalyst for six months and leaves cohesion as a question mark, with the IEA and others warning that a normalization of Gulf flows would produce a 2027 surplus.",
+      "link_url": "https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes",
+      "link_text": "Read OGJ"
+    },
+    {
+      "tag": "Inventories",
+      "headline": "EIA: US Crude Stocks Fall 2.1 Million Barrels to 422.5 Million; Refineries Run at 96.9%",
+      "body": "For the week ended December 11, US commercial crude inventories excluding the SPR fell by 2.1 million barrels to 422.5 million, about 1% below the five-year average, against analyst expectations of a roughly 0.8 million barrel build, according to Oilandgas360's summary of the EIA data. Refinery inputs averaged 17.2 million b/d, up 272,000 b/d on the week, with utilization at 96.9% of capacity. Reuters reported that gasoline and distillate stocks rose, with a Newsquawk table showing distillates up about 0.64 million barrels versus a 1.7 million barrel build expected, a smaller build than forecast. Very high runs with only a modest distillate build leave US diesel cover thin heading into winter, which is supportive for gasoil and heating oil cracks. The next EIA report is due Wednesday, December 23.",
+      "link_url": "https://www.oilandgas360.com/crude-inventories-12-11/",
+      "link_text": "Read Oilandgas360 / EIA data"
+    },
+    {
+      "tag": "Market Analysis",
+      "headline": "JPMorgan: Middle East Crude Exports at 110% of Pre-War Levels; FXEmpire Sees Rebound as Short-Covering",
+      "body": "FXEmpire's Dec 20 analysis, citing Reuters and JPMorgan, notes that Middle East crude exports are running at 110% of pre-war levels even as Iranian seaborne exports are effectively zero, a sign that Gulf producers have rerouted and restored output. February Brent closed at $90.02 and WTI at $80.69. The author views the recent bounce as likely short-covering and flags technical levels: Brent's 200-day average sits at $85.85, the 50-day at $94.92, and the main bottom at $82.61, with the $89.58–$91.22 retracement zone now being tested. WTI resistance sits near $82.37 and $86.89. The read-through is that Brent has recovered into a zone where sellers historically appear, so failure to clear $91–$92 would argue the attacks added premium, not lost supply.",
+      "link_url": "https://fxempire.com/forecasts/article/oil-news-wti-and-brent-diverge-as-tanker-attacks-meet-steady-exports-1653783",
+      "link_text": "Read FXEmpire"
+    },
+    {
+      "tag": "Diesel / Russia",
+      "headline": "Russian Refining Stuck at Post-Soviet Low as Ukrainian Strikes Keep Plants Offline in December",
+      "body": "A December 18 report from Ukraine's NV says Russian oil refining remains at a post-Soviet low, with facilities in the Central and Northwestern federal districts not operating in December. Separate reporting says Ukrainian drones have hit Russian refineries at least 70 times in 2026, that Russian diesel and gasoil exports fell to 144,000 b/d in September, the lowest in Vortexa data going back over a decade, and that the 250,000 b/d Moscow refinery is reported offline until early 2027. Kpler expects December runs could recover to 3.5–3.6 million b/d, depending on attack severity. For diesel the implication is direct: reduced Russian exports tighten the Atlantic Basin middle-distillate balance, which is a key reason gasoil at about $1,030/mt has outperformed crude's flat price.",
+      "link_url": "https://english.nv.ua/russian-war/russia-s-oil-refining-stuck-at-post-soviet-low-50669109.html",
+      "link_text": "Read NV"
+    },
+    {
+      "tag": "Natural Gas",
+      "headline": "US Natural Gas Slides About 13.5% From Dec 11 High to ~$3.26 as Storage Stays 219 Bcf Above Average",
+      "body": "Henry Hub natural gas traded near $3.26 on December 18, down roughly 13.5% from December 11, according to a Kalshi market summary, after the 10-month high near $4.00 set that day. The drop came despite a larger-than-expected storage draw, as near-record production and milder forecasts kept inventories 219 Bcf above the five-year average. January futures had traded near $3.90 earlier in the week. These figures come from a secondary source and should be confirmed against CME settlements. For oil, the relevance is limited but real: cheaper US gas lowers petrochemical and refining input costs and removes one source of energy-complex inflation, while global LNG remains tied to Gulf supply risk, so the divergence from crude highlights how regional the current premium is.",
+      "link_url": "https://kalshi.com/markets/kxnatgasw/natural-gas-price-on-dec-18-2026-at-500-pm-est/kxnatgasw-26dec1817",
+      "link_text": "Read Kalshi"
+    }
+  ],
+  "events": [
+    {
+      "date": "Dec 21 — Today",
+      "name": "Week Opens: Does $90 Hold After Last Week's 5% Rally?",
+      "impact": "Brent starts the week near $90.69 after rebounding from a four-month low near $83. With the weekend's IRGC mine claims unverified and CENTCOM denying them, the tape will test whether buyers keep paying for risk. A hold above $91–$92 would confirm the retracement breakout; a failure invites profit-taking toward $87.",
+      "market_impact": "Directional: ±$3–4/bbl intraday.",
+      "risk": "Very High"
+    },
+    {
+      "date": "Dec 21–31",
+      "name": "US Blockade and Iranian Tanker Strikes",
+      "impact": "Iran's record eight-tanker day was framed as retaliation for the US blockade of its oil. Further strikes on vessels near Fujairah or the Omani side of Hormuz would lift war-risk premia and push diesel freight higher. Conversely, a lull would let the market refocus on JPMorgan's evidence that Gulf exports exceed pre-war volumes.",
+      "market_impact": "Binary, headline-driven; skewed higher.",
+      "risk": "High"
+    },
+    {
+      "date": "Dec 23",
+      "name": "EIA Weekly Petroleum Status Report",
+      "impact": "After last week's 2.1 million barrel crude draw and refinery runs of 96.9%, traders will watch whether crude stocks keep falling and whether distillate builds stay below forecast. A further draw below 420 million barrels would reinforce supply tightness; a large distillate build would cap gasoil cracks into the holiday period.",
+      "market_impact": "Directional: ±$1–2/bbl; gasoil-sensitive.",
+      "risk": "Medium"
+    },
+    {
+      "date": "Dec 24–25",
+      "name": "Holiday-Thinned Trading",
+      "impact": "Christmas closures reduce liquidity on ICE and NYMEX. Thin books amplify geopolitical headlines, so a tanker strike during the holiday can move Brent more than usual. Position squaring ahead of year-end may also add volatility to the front-month spread and gasoil.",
+      "market_impact": "Volatility elevated; gap risk both ways.",
+      "risk": "Medium"
+    },
+    {
+      "date": "Jun 6, 2027",
+      "name": "OPEC+ 43rd Ministerial Meeting",
+      "impact": "The next scheduled decision on 2027 production levels is far away, but the consultant review due by end-March on member capacities will shape baselines and Iraq's position. Until then, the group's targets are unchanged, so supply risk comes from the war rather than policy.",
+      "market_impact": "Low near-term; structural for 2027 surplus.",
+      "risk": "Low"
+    }
+  ],
+  "verdict": {
+    "paragraphs": [
+      "Yesterday's column was written before the weekend headlines, and the latest quote is a modest follow-through: Brent at <strong>$90.69/bbl (▲ +0.74%, +$0.67)</strong> against Friday's $90.02 settlement, and gasoil at <strong>$1,030.25/mt (▲ +0.22%, +$2.25)</strong>. The market has pushed back into the $89.58–$91.22 retracement zone after a roughly 5% weekly rally, and the question is whether it can convert that zone into support.",
+      "<strong>My read on today:</strong> Thursday's eight-tanker wave is the most serious escalation in shipping attacks since February, and it plainly lifted the risk premium. Yet the physical data cut the other way: JPMorgan puts Middle East exports at 110% of pre-war levels, Gulf producers are back to output targets, and the IEA still sees a 2027 surplus. That is why I treat the rally as largely short-covering plus insurance repricing, not a supply shortage.",
+      "<strong>The bigger picture:</strong> OPEC+ deferred 2027 policy to June 6 amid an Iraq-led capacity dispute, which removes a bearish supply-policy risk for now but exposes cohesion issues. US crude stocks fell 2.1 million barrels to 422.5 million with refineries at 96.9%, and Russian refining sits at a post-Soviet low. Those product-side facts favor diesel over crude, so gasoil strength can persist even if Brent stalls near $91–$92.",
+      "My call: <strong>Brent trades $87–$94 today</strong>, with a modestly higher bias but real profit-taking risk near the 50-day average at $94.92. <strong>This remains a tanker-and-insurance trade, not a barrel-shortage trade.</strong> Fade spikes unless loading data confirm lost supply; a settle above $92 would signal that the premium is becoming physical."
+    ],
+    "disclaimer": "Disclaimer: This represents independent market opinion and does not constitute investment advice. Oil markets carry substantial risk. Always consult a qualified financial advisor before trading.",
+    "meters": [
+      {
+        "name": "Supply Tightness",
+        "label": "Rising",
+        "tone": "bearish",
+        "pct": 57
+      },
+      {
+        "name": "Geopolitical Risk",
+        "label": "Elevated",
+        "tone": "bearish",
+        "pct": 84
+      },
+      {
+        "name": "Demand Response",
+        "label": "Neutral",
+        "tone": "neutral",
+        "pct": 50
+      },
+      {
+        "name": "Inventory Signal",
+        "label": "Supportive",
+        "tone": "bearish",
+        "pct": 60
+      },
+      {
+        "name": "OPEC+ Cohesion",
+        "label": "Weakening",
+        "tone": "bullish",
+        "pct": 38
+      },
+      {
+        "name": "Spare-Capacity Buffer",
+        "label": "Thin",
+        "tone": "bearish",
+        "pct": 35
+      }
+    ],
+    "call": {
+      "label": "Today's Price Call — Brent Crude",
+      "value": "$87 – $94",
+      "bias": "Bias: Modestly Higher — Profit-Taking Risk Near $92–$94 ▲"
+    },
+    "watch_levels": {
+      "resistance": "$92–$94",
+      "support": "$87–$89",
+      "breakout": ">$94 (50-day average cleared)",
+      "breakdown": "<$85 (200-day average lost)"
+    }
+  }
+}
