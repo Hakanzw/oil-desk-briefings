@@ -1,0 +1,217 @@
+{
+  "date_long": "Thursday, December 24, 2026",
+  "date_slug": "dec24-2026",
+  "volume": "Vol. I — No. 147",
+  "dateline": "Harare, Zimbabwe",
+  "sources": "CNBC, Oilprice.com, FinScans, EIA, OPEC, IEA, TradingView",
+  "ticker": [
+    "BRENT CRUDE (MAR '27) $87.78/bbl ▼ −0.76% (−$0.67)",
+    "LOW SULPHUR GASOIL (ULS1!) $998.75/mt ▼ −1.38% (−$14.00)",
+    "NATURAL GAS (US) ~$3.27 (DEC 22) — LAST VERIFIED PRINT; NO FRESH QUOTE RETRIEVED",
+    "TRUMP: 'NO IMMEDIATE PLAN' FOR NEW IRAN ACTION — BUT TEHRAN MUST 'VIRTUALLY SURRENDER'",
+    "IRGC SAYS TWO MORE TANKERS BURNING NEAR HORMUZ; UKMTO: VESSEL ATTACKS UP 35% IN 30 DAYS",
+    "EIA: CRUDE +0.8 MB TO 423.3 MB (WEEK TO DEC 18) VS DRAW EXPECTED; DISTILLATES +1.7 MB",
+    "WTI SLIPS BELOW $81 — BELOW 100-DAY AVERAGE OF $88.25",
+    "OPEC NOVEMBER OUTPUT FELL 610 KB/D TO 23.24 MB/D"
+  ],
+  "prices": [
+    {
+      "label": "Brent Crude (Mar '27)",
+      "value": "$87.78/bbl",
+      "change": "▼ −0.76% (−$0.67)",
+      "direction": "down"
+    },
+    {
+      "label": "Low Sulphur Gasoil (ULS1!)",
+      "value": "$998.75/mt",
+      "change": "▼ −1.38% (−$14.00)",
+      "direction": "down"
+    },
+    {
+      "label": "WTI Crude (Intraday)",
+      "value": "~$80.95",
+      "change": "▼ Below 100-day average of $88.25",
+      "direction": "down"
+    },
+    {
+      "label": "US Crude Stocks (EIA, Dec 18)",
+      "value": "423.3 mb",
+      "change": "▲ +0.8 mb vs. draw expected",
+      "direction": "up"
+    },
+    {
+      "label": "Natural Gas (Henry Hub, Dec 22)",
+      "value": "~$3.27",
+      "change": "Last verified print",
+      "direction": ""
+    }
+  ],
+  "lead": {
+    "eyebrow": "⚡ Christmas Eve Slide — Brent Sinks Toward $88 as Trump Cools Iran Strike Talk and US Stocks Build",
+    "headline": "Brent Slips Below $88 and WTI Under $81 After Trump Rules Out Immediate Iran Action, Even as Tanker Fires Keep Hormuz Premium Alive",
+    "paragraphs": [
+      "Crude drifted lower into the Christmas holiday as the geopolitical bid faded. Our ICE feed quotes front-month Brent (March 2027) at <strong>$87.78/bbl, ▼ −0.76% (−$0.67)</strong>, extending a pullback from this week's three-week high near $94. WTI traded around $80.95, below its 100-day average of $88.25, according to FinScans. The catalyst was President Trump's statement after meeting Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago that there is <strong>\"no immediate plan\"</strong> for new military action against Iran, although he added that Washington will have to make \"a decision\" if Tehran does not surrender. The comments took the edge off strike fears that had powered a roughly 13% five-session rally.",
+      "Fundamentals gave bears a second argument. The EIA reported that commercial crude inventories rose about <strong>828,000 barrels to 423.3 million</strong> in the week ended December 18, against expectations for a draw of roughly 300,000 barrels, leaving stocks near the five-year average. Gasoline stocks gained 900,000 barrels and distillates 1.7 million barrels, though distillate inventories remain about 3% below the five-year average, a detail that continues to underpin diesel. Low Sulphur Gasoil is quoted at <strong>$998.75/mt, ▼ −1.38% (−$14.00)</strong>, slipping back under the $1,000 mark for the first time in our recent run of issues.",
+      "Yet the risk premium has not gone. The IRGC said two more oil tankers caught fire near the Strait of Hormuz on Wednesday, and fresh strikes were reported near ship-to-ship transfer hubs off the Emirati and Omani coasts. UKMTO data show attacks on vessels in the strait are up 35% over 30 days. Analysts quoted by FinScans warn that ambiguity over Washington's intentions could lift the premium again. With the blockade in place, talks stalled and liquidity thin through the holiday, the market is balancing a visible inventory build against a chokepoint that is still producing incidents almost daily."
+    ],
+    "link_url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+    "link_text": "Read CNBC",
+    "stats": [
+      {
+        "num": "$87.78",
+        "desc": "Brent (Mar '27) on ICE, Down 0.76% Today"
+      },
+      {
+        "num": "+828 kb",
+        "desc": "US Commercial Crude Build, Week to Dec 18 — Against an Expected Draw"
+      },
+      {
+        "num": "+35%",
+        "desc": "Rise in Vessel Attacks Near Hormuz Over 30 Days (UKMTO)"
+      },
+      {
+        "num": "$998.75",
+        "desc": "ICE Low Sulphur Gasoil per Tonne, Down 1.38%"
+      }
+    ]
+  },
+  "news": [
+    {
+      "tag": "Diplomacy",
+      "headline": "Trump, After Meeting Israel's Eisenkot: 'No Immediate Plan' for New Iran Action, but a 'Decision' Looms",
+      "body": "President Trump said he and Israeli Prime Minister Gadi Eisenkot have no immediate plan for fresh military action against Iran, though the US will have to make \"a decision\" if Tehran does not surrender. It was their first meeting since Eisenkot took office on December 10, and they also discussed Hamas and Hezbollah. Hours earlier, former prime minister Benjamin Netanyahu told Fox News that the priority should be action aimed at toppling Iran's government, a reminder that pressure for escalation persists. CENTCOM added that a US aircraft disabled the Panama-flagged cargo ship M/V Ken G in the Gulf of Oman after its crew ignored warnings; since July, US forces have redirected 175 vessels and disabled eight. For crude, the message trims strike risk but leaves the blockade intact.",
+      "link_url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+      "link_text": "Read CNBC"
+    },
+    {
+      "tag": "Market Reaction",
+      "headline": "WTI Slips Below $81 as Trump Eases Strike Fears; Trades Under 100-Day Average",
+      "body": "WTI crude drifted to about $80.95, with FinScans noting it remains under its 100-day simple moving average of $88.25 and rating the short-term technical picture bearish with 70% confidence. Crude and gasoline fell sharply on Wednesday after Trump's remarks, and the move carried into Asian trade today, when ICE Brent was quoted at $87.78. The IRGC's claim that two more tankers caught fire near Hormuz limited the downside, and analysts warned that ambiguity about Washington's intent to end the conflict could lift the premium again. Thin pre-holiday liquidity means algorithmic and trend-following flows can exaggerate moves in either direction, so a break of the recent range should not be over-read.",
+      "link_url": "https://finscans.com/news/2026/12/24/wti-crude-oil-slips-below-8100-as-trump-eases-iran-strike",
+      "link_text": "Read FinScans"
+    },
+    {
+      "tag": "US Inventories",
+      "headline": "EIA: Crude Stocks Rise 828,000 Barrels to 423.3 Million; Distillates Build 1.7 Million",
+      "body": "The EIA's weekly report, moved to Wednesday because of Christmas, showed commercial crude stocks rising about 828,000 barrels to 423.3 million in the week ended December 18, against expectations for a decline near 300,000 barrels. Inventories are roughly at the five-year average. Gasoline stocks rose 900,000 barrels after a 3.1 million-barrel gain the prior week, with production averaging 9.4 million b/d. Distillate stocks climbed 1.7 million barrels on output of 5.5 million b/d, yet remain about 3% below the five-year average. The crude build reinforces the 2027 surplus narrative and weighed on WTI, but the still-lean distillate cushion is why diesel cracks and ICE Gasoil have held near $1,000/mt.",
+      "link_url": "https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html",
+      "link_text": "Read Oilprice.com"
+    },
+    {
+      "tag": "Shipping / Hormuz",
+      "headline": "IRGC: Two More Tankers Ablaze Near Hormuz; Strikes Reported Near Gulf Transfer Hubs",
+      "body": "Iran's Revolutionary Guards said two more oil tankers caught fire near the Strait of Hormuz on Wednesday, and fresh strikes on vessels were reported near ship-to-ship transfer hubs off the Emirati and Omani coasts. UKMTO figures cited in market reports show attacks on vessels in the strait have risen 35% over the last 30 days. US Central Command has regularly disputed Iran's claims, and independent verification remains limited. The practical effect for oil is higher war-risk insurance and freight on Gulf loadings and persistent support for prompt spreads, even as physical export volumes have largely held. For diesel, longer voyages and higher insurance add to delivered costs into Europe.",
+      "link_url": "https://finscans.com/news/2026/12/24/wti-crude-oil-slips-below-8100-as-trump-eases-iran-strike",
+      "link_text": "Read FinScans"
+    },
+    {
+      "tag": "OPEC+ / Supply",
+      "headline": "OPEC November Output Falls 610,000 b/d to 23.24 Million as Shipping Disruption Constrains Supply",
+      "body": "OPEC's November crude production fell by 610,000 b/d to 23.24 million b/d, according to market reports, and OPEC+ may struggle to deliver planned increases while shipping through the Middle East is disrupted. Earlier this month, Saudi Energy Minister Prince Abdulaziz bin Salman said quotas would not be set until export security is restored, and the group deferred 2027 targets to its June 6, 2027 meeting. The drop shows that logistics, not policy, is currently the binding constraint on supply. That is supportive for the front of the curve, but it sits against agency forecasts of a 2027 surplus, which is why Brent is struggling to hold the low $90s.",
+      "link_url": "https://www.cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html",
+      "link_text": "Read CNBC"
+    },
+    {
+      "tag": "Outlook",
+      "headline": "Sankey: Oil Could Hit $90 in 2027; Argus Expects Elevated Prices; DBS Flags Iran Revenue Squeeze",
+      "body": "CNBC interviews on December 22 and 23 captured the split in analyst views. Paul Sankey of Sankey Research said oil could reach $90 in 2027, while Argus Media expects prices to remain elevated into the new year. DBS argued that Iran's dwindling oil revenues under the US blockade could trigger renewed escalation, a scenario that would bring Hormuz risk back to the fore. The common thread is that the year-end drift lower is a positioning and headline story, not a resolution. With the blockade in force and talks stalled, a $90 handle remains a plausible reference point for crude, with gasoil sensitive to any renewed shipping disruption.",
+      "link_url": "https://www.cnbc.com/video/2026/12/23/oil-could-hit-90-in-2027-sankey-researchs-paul-sankey.html",
+      "link_text": "Read CNBC"
+    }
+  ],
+  "events": [
+    {
+      "date": "Dec 24 — Today",
+      "name": "Christmas Eve Thin Trading / Hormuz Headlines",
+      "impact": "Liquidity is at its lowest of the year, so any verified tanker loss or a new Iran statement can move Brent several dollars. Absent news, the path of least resistance after Trump's comments and the EIA build is a drift toward the mid-$80s. Gaps, not trends, are the likely pattern into the close.",
+      "market_impact": "±$2–4/bbl on a verified major incident.",
+      "risk": "High"
+    },
+    {
+      "date": "Dec 25–26",
+      "name": "Holiday Market Closures",
+      "impact": "Major exchanges close or run abbreviated sessions, so weekend-style headline risk accumulates with no price discovery. Iranian or US announcements over the break will be priced at the next open, raising the odds of a gap on Monday for Brent and ICE Gasoil.",
+      "market_impact": "Gap risk both ways at reopening.",
+      "risk": "Medium"
+    },
+    {
+      "date": "Dec 24–31",
+      "name": "US Blockade Enforcement and IRGC Response",
+      "impact": "CENTCOM has redirected 175 vessels and disabled eight since July, while the IRGC has vowed to challenge the blockade. A direct naval confrontation would revive the high-$90s quickly. Continued disabling of non-compliant cargo ships without escalation would keep the premium contained.",
+      "market_impact": "Upside tail of +$4–6/bbl on a naval clash.",
+      "risk": "Very High"
+    },
+    {
+      "date": "Dec 30",
+      "name": "Next EIA Weekly Petroleum Status Report",
+      "impact": "After this week's 828,000-barrel crude build and 1.7 million-barrel distillate gain, the next print tests whether inventories are loosening into year-end. A second build would strengthen the 2027 surplus case; a distillate draw would support gasoil cracks given stocks sit 3% below average.",
+      "market_impact": "±$1–2/bbl; distillate line key for gasoil.",
+      "risk": "Medium"
+    },
+    {
+      "date": "Jun 6, 2027 / Ongoing",
+      "name": "OPEC+ Quota Deferral and 2027 Surplus Debate",
+      "impact": "With OPEC output down 610,000 b/d in November and quotas deferred until export security returns, supply is being set by shipping risk. Agency surplus forecasts for 2027 cap rallies, while any Hormuz normalization would add barrels quickly. This anchors the forward curve rather than today's price.",
+      "market_impact": "Structural; anchors the 2027 forward curve.",
+      "risk": "Low"
+    }
+  ],
+  "verdict": {
+    "paragraphs": [
+      "Yesterday's comment from Trump did what de-escalation headlines usually do in a thin market: it deflated the recent rally. Brent is at $87.78, down 0.76% on our ICE feed, and gasoil is at $998.75/mt, down 1.38%. The unexpected 828,000-barrel US crude build added to the pressure, and WTI now sits below $81 and under its 100-day average. The tape has moved from a 13% five-session surge to a retracement.",
+      "<strong>My read on today:</strong> I would treat this as a positioning unwind rather than a change in the risk map. Trump also said a \"decision\" is coming if Tehran does not surrender, the blockade remains, talks are stalled, and the IRGC says tankers are still burning. The statement of no immediate plan is a timing remark, not a policy shift, and it could be reversed with a single post.",
+      "<strong>The bigger picture:</strong> Physical markets are sending mixed signals. Crude stocks are at the five-year average and gasoline is building, but distillates are 3% below normal, which is why gasoil has held close to $1,000/mt even as Brent falls. OPEC's November output drop of 610,000 b/d shows supply is being constrained by logistics, while agencies still see a 2027 surplus. That combination keeps Brent in a wide range rather than a trend.",
+      "My call: <strong>Brent trades $85–$91 today</strong>, with a mild downward bias into the holiday unless a verified attack lands. <strong>Thin liquidity makes gaps likelier than trends, so I would not chase either direction into the Christmas close.</strong>"
+    ],
+    "disclaimer": "Disclaimer: This represents independent market opinion and does not constitute investment advice. Oil markets carry substantial risk. Always consult a qualified financial advisor before trading.",
+    "meters": [
+      {
+        "name": "Supply Tightness",
+        "label": "Moderate",
+        "tone": "neutral",
+        "pct": 52
+      },
+      {
+        "name": "Geopolitical Risk",
+        "label": "Elevated",
+        "tone": "bearish",
+        "pct": 72
+      },
+      {
+        "name": "Demand Response",
+        "label": "Neutral",
+        "tone": "neutral",
+        "pct": 50
+      },
+      {
+        "name": "Surplus Narrative (2027)",
+        "label": "Bearish (Price)",
+        "tone": "bullish",
+        "pct": 64
+      },
+      {
+        "name": "Shipping / Insurance Costs",
+        "label": "Price-Supportive",
+        "tone": "bearish",
+        "pct": 72
+      },
+      {
+        "name": "Liquidity / Gap Risk",
+        "label": "High",
+        "tone": "bearish",
+        "pct": 82
+      }
+    ],
+    "call": {
+      "label": "Today's Price Call — Brent Crude",
+      "value": "$85 – $91",
+      "bias": "Bias: Mildly Lower, Gap Risk Up ▼"
+    },
+    "watch_levels": {
+      "resistance": "$91–$94",
+      "support": "$85–$86",
+      "breakout": ">$94 (verified major attack)",
+      "breakdown": "<$83 (talks resume / surplus focus)"
+    }
+  }
+}
