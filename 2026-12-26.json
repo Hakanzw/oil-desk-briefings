@@ -1,0 +1,217 @@
+{
+ "date_long": "Saturday, December 26, 2026",
+ "date_slug": "dec26-2026",
+ "volume": "Vol. I — No. 149",
+ "dateline": "Harare, Zimbabwe",
+ "sources": "CNBC, IEA, EIA, OPEC, Cornerstone Futures, TradingView",
+ "ticker": [
+  "BRENT CRUDE (MAR '27) $88.22/bbl ▼ −0.26% (−$0.23)",
+  "LOW SULPHUR GASOIL (ULS1!) $993.50/mt ▼ −1.90% (−$19.25)",
+  "NATURAL GAS (HENRY HUB) ~$3.26 (DEC 22) — LAST VERIFIED PRINT; NO FRESH QUOTE RETRIEVED",
+  "WEEKEND: ICE/NYMEX CLOSED UNTIL SUNDAY NIGHT — QUOTES ARE LAST PRE-HOLIDAY PRINTS",
+  "TRUMP: 'NOT LOOKING FOR ANYTHING IMMEDIATE' ON IRAN — BLOCKADE STAYS; 175 VESSELS REDIRECTED SINCE JULY",
+  "RUBIO: US NOT CLOSER TO ENDING IRAN WAR; 100+ HORMUZ TRANSITS IN 72 HOURS VS ~138/DAY NORM",
+  "IEA CUT 2027 SUPPLY FORECAST 1.3 MB/D TO 106.9 MB/D; GOLDMAN SEES BYPASS PIPELINES AT 14 MB/D BY END-2027",
+  "EIA (WK TO DEC 18): CRUDE +828 KB TO 423.3 MB; SPR 259.4 MB, ~4-DECADE LOW"
+ ],
+ "prices": [
+  {
+   "label": "Brent Crude (Mar '27)",
+   "value": "$88.22/bbl",
+   "change": "▼ −0.26% (−$0.23)",
+   "direction": "down"
+  },
+  {
+   "label": "Low Sulphur Gasoil (ULS1!)",
+   "value": "$993.50/mt",
+   "change": "▼ −1.90% (−$19.25)",
+   "direction": "down"
+  },
+  {
+   "label": "WTI Crude (Dec 24)",
+   "value": "~$81.13",
+   "change": "▼ −0.2% (last print, pre-holiday)",
+   "direction": "down"
+  },
+  {
+   "label": "US Crude Stocks (EIA, wk to Dec 18)",
+   "value": "423.3 mb",
+   "change": "▲ +0.8 mb vs. draw expected",
+   "direction": "up"
+  },
+  {
+   "label": "Natural Gas (Henry Hub, Dec 22)",
+   "value": "~$3.26",
+   "change": "Last verified print",
+   "direction": ""
+  }
+ ],
+ "lead": {
+  "eyebrow": "⚡ Weekend Gap Watch — Markets Shut, Brent Parked Near $88 as Washington Holds the Blockade but Shelves New Strikes",
+  "headline": "Oil Enters the Weekend Near $88 as Trump Says He Is \"Not Looking for Anything Immediate\" on Iran — While Rubio Concedes No Progress Toward Ending the War",
+  "paragraphs": [
+   "Crude futures are shut for the weekend, so the quotes on our feed remain the last pre-holiday prints. ICE front-month Brent (March 2027) is at <strong>$88.22/bbl, ▼ −0.26% (−$0.23)</strong>, and Low Sulphur Gasoil (ULS1!) is at <strong>$993.50/mt, ▼ −1.90% (−$19.25)</strong>, extending its slide beneath the $1,000 mark. The price drivers are political. After meeting Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, President Trump told reporters he was <strong>\"not looking for anything immediate\"</strong> on Iran, though he added Washington would have to make \"a decision\" if Tehran does not surrender. That language removed the strike premium that had carried Brent toward $94 earlier in the week, but it did not lift the naval blockade or end the war.",
+   "Diplomacy is not moving. Secretary of State Marco Rubio, speaking from the G20 sidelines, answered \"no\" when asked whether the US was any closer to resolving the conflict, while insisting that \"everybody else's oil is getting out\" and that Hormuz shipping had been restored \"to a great extent.\" UKMTO data show the US facilitated more than 100 transits in 72 hours, against a historical average near 138 vessels a day, so traffic is recovering but not normal. Meanwhile the IRGC said two tankers hit mines on Sunday, and a Houthi drone struck the Khazeen gas company in Jeddah. The blockade has redirected 175 commercial vessels since July and disabled eight.",
+   "For the desk the setup is range-bound with fat tails. The IEA has cut its 2027 supply forecast by 1.3 million b/d to 106.9 million b/d, which argues against a collapse in prices, while Goldman still pencils in a 2027 surplus of about 2 million b/d and a Brent average of $88. The latest EIA data showed an <strong>828,000-barrel crude build</strong> to 423.3 million barrels and a Strategic Petroleum Reserve of 259.4 million barrels, a roughly four-decade low. With no trading until Sunday evening, any weekend tanker incident or policy shift will be priced in a single gap at the open, so position sizing matters more than direction."
+  ],
+  "link_url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+  "link_text": "Read CNBC",
+  "stats": [
+   {
+    "num": "$88.22",
+    "desc": "Brent (Mar '27) on ICE, Down 0.26% in the Last Session"
+   },
+   {
+    "num": "$993.50",
+    "desc": "ICE Low Sulphur Gasoil per Tonne, Down 1.90%"
+   },
+   {
+    "num": "175",
+    "desc": "Commercial Vessels Redirected by the US Blockade Since July"
+   },
+   {
+    "num": "259.4 mb",
+    "desc": "US SPR Stock, Lowest in Roughly Four Decades"
+   }
+  ]
+ },
+ "news": [
+  {
+   "tag": "Diplomacy / Blockade",
+   "headline": "Trump Says \"Not Looking for Anything Immediate\" on Iran After Meeting Eisenkot at Mar-a-Lago",
+   "body": "President Trump met Israeli Prime Minister Gadi Eisenkot, in office since December 10, at Mar-a-Lago and said he was \"not looking for anything immediate\" on Iran, while adding that the US would have to make \"a decision\" if Tehran does not surrender. He said Iran retains some capacity to strike with rockets and drones. Separately, CENTCOM said a US aircraft disabled the Panama-flagged cargo ship M/V Ken G in the Gulf of Oman after its crew ignored warnings and tried to breach the naval blockade. Since July the US has redirected 175 commercial vessels and disabled eight. For crude, the lower strike risk trimmed the premium, but the blockade and its enforcement keep Iranian barrels off the market and diesel supported.",
+   "link_url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+   "link_text": "Read CNBC"
+  },
+  {
+   "tag": "Geopolitics / Hormuz",
+   "headline": "Rubio: US Not Closer to Ending Iran War; 100+ Hormuz Transits in 72 Hours but Mines Still Claim Tankers",
+   "body": "Secretary of State Marco Rubio told Fox News the US is not nearer to resolving the conflict, saying \"the world has adjusted to this in a way that I think is very real\" and that only Iranian oil is not leaving the Middle East. UKMTO reported the US facilitated more than 100 Hormuz transits over 72 hours, compared with a historical average of about 138 vessels a day. The IRGC said two \"non-compliant\" tankers were hit by mines on Sunday, and UKMTO logged attacks on a bulk carrier and a tanker on Monday. Brent rose 0.64% to $90.60 that day. Traffic is recovering but not normal, which keeps freight and war-risk insurance costs elevated and supports product cracks.",
+   "link_url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "link_text": "Read CNBC"
+  },
+  {
+   "tag": "IEA / Supply Outlook",
+   "headline": "IEA Cuts 2027 Oil Supply Forecast by 1.3 Million b/d to 106.9 Million b/d as Tanker Attacks Hit Recovery",
+   "body": "The International Energy Agency lowered its 2027 global supply forecast by 1.3 million b/d to 106.9 million b/d, citing security risks and the absence of production targets from OPEC and non-OPEC allies. November output fell 2.3 million b/d to 103.1 million b/d, erasing nearly all of October's gains, with lower Middle East supply accounting for more than half the drop. Demand is expected to fall 2.7 million b/d in 2026 before rebounding 2.2 million b/d to 104.4 million b/d in 2027. Toril Bosoni said renewed attacks \"really scaled back our expectations\" for Gulf supply, and Morgan Stanley's Martijn Rats called oil \"overwhelmingly just a geopolitical asset.\" The smaller expected surplus limits downside for Brent.",
+   "link_url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+   "link_text": "Read CNBC"
+  },
+  {
+   "tag": "Supply Infrastructure",
+   "headline": "Gulf Pipeline Build-Out Could Cut Hormuz Dependence in 2027 — Goldman Sees 14 Million b/d of Bypass Exports",
+   "body": "Goldman Sachs estimates Gulf states may add 3.8 million b/d of pipeline capacity at about $25 billion, enabling 14 million b/d of exports that bypass Hormuz by end-2027, or 60% of 2025 volumes. It forecasts a 2027 surplus of 2 million b/d with Brent averaging $88. Saudi Arabia's East-West line hit its 7 million b/d maximum within a week of the war's start, and Aramco CEO Amin Nasser said oil would have reached $200 without it, though he conceded Hormuz volumes are \"not at pre-conflict level yet.\" Skeptics note Houthi strikes hit the line in September, pushing prices above $100. Bypass capacity is a medium-term bearish factor but a vulnerable one.",
+   "link_url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+   "link_text": "Read CNBC"
+  },
+  {
+   "tag": "US Inventories",
+   "headline": "EIA: Crude Up 828,000 Barrels to 423.3 Million; Distillates +1.7 Million; SPR at Four-Decade Low",
+   "body": "The latest EIA weekly report, covering the week to December 18, showed a commercial crude build of 828,000 barrels against a Reuters poll for a 764,000-barrel draw. Cushing stocks rose 1.2 million barrels, gasoline 0.9 million and distillates 1.7 million, with refinery utilization at 98.2%. Retail diesel has dropped below $5 a gallon for the first time since July. The Strategic Petroleum Reserve is at 259.4 million barrels, its lowest in roughly four decades, which limits Washington's cushion if Hormuz flows deteriorate. Note: we retrieved no newer EIA print today. The build supports the 2027 surplus narrative, but the thin SPR weakens the policy backstop.",
+   "link_url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-holds-above-90-into-christmas-as-tanker-attacks-reach-the-transfer-hubs",
+   "link_text": "Read Cornerstone Futures"
+  },
+  {
+   "tag": "Saudi / Houthi Risk",
+   "headline": "Houthi Drone Hits Khazeen Gas Company in Jeddah, Saudi-Led Coalition Says",
+   "body": "Saudi-led forces said an Iran-backed Houthi drone attacked the Khazeen gas company in Jeddah on Sunday, adding to a pattern of attacks on Saudi energy assets that includes the September strike on the East-West pipeline, which forced a brief shutdown and sent Brent back above $100 before Aramco restored flows within days. CNBC's pipeline coverage quotes David Goldwyn warning that such attacks show pipelines \"don't provide significantly more energy security,\" and that pipelines cannot replace LNG shipments. At least 171 vessels have been attacked since the war began, killing 27 sailors. Any hit on Yanbu, the key Red Sea bypass terminal, would be a direct upside shock for crude and diesel.",
+   "link_url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+   "link_text": "Read CNBC"
+  }
+ ],
+ "events": [
+  {
+   "date": "Dec 27–28 — Weekend",
+   "name": "Weekend Gap Risk: Tanker Attacks, Houthi Claims, Blockade Incidents",
+   "impact": "With ICE and NYMEX shut until Sunday evening, the week's headline flow (tanker strikes near Basra and Oman, Houthi drone attacks, blockade enforcement) will be priced in a single gap. A quiet weekend favors a flat to slightly lower open near $88, while a confirmed hit on Saudi export infrastructure would reopen $92–94 immediately.",
+   "market_impact": "Gap risk of ±$2–4/bbl at the Sunday-night open.",
+   "risk": "High"
+  },
+  {
+   "date": "Dec 28 — Sunday 6 PM ET",
+   "name": "Futures Reopen After Holiday Break",
+   "impact": "First price discovery since Wednesday's $3.25 drop in Brent. The question is whether the market keeps the post-Trump de-escalation discount or rebuilds a risk premium on fresh shipping incidents. Gasoil, below $1,000/mt, is the more fragile leg if diesel demand softens.",
+   "market_impact": "Sets the tone for the holiday-thinned week.",
+   "risk": "Medium"
+  },
+  {
+   "date": "Dec 30",
+   "name": "EIA Weekly Petroleum Status Report",
+   "impact": "The next inventory print tests whether the 828,000-barrel build and 1.7-million-barrel distillate gain were one-offs. With refinery runs near 98%, another distillate build would pressure cracks and gasoil, while a draw would reaffirm tightness amid disrupted Gulf flows and a four-decade-low SPR.",
+   "market_impact": "±$1–2/bbl; larger for diesel cracks.",
+   "risk": "Medium"
+  },
+  {
+   "date": "Ongoing — Dec 26–31",
+   "name": "Hormuz Transit Counts and Mine/Drone Incidents",
+   "impact": "Daily UKMTO and CENTCOM updates determine whether transits climb back toward the 138-per-day norm. Sustained counts above 100 would support the bearish 2027 surplus view; further mine or drone strikes on anchored tankers would raise war-risk premiums and slow loadings, directly supporting prompt spreads and diesel.",
+   "market_impact": "Structural; drives spreads and freight.",
+   "risk": "Very High"
+  },
+  {
+   "date": "Early Jan",
+   "name": "OPEC+ Output Signals and Bypass Pipeline Progress",
+   "impact": "We retrieved no new OPEC+ decision today. The IEA flagged the lack of production targets as a supply risk, so any early-January guidance, or Saudi progress lifting East-West capacity from 7 to 10 million b/d, would shape the 2027 balance. Silence leaves markets leaning on geopolitics.",
+   "market_impact": "Forward-looking; anchors 2027 price floor.",
+   "risk": "Low"
+  }
+ ],
+ "verdict": {
+  "paragraphs": [
+   "Yesterday I argued that a closed market was no reason to be relaxed, and nothing since has changed that. Brent at <strong>$88.22</strong> and gasoil at <strong>$993.50/mt</strong> are holiday prints, not a verdict. Trump's \"not looking for anything immediate\" line took the strike premium out of the tape, yet Rubio's admission that the US is no closer to ending the war reminds us the structural problem is untouched.",
+   "<strong>My read on today:</strong> This is a market trading headlines rather than barrels. Hormuz transits above 100 in 72 hours are encouraging, but they remain below the roughly 138-per-day norm, and the IRGC's mine claims plus drone attacks on anchored tankers show the logistics chain is still being hit. Morgan Stanley's Martijn Rats put it well: oil has become a geopolitical asset first and a commodity second.",
+   "<strong>The bigger picture:</strong> The bearish case rests on the 2027 surplus, with Goldman at 2 million b/d and 14 million b/d of bypass exports by end-2027. The IEA's 1.3 million b/d supply cut and the vulnerability of pipelines to Houthi drones argue that this surplus is neither guaranteed nor imminent. With the SPR at a four-decade low, policy cushions are thinner than in earlier shocks.",
+   "My call: <strong>Brent trades $84–$92 on the reopening</strong>, with a flat-to-firmer bias on weekend gap risk. Gasoil stays fragile below $1,000 but any Gulf infrastructure hit reverses that fast. <strong>Respect the gap: size down into the open.</strong>"
+  ],
+  "disclaimer": "Disclaimer: This represents independent market opinion and does not constitute investment advice. Oil markets carry substantial risk. Always consult a qualified financial advisor before trading.",
+  "meters": [
+   {
+    "name": "Supply Tightness",
+    "label": "Elevated",
+    "tone": "bearish",
+    "pct": 62
+   },
+   {
+    "name": "Geopolitical Risk",
+    "label": "High",
+    "tone": "bearish",
+    "pct": 70
+   },
+   {
+    "name": "Demand Response",
+    "label": "Soft",
+    "tone": "bullish",
+    "pct": 42
+   },
+   {
+    "name": "US Inventories",
+    "label": "Mildly Bearish",
+    "tone": "bullish",
+    "pct": 45
+   },
+   {
+    "name": "Hormuz Flow Recovery",
+    "label": "Partial",
+    "tone": "neutral",
+    "pct": 55
+   },
+   {
+    "name": "Spare-Capacity / SPR Buffer",
+    "label": "Thin",
+    "tone": "bearish",
+    "pct": 30
+   }
+  ],
+  "call": {
+   "label": "Today's Price Call — Brent Crude",
+   "value": "$84 – $92",
+   "bias": "Bias: Flat to Firmer on Weekend Gap Risk ▲"
+  },
+  "watch_levels": {
+   "resistance": "$92–$94",
+   "support": "$84–$85",
+   "breakout": ">$94 (Saudi infrastructure hit)",
+   "breakdown": "<$84 (transits normalize)"
+  }
+ }
+}
