@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OIL DESK — Market Briefing | Monday, December 28, 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0d0d0d; --paper: #f5f0e8; --crude: #c8500a; --crude-dark: #8b3508;
+    --crude-light: #e8813a; --gold: #d4a017; --green: #2d6a4f; --red: #9b1d20;
+    --muted: #6b6055; --rule: #c5b89a; --column-bg: #ede8de;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--paper); color: var(--ink); font-family: 'DM Sans', sans-serif;
+    font-weight: 300; line-height: 1.6; font-size: 15px; }
+  header { background: var(--ink); color: var(--paper); padding: 0; position: relative; overflow: hidden; }
+  .header-ticker { background: var(--crude); padding: 6px 0; overflow: hidden; white-space: nowrap; }
+  .ticker-inner { display: inline-block; animation: ticker 40s linear infinite;
+    font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 600;
+    letter-spacing: 0.05em; color: #fff; }
+  @keyframes ticker { from { transform: translateX(100vw); } to { transform: translateX(-100%); } }
+  .masthead-inner { max-width: 1100px; margin: 0 auto; padding: 36px 40px 28px; display: grid;
+    grid-template-columns: 1fr auto 1fr; align-items: center; border-bottom: 1px solid #333; }
+  .masthead-left { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #888;
+    text-transform: uppercase; letter-spacing: 0.1em; line-height: 2; }
+  .masthead-title { text-align: center; }
+  .masthead-title .pub-name { font-family: 'Bebas Neue', sans-serif; font-size: 72px;
+    letter-spacing: 0.12em; line-height: 1; color: var(--paper); }
+  .masthead-title .pub-sub { font-family: 'Playfair Display', serif; font-style: italic;
+    font-size: 14px; color: var(--crude-light); letter-spacing: 0.08em; margin-top: 4px; }
+  .masthead-right { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #888;
+    text-transform: uppercase; letter-spacing: 0.1em; line-height: 2; text-align: right; }
+  .prices-bar { max-width: 1100px; margin: 0 auto; padding: 16px 40px; display: flex;
+    gap: 40px; justify-content: center; }
+  .price-item { text-align: center; }
+  .price-label { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: #666;
+    text-transform: uppercase; letter-spacing: 0.1em; }
+  .price-val { font-family: 'Bebas Neue', sans-serif; font-size: 36px; letter-spacing: 0.05em;
+    line-height: 1; color: var(--paper); }
+  .price-change { font-family: 'IBM Plex Mono', monospace; font-size: 11px; margin-top: 2px; }
+  .up { color: #5cb85c; } .down { color: #e05252; }
+  .price-divider { width: 1px; background: #333; align-self: stretch; margin: 4px 0; }
+  main { max-width: 1100px; margin: 0 auto; padding: 40px 40px; }
+  .section-header { display: flex; align-items: center; gap: 16px; margin: 48px 0 24px; }
+  .section-header h2 { font-family: 'Bebas Neue', sans-serif; font-size: 13px; letter-spacing: 0.25em;
+    color: var(--muted); text-transform: uppercase; white-space: nowrap; }
+  .section-header::before, .section-header::after { content: ''; flex: 1; height: 1px; background: var(--rule); }
+  .lead-story { display: grid; grid-template-columns: 1fr 380px; gap: 40px; padding: 32px 0;
+    border-bottom: 2px solid var(--ink); }
+  .lead-eyebrow { font-family: 'IBM Plex Mono', monospace; font-size: 10px; text-transform: uppercase;
+    letter-spacing: 0.15em; color: var(--crude); font-weight: 600; margin-bottom: 10px; }
+  .lead-story h3 { font-family: 'Playfair Display', serif; font-size: 34px; line-height: 1.2;
+    font-weight: 700; margin-bottom: 16px; color: var(--ink); }
+  .lead-story p { color: #444; font-size: 15.5px; margin-bottom: 14px; }
+  .lead-sidebar { border-left: 3px solid var(--crude); padding-left: 28px; display: flex;
+    flex-direction: column; gap: 28px; }
+  .stat-block { background: var(--column-bg); padding: 18px 20px; border-radius: 2px; }
+  .stat-block .stat-num { font-family: 'Bebas Neue', sans-serif; font-size: 48px; line-height: 1; color: var(--crude); }
+  .stat-block .stat-desc { font-size: 12px; color: var(--muted); margin-top: 4px;
+    text-transform: uppercase; letter-spacing: 0.07em; }
+  .news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: var(--rule);
+    border: 1px solid var(--rule); margin-bottom: 4px; }
+  .news-card { background: var(--paper); padding: 24px 22px; transition: background 0.2s; }
+  .news-card:hover { background: var(--column-bg); }
+  .news-card .card-num { font-family: 'Bebas Neue', sans-serif; font-size: 42px; color: var(--rule);
+    line-height: 1; margin-bottom: 4px; }
+  .news-card .card-tag { font-family: 'IBM Plex Mono', monospace; font-size: 9px; text-transform: uppercase;
+    letter-spacing: 0.15em; color: var(--crude); font-weight: 600; margin-bottom: 8px; }
+  .news-card h4 { font-family: 'Playfair Display', serif; font-size: 17px; line-height: 1.3;
+    font-weight: 700; margin-bottom: 10px; color: var(--ink); }
+  .news-card p { font-size: 13.5px; color: #555; line-height: 1.55; margin-bottom: 14px; }
+  .read-link { font-family: 'IBM Plex Mono', monospace; font-size: 10px; text-transform: uppercase;
+    letter-spacing: 0.1em; color: var(--crude); text-decoration: none; font-weight: 600;
+    border-bottom: 1px solid var(--crude-light); padding-bottom: 1px;
+    transition: color 0.2s, border-color 0.2s; }
+  .read-link:hover { color: var(--crude-dark); border-color: var(--crude-dark); }
+  .events-table { width: 100%; border-collapse: collapse; }
+  .events-table thead tr { background: var(--ink); color: var(--paper); }
+  .events-table thead th { padding: 12px 18px; font-family: 'IBM Plex Mono', monospace; font-size: 10px;
+    text-transform: uppercase; letter-spacing: 0.12em; text-align: left; font-weight: 600; }
+  .events-table tbody tr { border-bottom: 1px solid var(--rule); transition: background 0.15s; }
+  .events-table tbody tr:hover { background: var(--column-bg); }
+  .events-table tbody td { padding: 14px 18px; font-size: 13.5px; vertical-align: top; }
+  .event-date { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--crude);
+    font-weight: 600; white-space: nowrap; }
+  .event-name { font-weight: 500; color: var(--ink); font-size: 14px; }
+  .event-impact { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .badge { display: inline-block; padding: 2px 8px; font-family: 'IBM Plex Mono', monospace;
+    font-size: 9px; text-transform: uppercase; letter-spacing: 0.1em; border-radius: 2px; font-weight: 600; }
+  .badge-high { background: #fce8e8; color: var(--red); }
+  .badge-med { background: #fef3dc; color: #8b5e00; }
+  .badge-low { background: #e8f4ec; color: var(--green); }
+  .verdict-section { background: var(--ink); color: var(--paper); padding: 48px; margin-top: 48px;
+    position: relative; overflow: hidden; }
+  .verdict-section::before { content: 'VERDICT'; position: absolute; right: -20px; top: 50%;
+    transform: translateY(-50%) rotate(90deg); font-family: 'Bebas Neue', sans-serif; font-size: 120px;
+    color: rgba(255,255,255,0.04); letter-spacing: 0.1em; pointer-events: none; }
+  .verdict-header { display: flex; align-items: flex-start; gap: 28px; margin-bottom: 32px; }
+  .verdict-icon { font-family: 'Bebas Neue', sans-serif; font-size: 80px; line-height: 1;
+    color: var(--crude); flex-shrink: 0; }
+  .verdict-title h2 { font-family: 'Bebas Neue', sans-serif; font-size: 42px; letter-spacing: 0.06em;
+    color: var(--paper); line-height: 1; margin-bottom: 8px; }
+  .verdict-title .guru-sig { font-family: 'Playfair Display', serif; font-style: italic; font-size: 13px;
+    color: #888; letter-spacing: 0.05em; }
+  .verdict-body { display: grid; grid-template-columns: 1fr 240px; gap: 40px; align-items: start; }
+  .verdict-text p { font-size: 15.5px; line-height: 1.75; color: #ccc; margin-bottom: 16px; }
+  .verdict-text p strong { color: var(--paper); }
+  .verdict-meter { background: rgba(255,255,255,0.05); padding: 24px; border: 1px solid #333; border-radius: 2px; }
+  .meter-label { font-family: 'IBM Plex Mono', monospace; font-size: 9px; text-transform: uppercase;
+    letter-spacing: 0.15em; color: #666; margin-bottom: 16px; }
+  .meter-item { margin-bottom: 14px; }
+  .meter-name { font-size: 12px; color: #aaa; margin-bottom: 5px; display: flex; justify-content: space-between; }
+  .meter-bar-bg { height: 5px; background: #222; border-radius: 2px; overflow: hidden; }
+  .meter-bar-fill { height: 100%; border-radius: 2px; transition: width 1s ease; }
+  .bullish { background: #5cb85c; } .bearish { background: #e05252; } .neutral-bar { background: #f0a500; }
+  .verdict-call { margin-top: 20px; padding: 16px; background: var(--crude); text-align: center; border-radius: 2px; }
+  .verdict-call .call-label { font-family: 'IBM Plex Mono', monospace; font-size: 9px; text-transform: uppercase;
+    letter-spacing: 0.15em; color: rgba(255,255,255,0.7); margin-bottom: 4px; }
+  .verdict-call .call-text { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 0.1em;
+    color: #fff; line-height: 1; }
+  footer { max-width: 1100px; margin: 0 auto; padding: 24px 40px; border-top: 1px solid var(--rule);
+    display: flex; justify-content: space-between; align-items: center; font-family: 'IBM Plex Mono', monospace;
+    font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.08em; }
+  @media (max-width: 800px) {
+    .masthead-inner { grid-template-columns: 1fr; text-align: center; padding: 24px 20px; }
+    .masthead-title .pub-name { font-size: 48px; }
+    .prices-bar { flex-wrap: wrap; gap: 20px; }
+    main { padding: 24px 20px; }
+    .lead-story { grid-template-columns: 1fr; }
+    .news-grid { grid-template-columns: 1fr; }
+    .verdict-body { grid-template-columns: 1fr; }
+    .verdict-section { padding: 28px 20px; }
+    .verdict-section::before { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-ticker">
+    <span class="ticker-inner">&nbsp;&nbsp;&nbsp;&nbsp;BRENT CRUDE (MAR '27) $88.14/bbl ▼ −0.09% (−$0.08) &nbsp;|&nbsp; LOW SULPHUR GASOIL (ULS1!) $982.00/mt ▼ −1.16% (−$11.50) &nbsp;|&nbsp; NATURAL GAS (HENRY HUB) ~$3.25 ▼ −5.59% — LOWEST SINCE NOV 17 &nbsp;|&nbsp; BRENT STEADIES NEAR $91 ON OTHER VENUES AFTER TWO WEEKLY GAINS; ON TRACK FOR BIGGEST ANNUAL GAIN SINCE 2021 &nbsp;|&nbsp; IRAN FM: "NO SERIOUS NEGOTIATING TRACK WITH WASHINGTON"; HORMUZ WON'T REOPEN UNLESS DEMANDS MET &nbsp;|&nbsp; UKMTO: VESSELS STRUCK IN HORMUZ ON DEC 25 AND DEC 27 &nbsp;|&nbsp; EIA: US CRUDE +828 KB TO 423.3 MB (WEEK TO DEC 18); NEXT REPORT DEC 30 &nbsp;|&nbsp; US NAT GAS STORAGE −101 BCF, 6.6% ABOVE FIVE-YEAR AVERAGE&nbsp;&nbsp;&nbsp;&nbsp;</span>
+  </div>
+
+  <div class="masthead-inner">
+    <div class="masthead-left">
+      Monday, December 28, 2026<br>
+      Vol. I — No. 151<br>
+      Harare, Zimbabwe
+    </div>
+    <div class="masthead-title">
+      <div class="pub-name">OIL DESK</div>
+      <div class="pub-sub">The Daily Briefing for Global Energy Markets</div>
+    </div>
+    <div class="masthead-right">
+      Brent Crude (Mar '27)<br>
+      <span style="font-size:18px; color:var(--crude-light); font-family:'Bebas Neue',sans-serif; letter-spacing:0.1em;">$88.14/bbl</span><br>
+      Low Sulphur Gasoil (ULS1!)<br>
+      <span style="font-size:18px; color:var(--crude-light); font-family:'Bebas Neue',sans-serif; letter-spacing:0.1em;">$982.00/mt</span>
+    </div>
+  </div>
+
+  <div class="prices-bar">
+    <div class="price-item">
+      <div class="price-label">Brent Crude (Mar '27)</div>
+      <div class="price-val">$88.14/bbl</div>
+      <div class="price-change down">▼ −0.09% (−$0.08)</div>
+    </div>
+    <div class="price-divider"></div>
+    <div class="price-item">
+      <div class="price-label">Low Sulphur Gasoil (ULS1!)</div>
+      <div class="price-val">$982.00/mt</div>
+      <div class="price-change down">▼ −1.16% (−$11.50)</div>
+    </div>
+    <div class="price-divider"></div>
+    <div class="price-item">
+      <div class="price-label">Brent (Trading Economics quote)</div>
+      <div class="price-val">$90.64</div>
+      <div class="price-change down">▼ −0.18% (−$0.16)</div>
+    </div>
+    <div class="price-divider"></div>
+    <div class="price-item">
+      <div class="price-label">Natural Gas (Henry Hub)</div>
+      <div class="price-val">~$3.25</div>
+      <div class="price-change down">▼ −5.59% (lowest since Nov 17)</div>
+    </div>
+    <div class="price-divider"></div>
+    <div class="price-item">
+      <div class="price-label">US Crude Stocks (EIA, wk to Dec 18)</div>
+      <div class="price-val">423.3 mb</div>
+      <div class="price-change up">▲ +828 kb vs. draw expected</div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="section-header"><h2>Top Story</h2></div>
+
+  <div class="lead-story">
+    <div>
+      <div class="lead-eyebrow">⚡ Monday Open — Tanker Strikes Continue as Tehran Says There Is No Negotiating Track</div>
+      <h3>Brent Steadies Near $88–$91 as Iran Rules Out Talks and Ships Are Struck Again in Hormuz — Gasoil Slips Toward $980</h3>
+      <p>Crude opens the final week of 2026 in a narrow range. Our ICE feed shows front-month Brent (March 2027) at <strong>$88.14/bbl, ▼ −0.09% (−$0.08)</strong>, while Low Sulphur Gasoil (ULS1!) is at <strong>$982.00/mt, ▼ −1.16% (−$11.50)</strong>, extending a slide below the $1,000/mt mark. Trading Economics put Brent at $90.64, down 0.18%, steadying near $91 after two straight weekly gains; the gap to our ICE quote reflects contract month and timing, not a change in direction. The benchmark is on course for its biggest annual gain since 2021, roughly 47% over twelve months, though still far below the wartime peak above $120.</p>
+      <p>The driver is the lack of a diplomatic exit. Iran's foreign minister said there is <strong>"no serious negotiating track with Washington"</strong> and that the Strait of Hormuz will not reopen unless Tehran's demands are met. UK maritime authorities confirmed vessels were struck in the strait on December 25 and again on December 27, and Iran reported further incidents involving mines and fires. Meanwhile, US forces continue to blockade Iranian ports while allowing other producers' cargoes to pass, keeping Iranian barrels off the market and leaving the Gulf's flow recovery partial. Last week's Kpler reading showed Hormuz tanker flows near 11.9 million b/d, about 70% of the prewar 17.1 million b/d.</p>
+      <p>Offsetting that support is a better-supplied US picture. The EIA reported commercial crude stocks rose 828,000 barrels to 423.3 million in the week to December 18, against expectations of a draw, and distillates built 1.7 million barrels. For diesel, that is why gasoil is the weaker leg today, down more than 1% while Brent barely moves. With thin holiday liquidity, headlines about ship strikes or talks can move prices more than fundamentals; the next hard data point is the EIA report on December 30.</p>
+      <a href="https://tradingeconomics.com/commodity/brent-crude-oil" class="read-link" target="_blank">Read Trading Economics →</a>
+    </div>
+    <div class="lead-sidebar">
+      <div class="stat-block">
+        <div class="stat-num">$88.14</div>
+        <div class="stat-desc">Brent (Mar '27) on ICE, Down 0.09% in the Latest Session</div>
+      </div>
+      <div class="stat-block">
+        <div class="stat-num">$982.00</div>
+        <div class="stat-desc">ICE Low Sulphur Gasoil per Tonne, Down 1.16%</div>
+      </div>
+      <div class="stat-block">
+        <div class="stat-num">+47%</div>
+        <div class="stat-desc">Brent's Twelve-Month Gain, Biggest Annual Rise Since 2021 (Trading Economics)</div>
+      </div>
+      <div class="stat-block">
+        <div class="stat-num">11.9 mb/d</div>
+        <div class="stat-desc">Hormuz Tanker Flows, ~70% of the Prewar 17.1 mb/d (Kpler, to Dec 22)</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-header"><h2>Today's Key Headlines</h2></div>
+
+  <div class="news-grid">
+    <div class="news-card">
+      <div class="card-num">01</div>
+      <div class="card-tag">Diplomacy</div>
+      <h4>Iran Says "No Serious Negotiating Track" With Washington; Hormuz Stays Shut Unless Demands Met</h4>
+      <p>Iran's foreign minister said there is no serious negotiating track with the United States and that the Strait of Hormuz will not reopen unless Tehran's demands are met, according to Trading Economics' Brent commentary dated December 28. The statement contrasts with President Trump's remarks last week that he was "not looking for anything immediate" on Iran, which had knocked about $3.25 off Brent on Wednesday. With no talks to anchor expectations, the market loses its main bearish catalyst, a negotiated reopening, and must rely on physical flow recovery alone. For crude, that sustains a floor under Brent in the high $80s. For diesel, continued Gulf restrictions limit refined-product exports from the region and keep middle-distillate cracks supported even as gasoil outright slips.</p>
+      <a href="https://tradingeconomics.com/commodity/brent-crude-oil" class="read-link" target="_blank">Read Trading Economics →</a>
+    </div>
+    <div class="news-card">
+      <div class="card-num">02</div>
+      <div class="card-tag">Shipping Attacks</div>
+      <h4>UKMTO Confirms Vessels Struck in Hormuz on December 25 and 27; Iran Reports Mine and Fire Incidents</h4>
+      <p>UK maritime authorities confirmed that vessels were struck in the Strait of Hormuz on December 25 and December 27, while Iran reported further tanker incidents involving mines and fires. The attacks follow Thursday's strike on the tanker MT Al Tarf off Shinas, Oman, which injured three Indian seafarers and left two missing, and the International Maritime Organisation's tally of 183 incidents since March 1. Each strike raises war-risk insurance premiums and freight costs and slows loadings, which tightens prompt spreads. The market has so far absorbed these without a sharp rally because overall flows are partially restored, but a strike with larger supply consequences would quickly reverse that restraint. Diesel is most exposed through freight and insurance costs.</p>
+      <a href="https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/" class="read-link" target="_blank">Read The National →</a>
+    </div>
+    <div class="news-card">
+      <div class="card-num">03</div>
+      <div class="card-tag">Blockade</div>
+      <h4>US Naval Blockade of Iranian Ports Continues While Other Producers' Cargoes Pass</h4>
+      <p>American forces continue to block Iranian ports to restrict the country's energy exports while allowing other producers' cargoes through, according to Trading Economics' latest Brent commentary. CENTCOM said earlier this week that 175 commercial vessels have been redirected since July. The blockade is the main reason Iranian barrels remain off the market even as other Gulf flows partially recover, and it is the primary US lever in a conflict with no active talks. For crude, it removes supply that would otherwise weigh on the 2027 balance, supporting the deferred curve. For diesel and gasoil, it adds to a regional export squeeze that has kept European middle-distillate markets sensitive to any new disruption.</p>
+      <a href="https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html" class="read-link" target="_blank">Read CNBC →</a>
+    </div>
+    <div class="news-card">
+      <div class="card-num">04</div>
+      <div class="card-tag">Inventories</div>
+      <h4>EIA: US Crude Stocks Rise 828,000 Barrels to 423.3 Million Against Expectations of a Draw</h4>
+      <p>The EIA's latest weekly report, covering the week to December 18, showed US commercial crude stocks rising 828,000 barrels to 423.3 million, when analysts had expected a drawdown. Distillate stocks also rose by 1.7 million barrels, with refinery runs near 98%, while the Strategic Petroleum Reserve sits near 259.4 million barrels, roughly a four-decade low. The build is mildly bearish for WTI and for diesel cracks, and it helps explain why gasoil is under pressure today despite continued Gulf attacks. The next EIA report is due December 30, and a second consecutive distillate build would add to downward pressure on diesel prices.</p>
+      <a href="https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/" class="read-link" target="_blank">Read The National →</a>
+    </div>
+    <div class="news-card">
+      <div class="card-num">05</div>
+      <div class="card-tag">Natural Gas</div>
+      <h4>Henry Hub Falls 5.6% to $3.25, Lowest Since Nov 17, on Mild Weather and Record Output</h4>
+      <p>US natural gas futures fell about 5.6%, or $0.19, to roughly $3.25 per MMBtu on December 28, the lowest since November 17, according to Trading Economics. Forecasts for above-normal temperatures through the second week of January are expected to limit heating demand, and Lower 48 output has averaged 115.81 Bcf/d in December, above the previous monthly record. The EIA reported a 101 Bcf storage withdrawal for the week ended December 18, leaving stocks 6.6% above the five-year average. Strong LNG export demand provides some support. The weakness removes an energy-cost pressure on US refiners and industrial users, but it has little direct effect on crude; European gas, at about 64.6, was little changed.</p>
+      <a href="https://tradingeconomics.com/commodity/natural-gas" class="read-link" target="_blank">Read Trading Economics →</a>
+    </div>
+    <div class="news-card">
+      <div class="card-num">06</div>
+      <div class="card-tag">Supply Outlook</div>
+      <h4>IEA Cut 2027 Oil Supply Forecast by 1.3 Million b/d; OPEC+ Deferred 2027 Targets to June</h4>
+      <p>The IEA lowered its 2027 world oil supply forecast by 1.3 million b/d to 106.9 million b/d, saying Gulf attacks erased the supply recovery as Saudi and UAE output slumped. OPEC+ held policy unchanged at its November 29 meeting and deferred decisions on 2027 targets, with reports pointing to June 2027 or earlier if conditions require; we retrieved no new OPEC+ decision today. The absence of production targets leaves the 2027 balance dependent on geopolitics and Hormuz flow recovery. For crude, the cut supports deferred prices against surplus fears, and it is part of why Brent is on track for its biggest annual gain since 2021. For diesel, damaged Gulf export capacity tightens middle-distillate supply into the new year.</p>
+      <a href="https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html" class="read-link" target="_blank">Read CNBC →</a>
+    </div>
+  </div>
+
+  <div class="section-header"><h2>This Week's Market-Moving Events &amp; Announcements</h2></div>
+
+  <table class="events-table">
+    <thead>
+      <tr><th>Date</th><th>Event</th><th>Expected Market Impact</th><th>Risk</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="event-date">Dec 28 — Today</td>
+        <td>
+          <div class="event-name">Holiday-Thinned Session: Reaction to Iran's "No Talks" Stance</div>
+          <div class="event-impact">With London and New York desks thin, headlines on Hormuz strikes or Iranian statements can move prices disproportionately. A quiet session keeps Brent near $88–$91, while another confirmed strike on a tanker or Gulf facility would revive $92–94. Gasoil, below $1,000/mt, is the more fragile leg if distillate demand stays soft and no new disruption emerges.</div>
+        </td>
+        <td>±$2–3/bbl on headline shocks.</td>
+        <td><span class="badge badge-high">High</span></td>
+      </tr>
+      <tr>
+        <td class="event-date">Dec 28–31</td>
+        <td>
+          <div class="event-name">Hormuz Transit Counts and Tanker Incidents</div>
+          <div class="event-impact">Daily UKMTO and CENTCOM updates show whether transits climb toward the roughly 138-per-day norm. Sustained counts above 100 support the bearish 2027 surplus view, while further strikes on anchored tankers raise war-risk premiums, slow loadings and support prompt spreads and diesel cracks.</div>
+        </td>
+        <td>Structural; drives spreads and freight.</td>
+        <td><span class="badge badge-high">Very High</span></td>
+      </tr>
+      <tr>
+        <td class="event-date">Dec 30</td>
+        <td>
+          <div class="event-name">EIA Weekly Petroleum Status Report</div>
+          <div class="event-impact">The next inventory print tests whether the 828,000-barrel crude build and 1.7-million-barrel distillate gain were one-offs. With refinery runs near 98%, another distillate build would pressure cracks and gasoil, while a draw would reaffirm tightness amid disrupted Gulf flows and a four-decade-low SPR.</div>
+        </td>
+        <td>±$1–2/bbl; larger for diesel cracks.</td>
+        <td><span class="badge badge-med">Medium</span></td>
+      </tr>
+      <tr>
+        <td class="event-date">Ongoing</td>
+        <td>
+          <div class="event-name">US–Iran Diplomacy and Blockade</div>
+          <div class="event-impact">Iran says there is no serious negotiating track and the US blockade of Iranian ports persists. Any sign of back-channel contact would pressure the risk premium, while a US decision to escalate, which Trump has not ruled out if Tehran does not surrender, would lift Brent quickly toward the low $90s.</div>
+        </td>
+        <td>Binary, headline-driven.</td>
+        <td><span class="badge badge-high">High</span></td>
+      </tr>
+      <tr>
+        <td class="event-date">Early Jan</td>
+        <td>
+          <div class="event-name">OPEC+ Guidance on 2027 Targets</div>
+          <div class="event-impact">No new OPEC+ decision was retrieved today; the November 29 meeting left policy unchanged and deferred 2027 targets to June. Any early-January signal on production would shape the 2027 balance, while silence leaves the market leaning on geopolitics and inventories.</div>
+        </td>
+        <td>Forward-looking; anchors the 2027 floor.</td>
+        <td><span class="badge badge-low">Low</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="verdict-section">
+    <div class="verdict-header">
+      <div class="verdict-icon">⚡</div>
+      <div class="verdict-title">
+        <h2>The Guru's Verdict — Monday, December 28, 2026</h2>
+        <div class="guru-sig">Oil Trading Intelligence — Independent Market Opinion</div>
+      </div>
+    </div>
+
+    <div class="verdict-body">
+      <div class="verdict-text">
+        <p>Last session's column argued that crude was trapped between a diplomatic track shaving risk premium and a physical track that refuses to heal. Today the diplomatic leg is weaker: Iran's foreign minister says there is <strong>no serious negotiating track</strong>, and ships were struck in Hormuz again on December 25 and 27. Yet Brent has barely moved, which tells me the market has already priced a long stalemate rather than a sudden escalation.</p>
+        <p><strong>My read on today:</strong> The ICE feed shows Brent March at $88.14/bbl and gasoil at $982.00/mt, while other venues had Brent near $90.64. I would not read the gap as a signal; it is contract month and timing. What matters is that dips toward the high $80s keep finding buyers because Hormuz flows remain near 70% of prewar and the IMO incident count keeps climbing. Thin holiday liquidity argues for caution in both directions.</p>
+        <p><strong>The bigger picture:</strong> The 2027 balance is contested. The IEA's 1.3 million b/d supply cut and the OPEC+ deferral of targets argue for support, while a surprise US crude build, a 1.7-million-barrel distillate gain and a weaker natural gas complex argue the near-term market is better supplied than the headlines. Gasoil is the vulnerable leg: below $1,000/mt and sliding, it needs fresh disruption, not old fears, to rebuild its premium.</p>
+        <p>My call: <strong>Brent trades $85–$92 today</strong>, flat with a slight upward skew to the tail, and gasoil stays heavy below $1,000. Year-end positioning will amplify headlines. <strong>Do not chase the tape; wait for the December 30 EIA print and for evidence on whether Hormuz transits are rising or falling.</strong></p>
+        <p style="color:#999; font-size:13px; font-style:italic;">Disclaimer: This represents independent market opinion and does not constitute investment advice. Oil markets carry substantial risk. Always consult a qualified financial advisor before trading.</p>
+      </div>
+
+      <div>
+        <div class="verdict-meter">
+          <div class="meter-label">Directional Pressure Gauge</div>
+          <div class="meter-item">
+            <div class="meter-name"><span>Supply Tightness</span><span style="color:#e05252">Elevated</span></div>
+            <div class="meter-bar-bg"><div class="meter-bar-fill bearish" style="width:62%"></div></div>
+          </div>
+          <div class="meter-item">
+            <div class="meter-name"><span>Geopolitical Risk</span><span style="color:#e05252">High</span></div>
+            <div class="meter-bar-bg"><div class="meter-bar-fill bearish" style="width:70%"></div></div>
+          </div>
+          <div class="meter-item">
+            <div class="meter-name"><span>Demand Response</span><span style="color:#5cb85c">Soft</span></div>
+            <div class="meter-bar-bg"><div class="meter-bar-fill bullish" style="width:42%"></div></div>
+          </div>
+          <div class="meter-item">
+            <div class="meter-name"><span>US Inventories</span><span style="color:#5cb85c">Mildly Bearish</span></div>
+            <div class="meter-bar-bg"><div class="meter-bar-fill bullish" style="width:45%"></div></div>
+          </div>
+          <div class="meter-item">
+            <div class="meter-name"><span>Hormuz Flow Recovery</span><span style="color:#f0a500">Partial</span></div>
+            <div class="meter-bar-bg"><div class="meter-bar-fill neutral-bar" style="width:55%"></div></div>
+          </div>
+          <div class="meter-item">
+            <div class="meter-name"><span>Spare-Capacity / SPR Buffer</span><span style="color:#e05252">Thin</span></div>
+            <div class="meter-bar-bg"><div class="meter-bar-fill bearish" style="width:30%"></div></div>
+          </div>
+        </div>
+
+        <div class="verdict-call">
+          <div class="call-label">Today's Price Call — Brent Crude</div>
+          <div class="call-text">$85 – $92</div>
+          <div style="font-family:'IBM Plex Mono',monospace; font-size:10px; color:rgba(255,255,255,0.7); margin-top:6px; text-transform:uppercase; letter-spacing:0.1em;">Bias: Range-Bound, Upside Tail on Hormuz Strikes ▲</div>
+        </div>
+
+        <div style="margin-top:16px; padding:16px; background:rgba(255,255,255,0.05); border:1px solid #333; border-radius:2px;">
+          <div style="font-family:'IBM Plex Mono',monospace; font-size:9px; text-transform:uppercase; letter-spacing:0.12em; color:#666; margin-bottom:10px;">Key Watch Levels</div>
+          <div style="font-size:12px; color:#aaa; line-height:2;">
+            <div>🔴 Resistance: <span style="color:#fff">$92–$94</span></div>
+            <div>🟢 Support: <span style="color:#fff">$84–$85</span></div>
+            <div>⚡ Breakout: <span style="color:#fff">>$94 (major Gulf supply hit)</span></div>
+            <div>📉 Breakdown: <span style="color:#fff"><$84 (transits normalize / talks resume)</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <span>Oil Desk Daily Briefing — Monday, December 28, 2026</span>
+  <span>Sources: Trading Economics, CNBC, The National, IEA, EIA, Kpler, UKMTO, OPEC, TradingView</span>
+  <span>For Informational Purposes Only</span>
+</footer>
+
+</body>
+</html>
