@@ -1,0 +1,216 @@
+{
+  "date_long": "Wednesday, December 30, 2026",
+  "date_slug": "dec30-2026",
+  "volume": "Vol. I — No. 153",
+  "dateline": "Harare, Zimbabwe",
+  "sources": "CNBC, Investing.com, FXStreet, Trading Economics, EIA, API, Axios (via Investing.com), TradingView",
+  "ticker": [
+    "BRENT CRUDE (MAR '27) $86.05/bbl ▼ −1.30% (−$1.13)",
+    "LOW SULPHUR GASOIL (ULS1!) $945.00/mt ▼ −1.69% (−$16.25)",
+    "NATURAL GAS (HENRY HUB) ~$2.80 ▲ +1.09% — STILL DOWN 25%+ IN 2026",
+    "API: US CRUDE STOCKS +8.5 MB VS. DRAW EXPECTED — LARGEST BUILD SINCE EARLY AUGUST",
+    "AXIOS: TRUMP WEIGHING RESTART OF MAJOR MILITARY OPERATIONS AGAINST IRAN IN COMING WEEKS",
+    "IRAN REJECTS TALKS UNTIL SANCTIONS AND NAVAL BLOCKADE ARE LIFTED; HORMUZ ATTACKS CONTINUE",
+    "EIA WEEKLY REPORT DUE TODAY; ANALYSTS EXPECTED A ~525 KB CRUDE DRAW"
+  ],
+  "prices": [
+    {
+      "label": "Brent Crude (Mar '27)",
+      "value": "$86.05/bbl",
+      "change": "▼ −1.30% (−$1.13)",
+      "direction": "down"
+    },
+    {
+      "label": "Low Sulphur Gasoil (ULS1!)",
+      "value": "$945.00/mt",
+      "change": "▼ −1.69% (−$16.25)",
+      "direction": "down"
+    },
+    {
+      "label": "WTI Crude (Investing.com, Dec 29 evening)",
+      "value": "~$78.68",
+      "change": "▼ −0.3% (4-session losing streak, >6%)",
+      "direction": "down"
+    },
+    {
+      "label": "Natural Gas (Henry Hub)",
+      "value": "~$2.80",
+      "change": "▲ +1.09% (small bounce)",
+      "direction": "up"
+    },
+    {
+      "label": "US Crude Stocks (API, latest week)",
+      "value": "+8.5 mb",
+      "change": "▲ Build vs. draw expected",
+      "direction": "up"
+    }
+  ],
+  "lead": {
+    "eyebrow": "⚡ Wednesday — Crude Slides as a Surprise US Stock Build Meets a Hormuz Standoff and Reports of a Possible US Restart of Strikes",
+    "headline": "Brent Slips to $86 and Gasoil to $945 as an 8.5-Million-Barrel API Build Outweighs Hormuz Attacks — and Axios Says Trump Is Weighing Renewed Strikes on Iran",
+    "paragraphs": [
+      "Crude heads into the final session of 2026 on the back foot. Our ICE feed shows front-month Brent (March 2027) at <strong>$86.05/bbl, ▼ −1.30% (−$1.13)</strong>, while Low Sulphur Gasoil (ULS1!) is at <strong>$945.00/mt, ▼ −1.69% (−$16.25)</strong>, extending the slide that has taken gasoil well below the $1,000 level it held earlier in the week. Investing.com had Brent at $88.90 late on Tuesday, down 1.4%, and WTI at $78.68 after a losing streak of four sessions worth more than 6%; the gap to our quote reflects contract month and timing. Brent remains up nearly 50% in 2026 and is on course for its biggest annual gain since 2021.",
+      "The immediate catalyst was inventory data. The American Petroleum Institute estimated that US crude stocks rose <strong>8.5 million barrels</strong> last week, against analyst expectations of a draw of roughly 2 million barrels, which would be the biggest weekly build since early August if the EIA confirms it. The government report, due today, was expected before the API surprise to show a draw of about 525,000 barrels. Against that, the geopolitical backdrop has not eased: Axios, citing two US sources, reports that President Trump is considering restarting major military operations against Iran in the coming weeks, while Tehran says it will not talk until US sanctions and the naval blockade of its ports are lifted.",
+      "For traders the setup is two-sided and thinly traded. Hormuz remains a live-fire zone — the UK Maritime Trade Operations agency reported a projectile exploding near a tanker about 42 nautical miles south of Iraq's Al Faw on Tuesday and a separate outbound tanker struck near Khasab, Oman on Monday — yet recovering regional exports and consensus expectations of a 2027 surplus cap rallies. With New Year's Day liquidity thin, a single headline on either strikes or talks can move Brent several dollars, and the diesel complex is moving with it."
+    ],
+    "link_url": "https://uk.investing.com/news/commodities-news/oil-falls-as-us-stockpile-build-offsets-hormuz-risks-renewed-iran-tensions-5054717",
+    "link_text": "Read Investing.com",
+    "stats": [
+      {
+        "num": "$86.05",
+        "desc": "Brent (Mar '27) on ICE, Down 1.30% in the Latest Session"
+      },
+      {
+        "num": "$945.00",
+        "desc": "ICE Low Sulphur Gasoil per Tonne, Down 1.69%"
+      },
+      {
+        "num": "+8.5 mb",
+        "desc": "API-Estimated US Crude Stock Build, Largest Since Early August"
+      },
+      {
+        "num": "~+50%",
+        "desc": "Brent's Gain in 2026, Biggest Annual Rise Since 2021"
+      }
+    ]
+  },
+  "news": [
+    {
+      "tag": "Geopolitics",
+      "headline": "Trump Claims \"Total Control\" of Hormuz, Says Iran Is in Its \"Final Period\"",
+      "body": "President Trump said the US has \"total control\" of the Strait of Hormuz and that Iran is in its \"final period,\" while adding that Washington is \"not fighting now with Iran\" and has not fought \"for months.\" The US naval blockade of Iranian ports remains in place, and CENTCOM said it destroyed an Iranian sea drone suspected of laying mines in the strait on Monday. Iran's Revolutionary Guard Navy said three tankers hit mines, citing state media, and the UKMTO has issued four tanker-attack alerts since Sunday. The BBC counted at least 13 vessels attacked between December 14 and 20, the highest weekly total since the war began in February. For crude, the rhetoric keeps a risk premium alive; for diesel, each incident lifts war-risk insurance and freight on Gulf product flows.",
+      "link_url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "link_text": "Read CNBC"
+    },
+    {
+      "tag": "Escalation Risk",
+      "headline": "Axios: Trump Considering Restarting Major Military Operations Against Iran in Coming Weeks",
+      "body": "Axios, citing two US sources, reported that President Trump is weighing a restart of major military operations against Iran in the coming weeks, as reported by Investing.com. The report sits uneasily alongside Trump's December 22 remark that there was \"no immediate plan\" for new military action, and it follows Iran's rejection of a US offer of direct talks as insufficient because it does not lift sanctions or end the blockade. Iranian Foreign Ministry spokesperson Esmail Baghaei said Tehran would not negotiate until Washington demonstrates seriousness. The market read is asymmetric: renewed strikes would likely send Brent back through $90, while any movement on sanctions relief would pull it toward the low $80s. Gasoil, tied to Gulf and Red Sea supply, would react more violently than crude.",
+      "link_url": "https://uk.investing.com/news/commodities-news/oil-falls-as-us-stockpile-build-offsets-hormuz-risks-renewed-iran-tensions-5054717",
+      "link_text": "Read Investing.com"
+    },
+    {
+      "tag": "Inventories",
+      "headline": "API Reports 8.5-Million-Barrel US Crude Build, Largest Since Early August; EIA Data Due Today",
+      "body": "The American Petroleum Institute estimated US crude inventories rose 8.5 million barrels last week, far from the draw of roughly 2 million barrels analysts expected. Investing.com reported that, if confirmed by government data, it would be the largest increase since early August. FXStreet reports the API data also showed gasoline stocks down 2.1 million barrels and distillate stocks up 1.1 million barrels. The official EIA report is due today; the prior EIA print for the week to December 18 showed a surprise 828,000-barrel build to 423.3 million barrels. The market's reaction pushed WTI below $78.50. A second consecutive build would reinforce the view that the US is well supplied, while the distillate increase is a modestly bearish signal for diesel cracks.",
+      "link_url": "https://www.fxstreet.com/news/wti-slips-below-7850-on-surprise-us-inventory-build-despite-strait-of-hormuz-risks-202612300146",
+      "link_text": "Read FXStreet"
+    },
+    {
+      "tag": "Shipping Attacks",
+      "headline": "Projectile Explodes Near Tanker South of Al Faw; Outbound Tanker Hit Off Khasab, Oman",
+      "body": "The UK Maritime Trade Operations agency reported that a projectile exploded near a tanker about 42 nautical miles south of Iraq's Al Faw on Tuesday, and a separate outbound tanker was reportedly struck near Khasab, Oman on Monday. Iran's Revolutionary Guard Navy claimed three tankers hit mines in the strait. The BBC reported at least 13 vessels, mostly oil tankers, were attacked December 14–20, the highest weekly count since the war began. Security analysts warn Iran could escalate attacks on shipping as the US blockade squeezes its oil revenue. Prices have only partly reflected this: attacks lift insurance and freight costs and keep a floor under Brent, but flows are recovering and traders are looking through to a 2027 surplus. Diesel and gasoil carry the most direct exposure to shipping disruption.",
+      "link_url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "link_text": "Read CNBC"
+    },
+    {
+      "tag": "Supply Outlook",
+      "headline": "Gulf Bypass Pipelines Could Carry 14 Million b/d by End-2027, Goldman Sachs Says",
+      "body": "CNBC reports that Goldman Sachs expects Gulf states to add 3.8 million b/d of pipeline capacity within a year, allowing about 14 million b/d of exports to bypass Hormuz by end-2027, and sees a 2027 surplus of 2 million b/d with Brent averaging $88 and US crude $78. Saudi Arabia plans to lift its East-West pipeline from 7 million to 10 million b/d, and the UAE plans a second pipeline in 2027. The IEA, however, has scaled back its Gulf supply expectations; its oil markets head Toril Bosoni said the agency has \"really scaled back our expectations for Middle Eastern Gulf supplies.\" Aramco CEO Amin Nasser said Hormuz flows are not yet at pre-conflict levels. The bypass story caps long-run upside for crude, though it does little for near-term gasoil tightness.",
+      "link_url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+      "link_text": "Read CNBC"
+    },
+    {
+      "tag": "Natural Gas",
+      "headline": "Henry Hub Edges Up to About $2.80 but Remains Down More Than 25% in 2026",
+      "body": "US natural gas futures traded near $2.80 per MMBtu on Wednesday, up about 1.1% on the day, according to Trading Economics, but still down more than 25% for the year and about 20% over the past month. Forecasts for much warmer-than-normal weather through mid-January are limiting heating demand, while Lower 48 output in December is running above the previous monthly record set in August. Inventories are about 7% above last year and roughly 6.6% above the five-year average, and strong LNG export demand is only partly offsetting the bearish factors. The slump has little direct bearing on crude, but cheap gas lowers input costs for US refiners and petrochemical producers and weakens associated-gas economics, a minor factor for diesel margins.",
+      "link_url": "https://tradingeconomics.com/commodity/natural-gas",
+      "link_text": "Read Trading Economics"
+    }
+  ],
+  "events": [
+    {
+      "date": "Dec 30 — Today",
+      "name": "EIA Weekly Petroleum Status Report",
+      "impact": "The first government read on inventories after the API's 8.5-million-barrel crude build estimate. Analysts had expected a 525,000-barrel draw before the API print. Confirmation of a large build, with distillates up, would validate the bearish tape and could push WTI toward $77 and Brent through support. A far smaller build would suggest the API overstated it and invite a quick rebound.",
+      "market_impact": "±$1.5–2.5/bbl on the print; distillate line matters for gasoil.",
+      "risk": "High"
+    },
+    {
+      "date": "Dec 30 – Jan 2",
+      "name": "Axios-Reported US Decision on Renewing Iran Strikes",
+      "impact": "Axios says Trump is weighing restarting major operations against Iran in coming weeks. Any official confirmation, troop or carrier movement, or Iranian retaliation against shipping would reprice the risk premium quickly. Conversely, a denial that echoes the December 22 \"no immediate plan\" line would lend support to the bearish inventory story and extend the four-session slide.",
+      "market_impact": "Directional: +$4–6/bbl on escalation; −$2–3 on de-escalation.",
+      "risk": "Very High"
+    },
+    {
+      "date": "Ongoing",
+      "name": "Iran's Response to US Direct-Talks Offer",
+      "impact": "Tehran has said it will not negotiate until sanctions and the naval blockade are addressed, calling the offer insufficient. Any softening from Foreign Ministry spokesperson Esmail Baghaei or Foreign Minister Abbas Araghchi would be the first real de-escalation signal in weeks. Continued refusal keeps Hormuz restricted and tanker attacks likely, supporting Brent in the mid-$80s.",
+      "market_impact": "Binary, headline-driven; gasoil is more sensitive than crude.",
+      "risk": "High"
+    },
+    {
+      "date": "Dec 30 – Jan 2",
+      "name": "Hormuz Tanker Attacks and Mine Incidents",
+      "impact": "UKMTO has issued multiple tanker-attack alerts this week, and the BBC counted at least 13 vessels attacked December 14–20. A further spike in incidents would raise war-risk insurance and freight, tightening delivered diesel supply to Europe. A quiet week would let the surplus narrative dominate and open a test of the low-$80s.",
+      "market_impact": "Structural; ±$2–3/bbl on weekly incident count.",
+      "risk": "High"
+    },
+    {
+      "date": "Jan 1 — Holiday",
+      "name": "New Year's Day Market Closure and Thin Liquidity",
+      "impact": "Year-end positioning and holiday-thinned volumes amplify moves in both directions. Brent is up nearly 50% for 2026, so fund rebalancing and profit-taking around the annual close may add to selling pressure, while stop-run rallies on geopolitical headlines are also likely. Expect gaps around the reopening of full liquidity in the new year.",
+      "market_impact": "Volatility amplifier; ±$1–2/bbl on position squaring.",
+      "risk": "Medium"
+    }
+  ],
+  "verdict": {
+    "paragraphs": [
+      "Yesterday the market was leaning on Hormuz; today it is leaning on barrels. An 8.5-million-barrel API build is a large number in any week, and in a year-end tape it carries more weight because there is little liquidity to absorb it. Brent at <strong>$86.05</strong> and gasoil at <strong>$945</strong> are both lower on the day, and WTI's four-session slide of more than 6% shows sellers have the initiative into the close of the year.",
+      "<strong>My read on today:</strong> The inventory print is the headline, but the Axios report on possible renewed US strikes is the risk that matters. The two cancel only partly. The EIA confirmation, if it comes, would hold prices heavy in the mid-$80s. But the tape has repeatedly shown how quickly Hormuz headlines can erase a bearish data point, and nothing in Iran's public position has changed.",
+      "<strong>The bigger picture:</strong> The structural story is a 2027 surplus — Goldman sees about 2 million b/d, with Brent averaging $88 — against a Gulf supply recovery that the IEA has scaled back. Bypass pipelines will help over time but not this week. That leaves a market where the floor is set by attacks and the ceiling by inventories, with gasoil carrying the most geopolitical beta.",
+      "My call: <strong>Brent trades $83–$89 today</strong>, biased lower if the EIA confirms a large build, with sharp upside risk on any strike headline. <strong>Data pushes down, geopolitics pulls up — in thin holiday trade, respect both.</strong>"
+    ],
+    "disclaimer": "Disclaimer: This represents independent market opinion and does not constitute investment advice. Oil markets carry substantial risk. Always consult a qualified financial advisor before trading.",
+    "meters": [
+      {
+        "name": "Supply Tightness",
+        "label": "Easing",
+        "tone": "bullish",
+        "pct": 45
+      },
+      {
+        "name": "Geopolitical Risk",
+        "label": "Elevated",
+        "tone": "bearish",
+        "pct": 72
+      },
+      {
+        "name": "Demand Response",
+        "label": "Neutral",
+        "tone": "neutral",
+        "pct": 50
+      },
+      {
+        "name": "US Inventory Signal",
+        "label": "Bearish (Price)",
+        "tone": "bullish",
+        "pct": 70
+      },
+      {
+        "name": "Escalation Risk",
+        "label": "Price-Supportive",
+        "tone": "bearish",
+        "pct": 68
+      },
+      {
+        "name": "Holiday Liquidity",
+        "label": "Thin",
+        "tone": "neutral",
+        "pct": 35
+      }
+    ],
+    "call": {
+      "label": "Today's Price Call — Brent Crude",
+      "value": "$83 – $89",
+      "bias": "Bias: Lower on Inventories — Upside Tail Risk ▼"
+    },
+    "watch_levels": {
+      "resistance": "$89–$90",
+      "support": "$83–$84",
+      "breakout": ">$91 (strike headlines)",
+      "breakdown": "<$82 (big EIA build)"
+    }
+  }
+}
